@@ -64,13 +64,29 @@ a{color:inherit;text-decoration:none}
 @media(prefers-color-scheme:dark){.insight-box p{color:#6ee7b7}}
 .breadcrumb{padding:12px 24px;max-width:var(--max-w);margin:0 auto;font-size:0.78rem;color:var(--text-muted)}
 .breadcrumb a{color:var(--text-muted);text-decoration:underline;text-underline-offset:2px}
-.form-section{background:linear-gradient(135deg,#f0f0ff 0%,#faf5ff 100%);border-top:1px solid var(--border);padding:72px 24px}
-@media(prefers-color-scheme:dark){.form-section{background:linear-gradient(135deg,#1e1b4b 0%,#1a0533 100%)}}
-.form-section__inner{max-width:680px;margin:0 auto;text-align:center}
-.form-section__label{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);margin-bottom:12px}
-.form-section h2{font-family:var(--font-serif);font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;margin-bottom:14px}
-.form-section p{color:var(--text-dim);font-size:0.95rem;line-height:1.75;margin-bottom:32px}
-.form-embed-placeholder{background:var(--bg);border:2px dashed var(--border);border-radius:16px;padding:48px 24px;color:var(--text-muted);font-size:0.9rem}
+.form-section{background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 100%);border-top:1px solid rgba(255,255,255,0.08);padding:72px 24px}
+.form-section__inner{max-width:580px;margin:0 auto;text-align:center}
+.form-section__label{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#a5b4fc;margin-bottom:12px}
+.form-section h2{font-family:var(--font-serif);font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.2;margin-bottom:10px;color:#fff}
+.form-section .form-lead{color:rgba(255,255,255,0.65);font-size:0.9rem;line-height:1.75;margin-bottom:32px}
+.card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:32px;text-align:left}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:0.85rem;font-weight:600;color:rgba(255,255,255,0.75);margin-bottom:7px;letter-spacing:0.01em}
+.field input{width:100%;padding:13px 15px;border:1px solid rgba(255,255,255,0.15);border-radius:9px;font-size:0.97rem;font-family:var(--font-sans);color:#fff;background:rgba(255,255,255,0.07);transition:border-color 0.2s,box-shadow 0.2s}
+.field input:focus{outline:none;border-color:#818cf8;box-shadow:0 0 0 3px rgba(129,140,248,0.2)}
+.field input::placeholder{color:rgba(255,255,255,0.3)}
+.btn-submit{width:100%;padding:15px;border:none;border-radius:10px;background:linear-gradient(135deg,#6366f1,#7c3aed);color:#fff;font-size:1rem;font-weight:700;cursor:pointer;transition:opacity 0.2s;font-family:var(--font-sans)}
+.btn-submit:hover{opacity:0.88}
+.btn-submit:disabled{opacity:0.45;cursor:default}
+.hint{font-size:0.78rem;color:rgba(255,255,255,0.4);text-align:center;margin-top:12px;line-height:1.6}
+.err{font-size:0.85rem;color:#fca5a5;margin-top:10px;display:none}
+.err.show{display:block}
+.success{display:none;text-align:center;padding:16px 0}
+.success.show{display:block}
+.success__icon{font-size:2.4rem;margin-bottom:16px}
+.success h2{font-family:var(--font-serif);font-size:1.6rem;color:#fff;margin-bottom:10px}
+.success p{color:rgba(255,255,255,0.65);font-size:0.9rem;line-height:1.7;margin-bottom:8px}
+.eta{display:inline-block;background:rgba(99,102,241,0.25);border:1px solid rgba(99,102,241,0.4);border-radius:20px;padding:4px 14px;font-size:0.75rem;font-weight:600;color:#a5b4fc;margin-top:8px}
 </style>
 </head>
 <body>
@@ -157,12 +173,37 @@ a{color:inherit;text-decoration:none}
   <div class="form-section__inner">
     <div class="form-section__label">Get started</div>
     <h2>Tell us about your Shopify store</h2>
-    <p>We work with a small number of US Shopify brands at a time. Share your store details and we will reach out within one business day.</p>
-    <!-- EMBED LEAD FORM HERE: paste your Tally.so / Typeform iframe below and remove this comment block -->
-    <div class="form-embed-placeholder">
-      <p>&#128203; Form loading&hellip; if it does not appear, <a href="mailto:hello@jeevanai.co.in" style="color:var(--accent)">email us directly</a>.</p>
+    <p class="form-lead">We work with a small number of US Shopify stores at a time. Share your details and Shiv will reach out within one business day.</p>
+    <div class="card" id="shopifyFormCard">
+      <form id="shopifyForm">
+        <div class="field">
+          <label for="brandName">Store or brand name</label>
+          <input type="text" id="brandName" name="brandName" placeholder="e.g. Acme Goods" required autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="shopifyUrl">Your Shopify store URL</label>
+          <input type="url" id="shopifyUrl" name="shopifyUrl" placeholder="https://yourstore.com" required autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="email">Your email address</label>
+          <input type="email" id="email" name="email" placeholder="you@yourstore.com" required autocomplete="email">
+        </div>
+        <div class="field" style="margin-bottom:22px">
+          <label for="context">What do you sell? <span style="font-weight:400;color:rgba(255,255,255,0.4)">(1 line — helps us assess fit)</span></label>
+          <input type="text" id="context" name="context" placeholder="e.g. skincare for women, US market, mid-market price point" autocomplete="off">
+        </div>
+        <button type="submit" class="btn-submit" id="shopifySubmitBtn">Request a Shopify AI Consultation &rarr;</button>
+        <p class="hint">We review every request personally. US Shopify stores only. No spam, no sales pitch.</p>
+        <div class="err" id="shopifyErrMsg"></div>
+      </form>
+      <div class="success" id="shopifySuccessMsg">
+        <div class="success__icon">&#x2705;</div>
+        <h2>Got it. We&rsquo;ll be in touch.</h2>
+        <p>Shiv will review your store and reach out to your inbox with next steps.</p>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.4)">Check your spam folder if you don&rsquo;t hear from us.</p>
+        <span class="eta">Response within 1 business day</span>
+      </div>
     </div>
-    <!-- END FORM EMBED -->
   </div>
 </section>
 <footer class="footer">
