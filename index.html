@@ -1174,6 +1174,67 @@ a.btn-primary, button.btn-primary {
   .hero__content .hero__audits  { text-align: center; }
   .hero__content .hero__note    { text-align: center; }
 }
+
+/* === 2-column hero + mascot === */
+.hero__inner {
+  display: grid !important;
+  grid-template-columns: 1fr 280px !important;
+  grid-template-rows: auto auto !important;
+  align-items: center !important;
+  gap: 32px 48px !important;
+  max-width: 1100px !important;
+  margin: 0 auto !important;
+}
+.hero__content {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+.hero__mascot {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero__mascot img {
+  width: 100%;
+  max-width: 280px;
+  filter: drop-shadow(0 0 40px rgba(14,165,233,0.4));
+  animation: mascot-float 4s ease-in-out infinite;
+}
+@keyframes mascot-float {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-12px); }
+}
+/* Scan card spans full width in row 2 */
+.hero__inner .hero-mockup-wrap {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+/* Text alignment fixes */
+.hero__content .hero__actions { justify-content: flex-start !important; }
+.hero__content .hero__audits { text-align: left; }
+.hero__content .hero__audits-label { text-align: left; }
+.hero__content .hero__audit-btns { justify-content: flex-start; }
+.hero__content .hero__note { text-align: left; }
+@media (max-width: 860px) {
+  .hero__inner {
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto auto auto !important;
+    text-align: center !important;
+  }
+  .hero__content { grid-column: 1; grid-row: 2; align-items: center; text-align: center; }
+  .hero__mascot  { grid-column: 1; grid-row: 1; }
+  .hero__mascot img { max-width: 160px; }
+  .hero__inner .hero-mockup-wrap { grid-column: 1; grid-row: 3; }
+  .hero__content .hero__actions { justify-content: center !important; }
+  .hero__content .hero__audits  { text-align: center; }
+  .hero__content .hero__audit-btns { justify-content: center; }
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://jeevanai.co.in/#organization","name":"Jeevan AI","url":"https://jeevanai.co.in","logo":{"@type":"ImageObject","url":"https://jeevanai.co.in/logo.png","width":512,"height":512},"description":"AI visibility platform that tracks and improves how brands appear in ChatGPT, Perplexity, Gemini, and Claude answers. Built by practitioners in Noida, India.","address":{"@type":"PostalAddress","addressLocality":"Noida","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/company/jeevan-ai"]}
@@ -1240,6 +1301,10 @@ a.btn-primary, button.btn-primary {
         <a href="/tools/full-brand-audit.html" class="hero__audit-btn hero__audit-btn--full">Full AI Brand Audit <span>Free · 48 hrs</span></a>
       </div>
     </div>
+</div><!-- /hero__content -->
+<div class="hero__mascot">
+  <img src="/assets/robot-mascot.webp" alt="Jeevan AI mascot" loading="eager">
+</div>
 <!-- Product scan mockup -->
 <div class="hero-mockup-wrap">
   <div class="hero-mockup__ring"></div>
