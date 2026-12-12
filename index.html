@@ -1092,6 +1092,11 @@ a.btn-primary, button.btn-primary {
   position: relative;
   z-index: 1;
 }
+
+.hero-mockup__logo-img {
+  width: 22px; height: 22px; border-radius: 5px;
+  object-fit: cover; flex-shrink: 0;
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://jeevanai.co.in/#organization","name":"Jeevan AI","url":"https://jeevanai.co.in","logo":{"@type":"ImageObject","url":"https://jeevanai.co.in/logo.png","width":512,"height":512},"description":"AI visibility platform that tracks and improves how brands appear in ChatGPT, Perplexity, Gemini, and Claude answers. Built by practitioners in Noida, India.","address":{"@type":"PostalAddress","addressLocality":"Noida","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/company/jeevan-ai"]}
@@ -1147,8 +1152,7 @@ a.btn-primary, button.btn-primary {
         <div class="ring-cta ring-cta-2"></div>
         <div class="ring-cta ring-cta-3"></div>
         <a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-primary">Scan My Brand Free →</a>
-      </div>
-      <a href="/blog-index.html" class="btn-outline">Read the blog</a>
+      </div>
     </div>
     <p class="hero__note">Free scan · No credit card · Results in 10 minutes</p>
     <div class="hero__audits">
@@ -1170,28 +1174,28 @@ a.btn-primary, button.btn-primary {
     <div class="hero-mockup__rows">
       <div class="hero-mockup__row">
         <span class="hero-mockup__platform">
-          <svg class="hero-mockup__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="5" fill="#10a37f"/><path fill="white" d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.99 5.99 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.52 2.9A6.07 6.07 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07zM13.26 22.43a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.8.8 0 0 0 .39-.68V11.2l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.49zM3.6 18.3a4.47 4.47 0 0 1-.54-3.01l.14.08 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79A4.5 4.5 0 0 1 3.6 18.3zm-1.26-10.4a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86-5.84-3.37 2.02-1.17a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1V12.4a.79.79 0 0 0-.4-.67zm2.01-3.02-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.14-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.8.8 0 0 0-.39.68v0zm1.1-2.36 2.6-1.5 2.61 1.5v3l-2.6 1.5-2.61-1.5z"/></svg>ChatGPT
+          <img class="hero-mockup__logo-img" src="/assets/logos/chatgpt.png" alt="ChatGPT">ChatGPT
         </span>
         <div class="hero-mockup__bar-wrap"><div class="hero-mockup__bar hero-mockup__bar--good" id="scan-bar-1" style="width:0%"></div></div>
         <span class="hero-mockup__status hero-mockup__status--scanning" id="scan-status-1">···</span>
       </div>
       <div class="hero-mockup__row">
         <span class="hero-mockup__platform">
-          <svg class="hero-mockup__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gem-g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4285f4"/><stop offset="100%" stop-color="#9b59b6"/></linearGradient></defs><rect width="24" height="24" rx="5" fill="url(#gem-g)"/><path d="M12 3.5c0 4.14 4.36 8.5 8.5 8.5-4.14 0-8.5 4.36-8.5 8.5 0-4.14-4.36-8.5-8.5-8.5 4.14 0 8.5-4.36 8.5-8.5z" fill="white"/></svg>Gemini
+          <img class="hero-mockup__logo-img" src="/assets/logos/gemini.png" alt="Gemini">Gemini
         </span>
         <div class="hero-mockup__bar-wrap"><div class="hero-mockup__bar hero-mockup__bar--mid" id="scan-bar-2" style="width:0%"></div></div>
         <span class="hero-mockup__status hero-mockup__status--scanning" id="scan-status-2">···</span>
       </div>
       <div class="hero-mockup__row">
         <span class="hero-mockup__platform">
-          <svg class="hero-mockup__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="5" fill="#d97757"/><path d="M8.5 17L12 7l3.5 10H14l-.8-2.4H10.8L10 17H8.5zm2.7-3.6h1.6L12 9.8l-.8 3.6z" fill="white"/></svg>Claude
+          <img class="hero-mockup__logo-img" src="/assets/logos/claude.png" alt="Claude">Claude
         </span>
         <div class="hero-mockup__bar-wrap"><div class="hero-mockup__bar hero-mockup__bar--low" id="scan-bar-3" style="width:0%"></div></div>
         <span class="hero-mockup__status hero-mockup__status--scanning" id="scan-status-3">···</span>
       </div>
       <div class="hero-mockup__row">
         <span class="hero-mockup__platform">
-          <svg class="hero-mockup__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="5" fill="#1c2333"/><path d="M12 4l5 3.5v4L12 15 7 11.5v-4L12 4z" stroke="#20c5aa" stroke-width="1.2" fill="none"/><line x1="12" y1="4" x2="12" y2="20" stroke="#20c5aa" stroke-width="1.2"/><line x1="7" y1="11.5" x2="17" y2="11.5" stroke="#20c5aa" stroke-width="1.2"/></svg>Perplexity
+          <img class="hero-mockup__logo-img" src="/assets/logos/perplexity.png" alt="Perplexity">Perplexity
         </span>
         <div class="hero-mockup__bar-wrap"><div class="hero-mockup__bar hero-mockup__bar--mid" id="scan-bar-4" style="width:0%"></div></div>
         <span class="hero-mockup__status hero-mockup__status--scanning" id="scan-status-4">···</span>
