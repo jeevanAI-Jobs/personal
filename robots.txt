@@ -3,7 +3,6 @@ Allow: /
 
 Sitemap: https://jeevanai.co.in/sitemap.xml
 
-# AI Bot Access - Allow all
 User-agent: GPTBot
 Allow: /
 
