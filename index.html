@@ -1010,6 +1010,92 @@ section + section,
   pointer-events: none;
 }
 .hero-mockup-wrap { position: relative; display: inline-block; width: 100%; }
+
+/* === Hero background orbs animation === */
+.hero-bg-orbs {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-bg-orbs::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0;
+  animation: orb-float linear infinite;
+}
+.orb-1 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(14,165,233,0.22) 0%, rgba(14,165,233,0.04) 60%, transparent 80%);
+  top: -120px; left: -80px;
+  animation-duration: 18s;
+  animation-delay: 0s;
+  animation-name: orb-float-1;
+}
+.orb-2 {
+  width: 420px; height: 420px;
+  background: radial-gradient(circle, rgba(99,102,241,0.18) 0%, rgba(99,102,241,0.04) 60%, transparent 80%);
+  top: 60px; right: -60px;
+  animation-duration: 22s;
+  animation-delay: -6s;
+  animation-name: orb-float-2;
+}
+.orb-3 {
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(20,184,166,0.15) 0%, rgba(20,184,166,0.03) 60%, transparent 80%);
+  bottom: 20px; left: 30%;
+  animation-duration: 16s;
+  animation-delay: -10s;
+  animation-name: orb-float-3;
+}
+.orb-4 {
+  width: 240px; height: 240px;
+  background: radial-gradient(circle, rgba(56,189,248,0.12) 0%, transparent 70%);
+  top: 40%; right: 20%;
+  animation-duration: 14s;
+  animation-delay: -4s;
+  animation-name: orb-float-4;
+}
+@keyframes orb-float-1 {
+  0%   { opacity:0; transform: translate(0px, 0px) scale(1); }
+  10%  { opacity:1; }
+  50%  { transform: translate(60px, 80px) scale(1.08); }
+  90%  { opacity:1; }
+  100% { opacity:0; transform: translate(0px, 0px) scale(1); }
+}
+@keyframes orb-float-2 {
+  0%   { opacity:0; transform: translate(0px, 0px) scale(1); }
+  10%  { opacity:1; }
+  40%  { transform: translate(-50px, 60px) scale(1.05); }
+  70%  { transform: translate(-20px, 100px) scale(0.95); }
+  90%  { opacity:1; }
+  100% { opacity:0; transform: translate(0px, 0px) scale(1); }
+}
+@keyframes orb-float-3 {
+  0%   { opacity:0; transform: translate(0px, 0px) scale(1); }
+  10%  { opacity:1; }
+  50%  { transform: translate(40px, -50px) scale(1.1); }
+  90%  { opacity:1; }
+  100% { opacity:0; transform: translate(0px, 0px) scale(1); }
+}
+@keyframes orb-float-4 {
+  0%   { opacity:0; transform: translate(0px, 0px) scale(1); }
+  10%  { opacity:1; }
+  50%  { transform: translate(-30px, -40px) scale(1.15); }
+  90%  { opacity:1; }
+  100% { opacity:0; transform: translate(0px, 0px) scale(1); }
+}
+/* Ensure hero inner content stays above orbs */
+.hero__inner { position: relative; z-index: 1; }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://jeevanai.co.in/#organization","name":"Jeevan AI","url":"https://jeevanai.co.in","logo":{"@type":"ImageObject","url":"https://jeevanai.co.in/logo.png","width":512,"height":512},"description":"AI visibility platform that tracks and improves how brands appear in ChatGPT, Perplexity, Gemini, and Claude answers. Built by practitioners in Noida, India.","address":{"@type":"PostalAddress","addressLocality":"Noida","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/company/jeevan-ai"]}
@@ -1054,6 +1140,13 @@ section + section,
 
 <!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+  
   <div class="hero__inner">
     <div class="hero__badge"><div class="hero__badge-dot"></div> Built in Noida · Global Platform</div>
     <h1 id="hero-title">Is your brand <em>alive</em> in AI search?</h1>
