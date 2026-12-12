@@ -202,7 +202,7 @@ a{color:inherit;text-decoration:none}
     <h2>Tell us about your Shopify store</h2>
     <p class="form-lead">We work with Shopify stores worldwide. Share your details and Shiv will reach out within one business day.</p>
     <div class="card" id="shopifyFormCard">
-      <form id="shopifyForm">
+      <form id="shopifyForm" data-jeevan-form data-subject="Shopify AI Consultation Request - Jeevan AI">
         <div class="field">
           <label for="brandName">Store or brand name</label>
           <input type="text" id="brandName" name="brandName" placeholder="e.g. Acme Goods" required autocomplete="off">
@@ -219,7 +219,7 @@ a{color:inherit;text-decoration:none}
           <label for="context">What do you sell? <span style="font-weight:400;color:rgba(255,255,255,0.4)">(1 line — helps us assess fit)</span></label>
           <input type="text" id="context" name="context" placeholder="e.g. skincare for women, US market, mid-market price point" autocomplete="off">
         </div>
-        <button type="submit" class="btn-submit" id="shopifySubmitBtn">Request a Shopify AI Consultation &rarr;</button>
+        <button type="submit" class="btn-submit" id="shopifySubmitBtn" data-label="Request a Shopify AI Consultation →">Request a Shopify AI Consultation &rarr;</button>
         <p class="hint">We review every request personally. No spam, no sales pitch.</p>
         <div class="err" id="shopifyErrMsg"></div>
       </form>
@@ -241,5 +241,51 @@ a{color:inherit;text-decoration:none}
   <a href="/privacy.html">Privacy</a></span>
 </footer>
 <script src="/assets/modern.js" defer></script>
+
+<script>
+(function() {
+  var forms = document.querySelectorAll('form[data-jeevan-form]');
+  forms.forEach(function(form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      var subject = form.getAttribute('data-subject') || 'New Form Submission - Jeevan AI';
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+
+      var data = new FormData(form);
+      data.append('_subject', subject);
+      data.append('_captcha', 'false');
+      data.append('_template', 'table');
+
+      fetch('https://formsubmit.co/ajax/jeevanaijobs@gmail.com', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: data
+      })
+      .then(function(r) { return r.json(); })
+      .then(function(res) {
+        if (res.success === 'true' || res.success === true) {
+          form.style.display = 'none';
+          var msg = document.getElementById('form-success-msg');
+          if (!msg) {
+            msg = document.createElement('div');
+            msg.id = 'form-success-msg';
+            msg.style.cssText = 'text-align:center;padding:40px 24px;background:rgba(74,222,128,0.1);border:1px solid rgba(74,222,128,0.3);border-radius:16px;margin-top:24px';
+            form.parentNode.insertBefore(msg, form.nextSibling);
+          }
+          msg.innerHTML = '<div style="font-size:2rem;margin-bottom:12px">✅</div><h3 style="color:#4ade80;margin:0 0 8px">Submitted successfully!</h3><p style="color:rgba(255,255,255,0.7);margin:0">We will get back to you within 1 business day.</p>';
+        } else {
+          if (btn) { btn.disabled = false; btn.textContent = btn.getAttribute('data-label') || 'Submit'; }
+          alert('Something went wrong. Please try again or email us at ' + 'jeevanaijobs@gmail.com');
+        }
+      })
+      .catch(function() {
+        if (btn) { btn.disabled = false; btn.textContent = btn.getAttribute('data-label') || 'Submit'; }
+        alert('Network error. Please try again.');
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
