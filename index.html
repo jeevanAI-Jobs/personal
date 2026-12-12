@@ -1125,6 +1125,55 @@ a.btn-primary, button.btn-primary {
 .hero__audit-btn--full {
   animation-delay: 1.2s;
 }
+
+/* === 2-column hero with robot mascot === */
+.hero__inner {
+  display: grid !important;
+  grid-template-columns: 1fr 320px !important;
+  align-items: center !important;
+  gap: 56px !important;
+  max-width: 1100px !important;
+  margin: 0 auto !important;
+  padding: 0 24px !important;
+}
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+.hero__content .hero__actions { justify-content: flex-start !important; }
+.hero__content .hero__audits  { text-align: left; }
+.hero__content .hero__audits-label { text-align: left; }
+.hero__content .hero__note    { text-align: left; }
+.hero__mascot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero__mascot img {
+  width: 100%;
+  max-width: 320px;
+  filter: drop-shadow(0 0 48px rgba(14,165,233,0.35));
+  animation: mascot-float 4s ease-in-out infinite;
+}
+@keyframes mascot-float {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-14px); }
+}
+@media (max-width: 860px) {
+  .hero__inner {
+    grid-template-columns: 1fr !important;
+    text-align: center !important;
+    gap: 32px !important;
+  }
+  .hero__mascot { order: -1; }
+  .hero__mascot img { width: 180px; }
+  .hero__content { align-items: center; }
+  .hero__content .hero__actions { justify-content: center !important; }
+  .hero__content .hero__audits  { text-align: center; }
+  .hero__content .hero__note    { text-align: center; }
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://jeevanai.co.in/#organization","name":"Jeevan AI","url":"https://jeevanai.co.in","logo":{"@type":"ImageObject","url":"https://jeevanai.co.in/logo.png","width":512,"height":512},"description":"AI visibility platform that tracks and improves how brands appear in ChatGPT, Perplexity, Gemini, and Claude answers. Built by practitioners in Noida, India.","address":{"@type":"PostalAddress","addressLocality":"Noida","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/company/jeevan-ai"]}
@@ -1171,6 +1220,7 @@ a.btn-primary, button.btn-primary {
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-bg-orbs" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div><div class="orb orb-4"></div></div>
   <div class="hero__inner">
+<div class="hero__content">
     <div class="hero__badge"><div class="hero__badge-dot"></div> Built in Noida · Global Platform</div>
     <h1 id="hero-title">Is your brand <em>alive</em> in AI search?</h1>
     <p class="hero__sub">Jeevan AI scans your brand across 5 AI platforms, scores you on the buying factors that determine who gets recommended, and generates a 4-week content plan to close the gaps.</p>
@@ -1766,3 +1816,8 @@ a.btn-primary, button.btn-primary {
 
 </body>
 </html>
+</div>
+<div class="hero__mascot">
+  <img src="/assets/robot-mascot.webp" alt="Jeevan AI mascot" loading="eager">
+</div>
+
