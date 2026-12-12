@@ -1128,32 +1128,47 @@ a.btn-primary, button.btn-primary {
 
 
 
-/* === Robot mascot: absolute right side of hero === */
-.hero { position: relative; }
+
+/* === Robot mascot: absolute right of hero === */
 .hero__mascot {
   position: absolute;
-  right: 4%;
+  right: 3%;
   top: 50%;
   transform: translateY(-50%);
-  width: 260px;
+  width: 380px;
   pointer-events: none;
   z-index: 2;
 }
 .hero__mascot img {
   width: 100%;
   display: block;
-  filter: drop-shadow(0 0 48px rgba(14,165,233,0.45));
+  /* blend dark bg of webp with dark page — removes the box */
+  mix-blend-mode: lighten;
   animation: mascot-float 4s ease-in-out infinite;
 }
 @keyframes mascot-float {
-  0%,100% { transform: translateY(0); }
-  50%     { transform: translateY(-14px); }
+  0%,100% { transform: translateY(0px); }
+  50%     { transform: translateY(-16px); }
 }
-/* Keep text centered as before */
-.hero__content { display: contents; }
-/* Hide mascot on narrow screens where it would overlap */
+/* Restore hero text centering — hero__content was set to display:contents */
+.hero__content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  position: relative;
+  z-index: 1;
+}
+/* Shrink hero__inner max-width to leave room for mascot on wide screens */
+.hero__inner {
+  max-width: 640px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-right: 0 !important;
+}
 @media (max-width: 1024px) {
   .hero__mascot { display: none !important; }
+  .hero__inner  { max-width: 580px !important; }
 }
 </style>
 <script type="application/ld+json">
