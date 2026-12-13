@@ -39,7 +39,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="/assets/modern.css"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -80,134 +80,367 @@
   ]
 }
 </script>
+
+
+</head>
+<body>
+<nav class="nav">
+<div class="nav__inner">
+<a href="/" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" width="28" height="28">Jeevan AI</a>
+<div class="nav__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility Hub</a>
+<a href="/#features">Features</a>
+<a href="/#pricing">Pricing</a>
+</div>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Go to Dashboard</a>
+</div>
+</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/index.html">Home</a><span>&#8250;</span>
+  <a href="/blog-index.html">Blog</a><span>&#8250;</span>
+  <span>Shopify AI Visibility Checklist 2026</span>
+</nav>
+
+<header class="article-hero">
+  <div class="article-hero__label">Checklist &middot; Shopify AI</div>
+  <h1>Shopify AI Visibility Checklist 2026: 12 Steps Before ChatGPT Ignores Your Store</h1>
+  <div class="article-hero__meta">
+    <span>By Shiv</span>
+    <span>December 2026</span>
+    <span>6 min read</span>
+  </div>
+  <p class="article-hero__desc">A practical, step-by-step checklist for Shopify store owners who want their products found by ChatGPT, Perplexity, and Google AI Mode. No developer required for most steps.</p>
+</header>
+
+<main class="article-body">
+
+  <p>Most Shopify stores are invisible to AI agents, not because they sell the wrong things, but because their product data is formatted for humans, not machines. AI assistants do not browse. They retrieve. If your store&rsquo;s data is not structured for retrieval, you will not appear in AI-powered product recommendations regardless of how good your products are.</p>
+
+  <p>This checklist covers the 12 highest-impact changes a Shopify store can make to improve AI visibility. Work through them in order. The first four have the biggest effect and can be done in a single afternoon.</p>
+
+  <h2>Foundation: Machine Indexing (Steps 1&ndash;4)</h2>
+
+  <ul class="checklist">
+    <li>
+      <div>
+        <strong>1. Submit your sitemap to Bing Webmaster Tools</strong>
+        ChatGPT Shopping pulls primarily from Bing&rsquo;s index. Go to <a href="https://www.bing.com/webmasters" rel="nofollow noopener" target="_blank">bing.com/webmasters</a>, verify your domain with the meta tag method, and submit <code>yourstore.com/sitemap.xml</code>. If you have more than 1,000 products, also submit your product-specific sitemap separately.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>2. Create an llms.txt file</strong>
+        Place a plain-text file at <code>yourstore.com/llms.txt</code> that lists your store name, what you sell, your main product categories with URLs, your return and shipping policy URL, and your top 10&ndash;20 products. This is the clearest signal you can give an AI crawler about what your store offers. Use <a href="/tools/llms-txt-generator.html">Jeevan AI&rsquo;s free llms.txt generator</a> to build one in under 5 minutes.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>3. Verify your robots.txt is not blocking AI crawlers</strong>
+        Check <code>yourstore.com/robots.txt</code>. If it has a blanket <code>Disallow: /</code> for <code>User-agent: *</code>, or if it blocks <code>GPTBot</code>, <code>PerplexityBot</code>, or <code>anthropic-ai</code>, AI crawlers cannot read your store. Use <a href="/tools/robots-txt-checker.html">Jeevan AI&rsquo;s robots.txt checker</a> to scan for blocked crawlers.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>4. Set a canonical URL on every product page</strong>
+        Shopify creates duplicate URLs for products that appear in multiple collections (<code>/products/item</code> and <code>/collections/x/products/item</code>). Use the canonical tag to point all variants to the main product URL. This prevents AI crawlers from indexing duplicate versions with diluted signals.
+      </div>
+    </li>
+  </ul>
+
+  <h2>Structured Data: Schema Markup (Steps 5&ndash;8)</h2>
+
+  <ul class="checklist">
+    <li>
+      <div>
+        <strong>5. Audit your Product schema for completeness</strong>
+        Test your top 10 product pages with <a href="https://search.google.com/test/rich-results" rel="nofollow noopener" target="_blank">Google&rsquo;s Rich Results Test</a>. Every product page should have: <code>name</code>, <code>description</code>, <code>image</code>, <code>brand</code>, <code>sku</code>, <code>offers</code> (with price and availability), and <code>aggregateRating</code>. Missing fields are the most common reason products are skipped by AI agents.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>6. Add a MerchantReturnPolicy schema block</strong>
+        AI agents increasingly filter by return policy, especially for apparel. Add a <code>MerchantReturnPolicy</code> schema block to your store with <code>returnPolicyCategory</code>, <code>merchantReturnDays</code>, and <code>returnMethod</code>. This can be added via your theme&rsquo;s JSON-LD script or a Shopify app.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>7. Add Organisation schema to your homepage</strong>
+        Add an <code>Organization</code> schema block to your homepage that includes your store name, URL, logo, description, and contact email. This helps AI agents establish your store as a known entity rather than an anonymous URL with products attached to it.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>8. Mark up your shipping and delivery policy</strong>
+        Add a <code>ShippingDeliveryTime</code> element inside your product <code>Offer</code> schema. Include handling time, minimum and maximum transit days, and eligible regions. Free shipping threshold and express delivery options should be explicitly marked if offered.
+      </div>
+    </li>
+  </ul>
+
+  <h2>Product Data Quality (Steps 9&ndash;11)</h2>
+
+  <ul class="checklist">
+    <li>
+      <div>
+        <strong>9. Rewrite product titles for AI query matching</strong>
+        Think about how a buyer asks an AI assistant. "Organic cotton baby blanket, 70 &times; 90 cm, certified GOTS, machine washable" answers an agent&rsquo;s filtering criteria directly. "Soft Baby Blanket &ndash; White" does not. Prioritise your top 20 products by revenue and rewrite their titles to include material, dimensions, key certifications, and use case.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>10. Use Shopify metafields for structured attributes</strong>
+        Use <a href="https://help.shopify.com/en/manual/custom-data/metafields" rel="nofollow noopener" target="_blank">Shopify metafields</a> to store attributes that matter to buyers: material composition, country of origin, age range, care instructions, dimensions, weight, compatibility. These feed the GS1-compatible taxonomy that agentic commerce systems use to match products to complex queries.
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>11. Build a Shopify Knowledge Base</strong>
+        Upload structured content to the Shopify Knowledge Base app: size guides, sustainability statements, comparison FAQs ("How does this compare to X?"), and use case pages ("Best for: runners training for a marathon on a budget"). AI agents treat Knowledge Base content as authoritative answers to buyer questions, not as marketing copy.
+      </div>
+    </li>
+  </ul>
+
+  <h2>Measurement (Step 12)</h2>
+
+  <ul class="checklist">
+    <li>
+      <div>
+        <strong>12. Track your AI visibility every week</strong>
+        None of the above improvements will compound unless you measure whether they are working. Build a fixed set of 10&ndash;20 buyer queries that represent how your customers describe what they want. Run those queries in ChatGPT, Perplexity, and Google AI Mode each week. Record whether your store appears, at what position, and whether a competitor appears instead. <a href="/shopify-agentic-commerce/">Jeevan AI&rsquo;s Shopify AI visibility service</a> automates this tracking and surfaces the trend data you need to prioritise your next improvement.
+      </div>
+    </li>
+  </ul>
+
+  <div class="callout">
+    <p><strong>Where most stores stop:</strong> steps 1&ndash;4 alone put you ahead of roughly 80% of Shopify stores. Steps 5&ndash;11 put you in the top tier. Step 12 is what separates stores that keep improving from stores that do the work once and wonder why results plateau.</p>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>What is AI visibility for a Shopify store?</h3>
+  <p>It is how often and how prominently your store appears when buyers ask AI assistants for product recommendations. Unlike SEO rankings, AI visibility measures how often an AI names or cites your store in a response.</p>
+
+  <h3>What does llms.txt do for a Shopify store?</h3>
+  <p>It is a plain-text guide for AI crawlers that tells them what your store sells and which pages matter. Stores with an llms.txt are more accurately understood and cited by AI assistants. <a href="/tools/llms-txt-generator.html">Generate yours free here.</a></p>
+
+  <h3>Does Shopify automatically add schema markup?</h3>
+  <p>Basic schema is included in most themes, but common gaps include missing review counts, incomplete availability status, absent return policy, and no brand entity. Audit with Google&rsquo;s Rich Results Test to find what is missing.</p>
+
+  <h3>How often should I check my AI visibility?</h3>
+  <p>At minimum, monthly. Weekly tracking on a fixed query set gives you a trend line that shows whether recent changes are working. <a href="https://dashboard.jeevanai.co.in/auth/login">Jeevan AI</a> automates this across ChatGPT, Perplexity, and Google AI Mode.</p>
+
+</main>
+<section class="cta-strip" aria-labelledby="cta-heading">
+  <div class="cta-strip__inner">
+    <h2 class="cta-strip__title" id="cta-heading">See if ChatGPT recommends your Shopify store</h2>
+    <p class="cta-strip__sub">Track your AI visibility across ChatGPT, Perplexity and Google AI Mode. Free to start.</p>
+    <a href="https://dashboard.jeevanai.co.in/auth/login">Run Free Scan &rarr;</a>
+  </div>
+</section><footer class="footer">
+<div class="footer__inner">
+<span class="footer__brand">&#169; 2026 Jeevan AI. All rights reserved.</span>
+<nav class="footer__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility</a>
+<a href="/#features">Features</a>
+<a href="https://dashboard.jeevanai.co.in/auth/login">Sign In</a>
+</nav>
+</div>
+</footer>
+<script src="/assets/modern.js" defer></script>
+</body>
+</html<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#ffffff;--bg-card:#ffffff;--bg-card-hover:#f9fafb;
-  --border:#e5e7eb;--border-hover:rgba(99,102,241,0.45);
-  --accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--accent-glow:rgba(99,102,241,0.06);
-  --text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;
-  --tag-bg:rgba(99,102,241,0.1);--tag-text:#4f46e5;
-  --white:#ffffff;--radius:12px;--radius-sm:8px;
-  --font-sans:'DM Sans','Inter',system-ui,sans-serif;
-  --font-serif:'DM Serif Display',Georgia,serif;
-  --max-w:1180px;--prose-w:720px;
-}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0f1117;--bg-card:#1a1d2e;--bg-card-hover:#22263a;
-  --border:rgba(255,255,255,0.08);--border-hover:rgba(99,102,241,0.5);
-  --accent:#818cf8;--accent-dim:rgba(129,140,248,0.12);--accent-glow:rgba(129,140,248,0.06);
-  --text:#f1f5f9;--text-dim:#94a3b8;--text-muted:#64748b;
-  --tag-bg:rgba(129,140,248,0.15);--tag-text:#a5b4fc;
-  color-scheme:dark;
-}}
-:root[data-theme="dark"]{
-  --bg:#0f1117;--bg-card:#1a1d2e;--bg-card-hover:#22263a;
-  --border:rgba(255,255,255,0.08);--border-hover:rgba(99,102,241,0.5);
-  --accent:#818cf8;--accent-dim:rgba(129,140,248,0.12);--accent-glow:rgba(129,140,248,0.06);
-  --text:#f1f5f9;--text-dim:#94a3b8;--text-muted:#64748b;
-  --tag-bg:rgba(129,140,248,0.15);--tag-text:#a5b4fc;
-  color-scheme:dark;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-body{background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:16px;line-height:1.75;}
-a{color:var(--accent);text-decoration:none;}
-a:hover{text-decoration:underline;}
-img{max-width:100%;}
-
-/* NAV */
-.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.92);border-bottom:1px solid var(--border);backdrop-filter:blur(12px);}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav{background:rgba(15,17,23,0.92);}}
-:root[data-theme="dark"] .nav{background:rgba(15,17,23,0.92);}
-.nav__inner{max-width:var(--max-w);margin:0 auto;padding:0 24px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
-.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:var(--text);}
-.nav__logo:hover{text-decoration:none;}
-.nav__links{display:flex;align-items:center;gap:24px;list-style:none;}
-.nav__links a{font-size:0.9rem;font-weight:500;color:var(--text-dim);}
-.nav__links a:hover{color:var(--accent);text-decoration:none;}
-.nav__cta{padding:8px 18px;background:var(--accent);color:#fff!important;border-radius:8px;font-weight:600;font-size:0.88rem;}
-.nav__cta:hover{opacity:0.88;text-decoration:none!important;}
-
-/* ARTICLE */
-.article-hero{padding:72px 24px 48px;text-align:center;max-width:var(--prose-w);margin:0 auto;}
-.article-hero__label{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);margin-bottom:12px;}
-.article-hero h1{font-family:var(--font-serif);font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;margin-bottom:16px;text-wrap:balance;}
-.article-hero__meta{font-size:0.85rem;color:var(--text-muted);display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;}
-.article-hero__desc{font-size:1.05rem;color:var(--text-dim);line-height:1.8;max-width:640px;margin:0 auto;}
-
-.article-body{max-width:var(--prose-w);margin:0 auto;padding:0 24px 80px;}
-.article-body h2{font-family:var(--font-serif);font-size:1.6rem;line-height:1.25;margin:48px 0 16px;color:var(--text);}
-.article-body h3{font-size:1.1rem;font-weight:700;margin:32px 0 12px;color:var(--text);}
-.article-body p{margin-bottom:20px;color:var(--text-dim);line-height:1.85;}
-.article-body ul,.article-body ol{margin:0 0 20px 24px;color:var(--text-dim);line-height:1.85;}
-.article-body li{margin-bottom:8px;}
-.article-body strong{color:var(--text);font-weight:600;}
-.article-body a{color:var(--accent);}
-.article-body .callout{background:var(--accent-dim);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:16px 20px;margin:28px 0;}
-.article-body .callout p{margin:0;color:var(--text);}
-
-/* CHECKLIST */
-.checklist{list-style:none;margin-left:0!important;}
-.checklist li{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:10px;background:var(--bg-card);}
-.checklist li::before{content:"☐";font-size:1.1rem;color:var(--accent);flex-shrink:0;margin-top:1px;}
-.checklist li strong{display:block;font-weight:600;color:var(--text);margin-bottom:2px;}
-
-/* COMPARE TABLE */
-.compare-table-wrap{overflow-x:auto;margin:32px 0;}
-.compare-table{width:100%;border-collapse:collapse;font-size:0.92rem;}
-.compare-table th{background:var(--accent-dim);color:var(--text);font-weight:700;padding:12px 16px;text-align:left;border-bottom:2px solid var(--border);}
-.compare-table th.jeevan{background:var(--accent);color:#fff;}
-.compare-table td{padding:11px 16px;border-bottom:1px solid var(--border);color:var(--text-dim);vertical-align:top;}
-.compare-table tr:hover td{background:var(--bg-card-hover);}
-.yes{color:#16a34a;font-weight:600;}
-.no{color:#dc2626;}
-.part{color:#d97706;}
-
-/* VERDICT BOX */
-.verdict{background:linear-gradient(135deg,var(--accent-dim),var(--bg-card));border:1px solid var(--border-hover);border-radius:var(--radius);padding:28px 32px;margin:40px 0;}
-.verdict h3{font-family:var(--font-serif);font-size:1.3rem;margin-bottom:12px;color:var(--text);}
-.verdict p{color:var(--text-dim);margin:0;}
-
-/* CTA STRIP */
-.cta-strip{background:linear-gradient(135deg,#4f46e5 0%,#7c3aed 100%);padding:72px 24px;text-align:center;}
-.cta-strip__inner{max-width:640px;margin:0 auto;}
-.cta-strip__title{font-family:var(--font-serif);font-size:clamp(1.8rem,3vw,2.4rem);color:#fff;margin-bottom:12px;}
-.cta-strip__sub{color:rgba(255,255,255,0.8);font-size:1rem;margin-bottom:28px;}
-.cta-strip a{display:inline-block;padding:14px 32px;background:#fff;color:#4f46e5;border-radius:10px;font-weight:700;font-size:1rem;}
-.cta-strip a:hover{opacity:0.92;text-decoration:none;}
-
-/* FOOTER */
-.footer{background:var(--bg-card);border-top:1px solid var(--border);padding:60px 24px 32px;}
-.footer__inner{max-width:var(--max-w);margin:0 auto;}
-.footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px;}
-@media(max-width:768px){.footer__grid{grid-template-columns:1fr 1fr;}.footer__brand{grid-column:1/-1;}}
-.footer__brand .nav__logo{margin-bottom:12px;}
-.footer__brand p{font-size:0.85rem;color:var(--text-muted);line-height:1.7;}
-.footer__col h5{font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:14px;}
-.footer__col ul{list-style:none;}
-.footer__col li{margin-bottom:8px;}
-.footer__col a{font-size:0.88rem;color:var(--text-dim);}
-.footer__col a:hover{color:var(--accent);}
-.footer__bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;gap:24px;flex-wrap:wrap;font-size:0.8rem;color:var(--text-muted);}
-
-/* BREADCRUMB */
-.breadcrumb{max-width:var(--prose-w);margin:0 auto;padding:16px 24px 0;font-size:0.82rem;color:var(--text-muted);}
-.breadcrumb a{color:var(--text-muted);}
-.breadcrumb a:hover{color:var(--accent);}
-.breadcrumb span{margin:0 6px;}
-
-@media(max-width:640px){
-  .nav__links{display:none;}
-  .article-hero{padding:48px 24px 32px;}
-}
-
+:root{--bg:#ffffff;--bg-card:#ffffff;--bg-card-hover:#f9fafb;--border:#e5e7eb;--accent:#0f766e;--accent-dim:rgba(13,148,136,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--white:#ffffff;--radius:12px;--radius-sm:8px;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--font-mono:'JetBrains Mono',monospace;--max-w:1180px;--prose-w:720px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.nav__links{display:flex;align-items:center;gap:6px}
+.nav__links a{padding:7px 14px;border-radius:8px;font-size:0.875rem;color:var(--text-dim);transition:all 0.2s}
+.nav__links a:hover{color:var(--text);background:rgba(0,0,0,0.05)}
+.nav__links a.active{color:#0f766e}
+.nav__cta{padding:8px 18px;border-radius:8px;background:#0f766e;color:#fff;font-size:0.875rem;font-weight:600;transition:opacity 0.2s}
+.nav__cta:hover{opacity:0.88}
+.article-hero{background:linear-gradient(135deg,#042f2e 0%,#0f766e 55%,#14b8a6 100%);padding:64px 24px 72px}
+.article-hero__inner{max-width:var(--prose-w);margin:0 auto}
+.article-hero__breadcrumb{display:flex;align-items:center;gap:8px;font-size:0.8rem;margin-bottom:28px;color:#fff}
+.article-hero__breadcrumb a{color:#fff;opacity:0.8}.article-hero__breadcrumb a:hover{opacity:1}
+.article-hero__breadcrumb span{color:rgba(255,255,255,0.5)}
+.article-hero__meta{display:flex;align-items:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.article-hero__meta span{color:rgba(255,255,255,0.58)}
+.post-tag{padding:3px 10px;border-radius:100px;font-size:0.72rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;background:rgba(255,255,255,0.15);color:#fff}
+.article-hero__title{font-family:var(--font-serif);font-size:clamp(1.9rem,3.5vw,2.6rem);line-height:1.18;letter-spacing:-0.02em;color:#fff;margin-bottom:20px}
+.article-hero__subtitle{font-size:1.1rem;color:rgba(255,255,255,0.84);line-height:1.65;margin-bottom:0;max-width:620px}
+.article-wrap{max-width:var(--max-w);margin:0 auto;padding:64px 24px 96px;display:grid;grid-template-columns:var(--prose-w) 1fr;gap:64px;align-items:start}
+.article-prose{max-width:var(--prose-w)}
+.summary-block{background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:20px 24px;margin-bottom:40px}
+.summary-block p{font-size:0.95rem;color:var(--text-dim);line-height:1.65;margin:0}
+.article-intro p,.article-section p,.article-conclusion p{font-size:1.05rem;line-height:1.85;color:#374151;margin-bottom:1.3rem}
+.article-intro{margin-bottom:48px}
+.article-section{margin-bottom:48px}
+.article-section h2{font-family:var(--font-serif);font-size:1.5rem;line-height:1.25;color:#111827;margin-bottom:16px;margin-top:2.5rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb}
+.article-section h3{font-size:1.2rem;font-weight:600;color:#1f2937;margin:1.75rem 0 0.6rem}
+.article-section ul{margin:0 0 1.3rem 1.3rem;color:#374151;font-size:1.02rem;line-height:1.8}
+.article-section ul li{margin-bottom:6px}
+.article-section ul.bullets,.article-section ol.bullets{margin:0 0 1.3rem 1.3rem}
+.citation-ready{background:linear-gradient(135deg,rgba(99,102,241,0.07) 0%,rgba(99,102,241,0.02) 100%);border:1px solid rgba(99,102,241,0.2);border-radius:8px;padding:18px 22px;margin:20px 0}
+.citation-ready p{font-size:0.95rem;line-height:1.7;color:var(--text);margin:0}
+.insight-box{background:#f0fdfa;border:1px solid #99f6e4;border-left:3px solid #0f766e;border-radius:0 8px 8px 0;padding:18px 22px;margin:24px 0}
+.insight-box p{font-size:0.925rem;color:#134e4a;line-height:1.65;margin:0}
+.warn-box{background:#fef2f2;border:1px solid #fecaca;border-left:3px solid #ef4444;border-radius:0 8px 8px 0;padding:18px 22px;margin:24px 0}
+.warn-box p{font-size:0.925rem;color:#7f1d1d;line-height:1.65;margin:0}
+.data-table,.signal-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:0.875rem}
+.data-table th,.signal-table th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);background:#f0fdfa;color:#0f766e;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em}
+.data-table td,.signal-table td{padding:12px 14px;border-bottom:1px solid var(--border);color:var(--text-dim);vertical-align:top;line-height:1.55}
+.data-table tr:last-child td,.signal-table tr:last-child td{border-bottom:none}
+.data-table td:first-child,.signal-name{font-weight:600;color:var(--text)}
+.signal-score{font-family:var(--font-mono);font-size:0.8rem;color:var(--accent)}
+.step-list,.article-section ol{list-style:none;counter-reset:step-counter;padding:0;margin:20px 0}
+.step-list li,.article-section ol li{counter-increment:step-counter;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border);font-size:0.975rem;color:var(--text-dim);line-height:1.65}
+.step-list li:last-child,.article-section ol li:last-child{border-bottom:none}
+.step-list li::before,.article-section ol li::before{content:counter(step-counter);min-width:26px;height:26px;border-radius:50%;background:rgba(13,148,136,0.1);border:1px solid rgba(13,148,136,0.25);color:var(--accent);font-size:0.75rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.step-list li strong,.article-section ol li strong{color:var(--text)}
+.article-divider{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.example{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.93rem;color:#334155;line-height:1.7}
+.example strong{color:#0f172a}
+code{font-family:var(--font-mono);font-size:0.86em;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:4px;padding:1px 5px;color:#0f172a}
+p code,li code{overflow-wrap:anywhere;word-break:break-word}
+.content-link{color:#0f766e;text-decoration:underline;text-decoration-color:rgba(13,148,136,0.3);text-underline-offset:2px;transition:text-decoration-color 0.2s}
+.content-link:hover{text-decoration-color:#0f766e}
+.faq-section{margin-bottom:48px}
+.faq-section h2{font-family:var(--font-serif);font-size:1.4rem;color:#111827;margin-bottom:24px}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-size:0.975rem;font-weight:600;color:#111827;margin-bottom:10px;line-height:1.45}
+.faq-a{font-size:0.925rem;color:var(--text-dim);line-height:1.7;margin:0}
+.article-conclusion{margin-bottom:48px}
+.inline-cta{background:linear-gradient(135deg,rgba(13,148,136,0.07) 0%,rgba(13,148,136,0.03) 100%);border:1px solid rgba(13,148,136,0.22);border-radius:12px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:40px 0}
+.inline-cta__text p{font-size:0.875rem;color:var(--text-muted);margin-top:4px}
+.inline-cta__text strong{font-size:1rem;color:#111827}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;background:linear-gradient(135deg,#0f766e 0%,#0d9488 100%);color:#fff;font-size:0.875rem;font-weight:600;white-space:nowrap;transition:opacity 0.2s;box-shadow:0 2px 6px rgba(13,148,136,0.38)}
+.btn-primary:hover{opacity:0.93}
+.article-sidebar{position:sticky;top:88px}
+.sidebar-toc{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;margin-bottom:24px}
+.sidebar-toc h4{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:16px}
+.toc-list{list-style:none}
+.toc-list li{padding:4px 0}
+.toc-list a{font-size:0.82rem;color:var(--text-dim);transition:color 0.2s;line-height:1.4;display:block}
+.toc-list a:hover{color:#0f766e}
+.sidebar-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;text-align:center}
+.sidebar-card h4{font-size:0.95rem;font-weight:600;color:#111827;margin-bottom:8px;line-height:1.4}
+.sidebar-card p{font-size:0.8rem;color:var(--text-dim);margin-bottom:18px;line-height:1.55}
+.btn-outline-sm{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;border:1px solid var(--border);background:transparent;color:#0f766e;font-size:0.8rem;font-weight:500;transition:all 0.2s;cursor:pointer;width:100%;justify-content:center}
+.btn-outline-sm:hover{border-color:#0f766e;color:#0f766e}
+.related-section{border-top:1px solid var(--border);padding:64px 24px}
+.related-section__inner{max-width:var(--max-w);margin:0 auto}
+.related-section h3{font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:28px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.related-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color 0.2s,transform 0.2s}
+.related-card:hover{border-color:rgba(99,102,241,0.45);transform:translateY(-2px)}
+.related-card .post-tag{margin-bottom:12px;display:inline-block;background:rgba(13,148,136,0.1);color:#0f766e}
+.related-card h4{font-size:0.95rem;font-weight:600;color:#111827;line-height:1.4;margin-bottom:8px}
+.related-card p{font-size:0.82rem;color:var(--text-dim);line-height:1.55;margin-bottom:16px}
+.related-link{font-size:0.8rem;font-weight:600;color:#0f766e;display:flex;align-items:center;gap:6px;transition:gap 0.2s}
+.related-link:hover{gap:10px}
+.cta-strip{border-top:1px solid var(--border);background:linear-gradient(135deg,rgba(13,148,136,0.06) 0%,transparent 60%);padding:72px 24px}
+.cta-strip__inner{max-width:640px;margin:0 auto;text-align:center}
+.cta-strip__title{font-family:var(--font-serif);font-size:2rem;color:#111827;margin-bottom:12px}
+.cta-strip__sub{color:var(--text-dim);margin-bottom:32px;font-size:1rem}
 .footer{border-top:1px solid var(--border);padding:32px 24px}
-.footer__inner{max-width:var(--max-w,1180px);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-.footer__brand{font-size:0.875rem;color:var(--text-muted,#9ca3af)}
+.footer__inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer__brand{font-size:0.875rem;color:var(--text-muted)}
 .footer__links{display:flex;gap:20px}
-.footer__links a{font-size:0.875rem;color:var(--text-muted,#9ca3af);transition:color 0.2s}
-.footer__links a:hover{color:var(--text,#111827)}
-</style>
+.footer__links a{font-size:0.875rem;color:var(--text-muted);transition:color 0.2s}
+.footer__links a:hover{color:var(--text)}
+.article-prose,.article-wrap>*{min-width:0}
+@media(max-width:900px){.article-wrap{grid-template-columns:1fr;gap:48px}.article-sidebar{display:none}.related-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.nav__links{display:none}.related-grid{grid-template-columns:1fr}}
+</style>PE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S6X8Q5EY8E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S6X8Q5EY8E');
+</script>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="/logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopify AI Visibility Checklist 2026: 12 Steps Before ChatGPT Ignores Your Store | Jeevan AI</title>
+<meta name="description" content="12 concrete steps to make your Shopify store visible in ChatGPT, Perplexity and Google AI Mode. Covers llms.txt, schema markup, Bing indexing, metafields, Knowledge Base and ongoing tracking.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jeevanai.co.in/blog/shopify-ai-visibility-checklist-2026.html">
+<meta property="og:title" content="Shopify AI Visibility Checklist 2026: 12 Steps Before ChatGPT Ignores Your Store | Jeevan AI">
+<meta property="og:description" content="12 concrete steps to make your Shopify store visible in ChatGPT, Perplexity and Google AI Mode. Covers llms.txt, schema markup, Bing indexing, metafields, Knowledge Base and ongoing tracking.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jeevanai.co.in/blog/shopify-ai-visibility-checklist-2026.html">
+<meta property="og:site_name" content="Jeevan AI">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:author" content="Shiv">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Shopify AI Visibility Checklist 2026: 12 Steps Before ChatGPT Ignores Your Store",
+  "description": "12 concrete steps to make your Shopify store visible in ChatGPT, Perplexity and Google AI Mode. Covers llms.txt, schema markup, Bing indexing, metafields, Knowledge Base and ongoing tracking.",
+  "author":{"@type":"Person","name":"Shiv","jobTitle":"AI Visibility Practitioner","worksFor":{"@id":"https://jeevanai.co.in/#organization"}},
+  "publisher":{"@id":"https://jeevanai.co.in/#organization"},
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "url": "https://jeevanai.co.in/blog/shopify-ai-visibility-checklist-2026.html",
+  "keywords": ["shopify ai visibility checklist", "shopify chatgpt visibility", "shopify agentic commerce checklist", "ai search shopify", "llms.txt shopify"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="/assets/modern.css"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is AI visibility for a Shopify store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI visibility refers to how often and how prominently your Shopify store appears when buyers ask AI assistants like ChatGPT, Perplexity, or Google AI Mode for product recommendations. Unlike SEO, which measures search engine rankings, AI visibility measures how often an AI agent names or cites your store in a response."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does llms.txt do for a Shopify store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An llms.txt file is a plain-text guide for AI crawlers placed at the root of your domain. It tells AI agents what your store sells, which pages are most important, and how your catalogue is structured. Stores with an llms.txt file are more likely to be accurately understood and cited by AI assistants because the file removes ambiguity about the store's purpose and product range."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Shopify automatically add schema markup to product pages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shopify themes include basic schema markup, but it is often incomplete. Common gaps include missing aggregate review counts, incomplete availability status, absent return policy schema, and no brand entity markup. These gaps mean AI agents cannot fully evaluate your products against a buyer's criteria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I check my Shopify AI visibility?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI recommendations change as new products are indexed and as competitor stores improve their data. Checking monthly is a minimum. Checking weekly on a fixed query set gives you a trend line that tells you whether recent changes improved or hurt your visibility."
+      }
+    }
+  ]
+}
+</script>
+
 
 </head>
 <body>
