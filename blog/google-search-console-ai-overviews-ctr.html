@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S6X8Q5EY8E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S6X8Q5EY8E');</script>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="/logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Added AI Search CTR to Search Console: The 3-Number Dashboard You Need | Jeevan AI</title>
+<meta name="description" content="Google added clicks and CTR to AI Overviews and AI Discover reports on December 1, 2026. Here is how to read the three new metrics and what low CTR despite high impressions suggests.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jeevanai.co.in/blog/google-search-console-ai-overviews-ctr">
+<meta property="og:title" content="Google Added AI Search CTR to Search Console: Here Is the 3-Number Dashboard You Need">
+<meta property="og:description" content="Google added clicks and CTR to AI Overviews and AI Discover reports on December 1, 2026. Here is how to read the three new metrics and what low CTR despite high impressions suggests.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jeevanai.co.in/blog/google-search-console-ai-overviews-ctr">
+<meta property="og:site_name" content="Jeevan AI">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:author" content="Shiv">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Google Added AI Search CTR to Search Console: Here Is the 3-Number Dashboard You Need","description":"Google added clicks and CTR to AI Overviews and AI Discover reports on December 1, 2026. Here is how to read the three new metrics and what low CTR despite high impressions suggests.","author":{"@type":"Person","name":"Shiv"},"publisher":{"@type":"Organization","name":"Jeevan AI","url":"https://jeevanai.co.in","logo":{"@type":"ImageObject","url":"https://jeevanai.co.in/logo.png"}},"datePublished":"2026-12-14","dateModified":"2026-12-14","mainEntityOfPage":{"@type":"WebPage","@id":"https://jeevanai.co.in/blog/google-search-console-ai-overviews-ctr"},"keywords":["Google Search Console AI Overviews CTR","AI Overviews clicks data","AI search performance metrics","Google AI Mode Search Console","GEO measurement 2026"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where do I find AI Overviews data in Google Search Console?","acceptedAnswer":{"@type":"Answer","text":"Go to Search Console, open the Performance report, and use the Search type dropdown to select AI Overviews. As of December 2026 this shows impressions, clicks, and CTR for queries where your page appeared as a source in an AI Overview. Note that there is typically a 28-day data lag for AI Overviews metrics."}},{"@type":"Question","name":"Why is my AI Overviews CTR so low?","acceptedAnswer":{"@type":"Answer","text":"Low CTR on AI Overviews is common and expected. Users often get a satisfying answer directly in the AI Overview without needing to click through to the source. A low CTR alongside high impressions may actually indicate your content is being cited effectively, the answer it provides is complete. Focus instead on whether your click volume is growing over time, which suggests the model is increasingly trusting your content."}},{"@type":"Question","name":"Does Google Search Console cover ChatGPT and Perplexity citations?","acceptedAnswer":{"@type":"Answer","text":"No. Google Search Console only tracks your pages' performance within Google Search, including AI Overviews and AI Mode on Google. Citations or mentions in ChatGPT, Perplexity, Gemini (direct), or other AI platforms require separate tracking. Tools like Jeevan AI measure your brand's citation performance across multiple AI platforms simultaneously."}}]}
+</script>
+<style>
+:root{--bg:#ffffff;--bg-card:#ffffff;--bg-card-hover:#f9fafb;--border:#e5e7eb;--border-hover:rgba(99,102,241,0.45);--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--tag-bg:rgba(99,102,241,0.1);--tag-text:#818cf8;--white:#ffffff;--radius:12px;--radius-sm:8px;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--font-mono:'JetBrains Mono',monospace;--max-w:1180px;--prose-w:720px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap');
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.nav__links{display:flex;align-items:center;gap:6px}
+.nav__links a{padding:7px 14px;border-radius:8px;font-size:0.875rem;color:var(--text-dim);transition:all 0.2s}
+.nav__links a:hover{color:var(--text);background:rgba(0,0,0,0.05)}
+.nav__links a.active{color:var(--accent)}
+.nav__cta{padding:8px 18px;border-radius:8px;background:var(--accent);color:#fff;font-size:0.875rem;font-weight:600;transition:opacity 0.2s}
+.nav__cta:hover{opacity:0.88}
+.article-hero{background:linear-gradient(135deg,#1e3a8a 0%,#4338ca 45%,#7c3aed 100%);padding:64px 24px 72px}
+.article-hero__inner{max-width:var(--prose-w);margin:0 auto}
+.article-hero__breadcrumb{display:flex;align-items:center;gap:8px;font-size:0.8rem;margin-bottom:28px;color:#fff}
+.article-hero__breadcrumb a{color:#fff;opacity:0.8}.article-hero__breadcrumb a:hover{opacity:1}
+.article-hero__breadcrumb span{color:rgba(255,255,255,0.5)}
+.article-hero__meta{display:flex;align-items:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.article-hero__meta span{color:rgba(255,255,255,0.58)}
+.post-tag{padding:3px 10px;border-radius:100px;font-size:0.72rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;background:rgba(255,255,255,0.15);color:#fff}
+.article-hero__title{font-family:var(--font-serif);font-size:clamp(1.9rem,3.5vw,2.6rem);line-height:1.18;letter-spacing:-0.02em;color:#fff;margin-bottom:20px}
+.article-hero__subtitle{font-size:1.1rem;color:rgba(255,255,255,0.84);line-height:1.65;max-width:620px}
+.article-wrap{max-width:var(--max-w);margin:0 auto;padding:64px 24px 96px;display:grid;grid-template-columns:var(--prose-w) 1fr;gap:64px;align-items:start}
+.article-prose{max-width:var(--prose-w)}
+.summary-block{background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:20px 24px;margin-bottom:40px}
+.summary-block p{font-size:0.95rem;color:var(--text-dim);line-height:1.65;margin:0}
+.article-intro p,.article-section p,.article-conclusion p{font-size:1.05rem;line-height:1.85;color:#374151;margin-bottom:1.3rem}
+.article-section{margin-bottom:48px}
+.article-section h2{font-family:var(--font-serif);font-size:1.5rem;line-height:1.25;color:#111827;margin-bottom:16px;margin-top:2.5rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb}
+.article-section h3{font-size:1.2rem;font-weight:600;color:#1f2937;margin:1.75rem 0 0.6rem}
+.citation-ready{background:linear-gradient(135deg,rgba(99,102,241,0.06) 0%,rgba(99,102,241,0.02) 100%);border:1px solid rgba(99,102,241,0.18);border-radius:8px;padding:18px 22px;margin:20px 0}
+.citation-ready p{font-size:0.95rem;line-height:1.7;color:var(--text);margin:0}
+.signal-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:0.875rem}
+.signal-table th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);background:#eef2ff;color:#4338ca;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em}
+.signal-table td{padding:12px 14px;border-bottom:1px solid var(--border);color:var(--text-dim);vertical-align:top;line-height:1.55}
+.signal-table tr:last-child td{border-bottom:none}
+.signal-name{font-weight:600;color:var(--text)}
+.article-section ol{list-style:none;counter-reset:step-counter;padding:0;margin:20px 0}
+.article-section ol li{counter-increment:step-counter;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border);font-size:0.975rem;color:var(--text-dim);line-height:1.65}
+.article-section ol li:last-child{border-bottom:none}
+.article-section ol li::before{content:counter(step-counter);min-width:26px;height:26px;border-radius:50%;background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.25);color:var(--accent);font-size:0.75rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.faq-section{margin-bottom:48px}
+.faq-section h2{font-family:var(--font-serif);font-size:1.4rem;color:#111827;margin-bottom:24px}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-size:0.975rem;font-weight:600;color:#111827;margin-bottom:10px;line-height:1.45}
+.faq-a{font-size:0.925rem;color:var(--text-dim);line-height:1.7;margin:0}
+.article-conclusion{margin-bottom:48px}
+.inline-cta{background:linear-gradient(135deg,rgba(99,102,241,0.07) 0%,rgba(99,102,241,0.03) 100%);border:1px solid rgba(99,102,241,0.22);border-radius:12px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:40px 0}
+.inline-cta__text p{font-size:0.875rem;color:var(--text-muted);margin-top:4px}
+.inline-cta__text strong{font-size:1rem;color:#111827}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;background:linear-gradient(135deg,#6366f1 0%,#7c3aed 100%);color:#fff;font-size:0.875rem;font-weight:600;transition:opacity 0.2s;box-shadow:0 2px 6px rgba(99,102,241,0.38)}
+.btn-primary:hover{opacity:0.93}
+.article-sidebar{position:sticky;top:88px}
+.sidebar-toc{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;margin-bottom:24px}
+.sidebar-toc h4{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:16px}
+.toc-list{list-style:none}
+.toc-list li{padding:4px 0}
+.toc-list a{font-size:0.82rem;color:var(--text-dim);transition:color 0.2s;line-height:1.4;display:block}
+.toc-list a:hover{color:var(--accent)}
+.sidebar-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;text-align:center}
+.sidebar-card h4{font-size:0.95rem;font-weight:600;color:#111827;margin-bottom:8px;line-height:1.4}
+.sidebar-card p{font-size:0.8rem;color:var(--text-dim);margin-bottom:18px;line-height:1.55}
+.btn-outline-sm{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;border:1px solid var(--border);color:#4f46e5;font-size:0.8rem;font-weight:500;transition:all 0.2s;width:100%;justify-content:center}
+.related-section{border-top:1px solid var(--border);padding:64px 24px}
+.related-section__inner{max-width:var(--max-w);margin:0 auto}
+.related-section h3{font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:28px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.related-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color 0.2s,transform 0.2s}
+.related-card:hover{border-color:rgba(99,102,241,0.45);transform:translateY(-2px)}
+.related-card .post-tag{margin-bottom:12px;display:inline-block;background:rgba(99,102,241,0.1);color:#818cf8}
+.related-card h4{font-size:0.95rem;font-weight:600;color:#111827;line-height:1.4;margin-bottom:8px}
+.related-card p{font-size:0.82rem;color:var(--text-dim);line-height:1.55;margin-bottom:16px}
+.related-link{font-size:0.8rem;font-weight:600;color:var(--accent)}
+.cta-strip{border-top:1px solid var(--border);background:linear-gradient(135deg,rgba(99,102,241,0.06) 0%,transparent 60%);padding:72px 24px}
+.cta-strip__inner{max-width:640px;margin:0 auto;text-align:center}
+.cta-strip__title{font-family:var(--font-serif);font-size:2rem;color:#111827;margin-bottom:12px}
+.cta-strip__sub{color:var(--text-dim);margin-bottom:32px;font-size:1rem}
+.footer{border-top:1px solid var(--border);padding:48px 24px 32px}
+.footer__inner{max-width:var(--max-w);margin:0 auto}
+.footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer__brand p{color:var(--text-dim);font-size:0.875rem;margin-top:12px;max-width:260px;line-height:1.6}
+.footer__col h5{font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:14px}
+.footer__col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer__col a{font-size:0.875rem;color:var(--text-dim);transition:color 0.2s}
+.footer__col a:hover{color:var(--accent)}
+.footer__bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;font-size:0.8rem;color:var(--text-muted)}
+@media(max-width:900px){.article-wrap{grid-template-columns:1fr}.article-sidebar{display:none}.related-grid{grid-template-columns:1fr}.footer__grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.related-grid{grid-template-columns:1fr}.footer__grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="nav" role="navigation">
+  <div class="nav__inner">
+    <a href="/index.html" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" style="width:28px;height:28px;border-radius:6px">Jeevan AI</a>
+    <div class="nav__links">
+      <a href="/index.html#how-it-works">How It Works</a>
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/blog-index.html" class="active">Blog</a>
+    </div>
+    <a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Free Scan &#8594;</a>
+  </div>
+</nav>
+
+<section class="article-hero">
+  <div class="article-hero__inner">
+    <div class="article-hero__breadcrumb">
+      <a href="/index.html">Home</a>
+      <span>&#8250;</span>
+      <a href="/blog-index.html">Blog</a>
+      <span>&#8250;</span>
+      <span>Platform Update</span>
+    </div>
+    <div class="article-hero__meta">
+      <span class="post-tag">Platform Update</span>
+      <span>Dec 14, 2026</span>
+      <span>&#183;</span>
+      <span>7 min read</span>
+      <span>&#183;</span>
+      <span>By Shiv</span>
+    </div>
+    <h1 class="article-hero__title">Google Added AI Search CTR to Search Console: Here Is the 3-Number Dashboard You Need</h1>
+    <p class="article-hero__subtitle">On December 1, 2026, Google added clicks and CTR data to AI Overviews performance reports in Search Console. Here is what the numbers mean, how to interpret low CTR alongside high impressions, and why this data is only part of your AI visibility picture.</p>
+  </div>
+</section>
+
+<div class="article-wrap">
+  <main class="article-prose">
+    <div class="summary-block">
+      <p><strong>Key takeaway:</strong> Google Search Console now shows Impressions, Clicks, and CTR for AI Overviews as of December 1, 2026. Low CTR (under 2%) alongside high impressions is common and may indicate your content is answering queries effectively, not that your citations are weak. Combine this data with cross-platform AI visibility tracking for a complete picture.</p>
+    </div>
+
+    <div class="article-intro">
+      <p>Google moved quietly on December 1, 2026, adding click and CTR data to the AI Overviews and AI Discover performance reports in Search Console. It is a small interface change that carries significant implications for anyone trying to understand how their content performs in AI-generated search results.</p>
+      <p>Before this update, Search Console showed impressions from AI Overviews but nothing else. You could see that your page had appeared as a source in an AI Overview, but you had no way of knowing whether users were clicking through or simply reading the AI-generated answer and moving on. That gap made it nearly impossible to quantify the traffic value of AI Overview citations.</p>
+      <p>Now, for the first time, brands have a direct measurement of AI search traffic from Google. Most teams have not yet updated their reporting dashboards to include this data, which means there is a brief window to get ahead of the interpretation curve before it becomes standard practice.</p>
+      <p>This article covers exactly what changed, how to find the data in your Search Console account, what the three core metrics mean, and how to interpret the patterns you are likely to see, particularly the common case of high impressions but low CTR.</p>
+    </div>
+
+    <div class="article-section" id="what-changed">
+      <h2>What Changed on December 1</h2>
+      <p>The update is straightforward in what it adds, but meaningful in what it enables. Previously, the AI Overviews report in Search Console showed only one metric: Impressions. This represented the number of times a user's search query resulted in an AI Overview that cited your page as a source.</p>
+      <p>As of December 1, 2026, that report now shows three metrics:</p>
+      <ul style="list-style:none;padding:0;margin:16px 0 24px">
+        <li style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;gap:12px;align-items:flex-start"><span style="min-width:120px;font-weight:600;color:var(--text)">Impressions</span><span style="color:var(--text-dim);font-size:0.975rem;line-height:1.65">The number of times your page appeared as a source in an AI Overview shown to a user</span></li>
+        <li style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;gap:12px;align-items:flex-start"><span style="min-width:120px;font-weight:600;color:var(--text)">Clicks</span><span style="color:var(--text-dim);font-size:0.975rem;line-height:1.65">The number of times a user clicked through to your page from that AI Overview citation</span></li>
+        <li style="padding:12px 0;display:flex;gap:12px;align-items:flex-start"><span style="min-width:120px;font-weight:600;color:var(--text)">CTR</span><span style="color:var(--text-dim);font-size:0.975rem;line-height:1.65">Click-through rate, calculated as Clicks divided by Impressions, expressed as a percentage</span></li>
+      </ul>
+      <p>The same update also applies to the AI Discover report, which covers content appearing in AI-generated Discover feed recommendations, not just search. Both reports are filterable by search type in the standard Performance view dropdown.</p>
+      <div class="citation-ready">
+        <p><strong>Important data lag note:</strong> AI Overviews data in Search Console has an approximate 28-day processing lag. Data you see today reflects activity from roughly four weeks ago, not the past few days. Keep this in mind when interpreting recent content changes or when comparing against your standard organic performance report, which has a much shorter lag.</p>
+      </div>
+    </div>
+
+    <div class="article-section" id="three-metrics">
+      <h2>The 3 Metrics That Matter</h2>
+      <p>Here is a practical reference for interpreting what you are seeing in the AI Overviews report. These benchmarks are informed by early observations across tested properties and may evolve as more data becomes available.</p>
+      <table class="signal-table">
+        <thead>
+          <tr><th>Metric</th><th>What it measures</th><th>Healthy benchmark</th><th>Warning sign</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="signal-name">Impressions</span></td>
+            <td>How often your page is cited as a source in AI Overviews</td>
+            <td>500+ per month suggests active citation volume</td>
+            <td>Under 50 per month may indicate low AI citation presence for your tracked pages</td>
+          </tr>
+          <tr>
+            <td><span class="signal-name">Clicks</span></td>
+            <td>Actual traffic generated from AI Overview citations</td>
+            <td>Growing month-over-month suggests increasing model trust in your content</td>
+            <td>Declining clicks despite stable impressions may suggest your snippet is becoming less differentiated</td>
+          </tr>
+          <tr>
+            <td><span class="signal-name">CTR</span></td>
+            <td>How compelling your citation snippet is to users who see it</td>
+            <td>2%+ suggests strong snippet pull; even 1% is reasonable for AI Overviews</td>
+            <td>Under 0.3% with high impressions may suggest the AI answer is fully resolving the query and no click is needed</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The most important thing to understand about these numbers is that they interact. A page with high impressions and low CTR tells a very different story from a page with low impressions and high CTR. The former is being cited frequently but not generating clicks; the latter is a niche citation that drives engaged traffic. Both may be healthy depending on your content goals.</p>
+    </div>
+
+    <div class="article-section" id="read-your-numbers">
+      <h2>How to Read Your Numbers</h2>
+      <p>Finding this data requires a few specific steps, as it is not surfaced on the Search Console homepage.</p>
+      <ol>
+        <li><strong>Open Google Search Console</strong> and select your property. If you have multiple properties, use the one for your primary domain.</li>
+        <li><strong>Navigate to the Performance report</strong> from the left sidebar. This is the main report showing clicks and impressions.</li>
+        <li><strong>Open the Search type dropdown</strong> near the top of the report. By default this is set to "Web." Change it to "AI Overviews" to see the new data. "AI Discover" is a separate selection.</li>
+        <li><strong>Set your date range to the last 90 days</strong> to give yourself enough data volume to identify patterns, keeping the 28-day lag in mind. The first month of data may show low numbers simply because it covers the early rollout period.</li>
+        <li><strong>Add the Pages dimension</strong> using the tab below the main chart. This shows you which specific pages are generating AI Overview citations and how those individual pages perform across impressions, clicks, and CTR.</li>
+      </ol>
+      <div class="citation-ready">
+        <p>What to look for first: Sort the Pages view by Impressions descending. The pages at the top are your most-cited pages in AI Overviews. For each of these, check the CTR. Pages with high impressions but CTR under 1% are your zero-click citation candidates, worth reviewing to understand why users do not need to visit your page after seeing the AI answer.</p>
+      </div>
+      <p>One useful comparison to make early: take your top five AI Overviews pages by impressions and compare them to those same pages' performance in the standard "Web" Search type report. You will likely see that some pages rank well in traditional search and generate few AI citations, while others have the inverse pattern. That divergence suggests your content types are performing differently across search modes, which has implications for your content strategy.</p>
+    </div>
+
+    <div class="article-section" id="low-ctr">
+      <h2>When CTR Is Low Despite High Impressions</h2>
+      <p>This is probably the most common pattern people will encounter when they first open the AI Overviews report: many impressions, very few clicks. It can feel alarming, as if the new AI search format is stealing your traffic by answering questions without sending users to your site.</p>
+      <p>That interpretation is partially accurate but misses important nuance. Low CTR alongside high impressions in AI Overviews may mean any of the following things, and each has a different response:</p>
+      <h3>Your content is fully answering the query</h3>
+      <p>If your page contains a clear, complete answer to a common question, the AI Overview may synthesize that answer well enough that users do not need to click through for more context. This is a citation quality signal, not a failure. The AI is trusting your content enough to surface it, and users are getting value from it. The issue is that this value is not showing up in your click metrics.</p>
+      <p>If this is the case, consider whether the pages generating high-impression zero-click citations are serving your business goals or could be restructured to include content that requires a visit (interactive tools, downloadable resources, calculators, or deeper implementation guides).</p>
+      <h3>Your snippet title is not compelling enough to generate curiosity</h3>
+      <p>When your page appears as a cited source in an AI Overview, users see a small snippet with your page title and a link. If the title does not create a reason to click beyond what the AI has already answered, most users will not click. This is a headline and metadata optimization problem, not a content depth problem.</p>
+      <p>Test updated page titles that signal depth, specificity, or a unique angle not covered in the AI-generated summary. Something like "Full Implementation Guide" or "2026 Benchmarks" in a title may generate more clicks than a title that describes the same information the AI just provided.</p>
+      <h3>You are cited but not positioned as the primary source</h3>
+      <p>AI Overviews sometimes cite three to five sources for a single answer. If your page appears in a list of sources rather than as the lead citation, your click probability drops significantly. Users tend to click the first or most prominently featured source, not scan through all citations.</p>
+      <p>Improving your entity establishment and content authority for specific topics may help move your page from supporting citation to lead citation over time. For more on this strategy, see our guide on <a href="/blog/google-ai-mode-geo-citation-strategy.html" style="color:var(--accent);text-decoration:underline">Google AI Mode citation strategy</a>.</p>
+      <div class="inline-cta">
+        <div class="inline-cta__text">
+          <strong>Track AI citations across all platforms, not just Google</strong>
+          <p>Jeevan AI scans ChatGPT, Gemini, Perplexity, and Google AI Mode, showing where you are cited and where you are missing.</p>
+        </div>
+        <a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-primary">Start Free Scan &#8594;</a>
+      </div>
+    </div>
+
+    <div class="article-section" id="connect-geo">
+      <h2>Connecting Search Console Data to Your Full GEO Score</h2>
+      <p>The new Search Console AI Overviews data is genuinely useful, but it has an important limitation that is easy to miss: it only measures your performance within Google Search.</p>
+      <p>Google AI Overviews is one of four major AI search surfaces that may be citing or omitting your brand on any given day. The others are ChatGPT (which now handles over 15 million search queries per day according to OpenAI data), Perplexity (which has grown significantly as a research tool for professionals), and Gemini operating outside of Search Console's measurement scope (direct Gemini queries rather than Google Search with AI Overviews).</p>
+      <p>A brand that appears well in Google AI Overviews may still be largely absent from ChatGPT responses, or may be mentioned with low confidence in Perplexity answers. Search Console tells you nothing about those platforms, and in many categories, non-Google AI platforms are driving a substantial share of discovery and purchase intent queries.</p>
+      <p>The practical implication is that your AI visibility dashboard should have two layers:</p>
+      <ul style="list-style:none;padding:0;margin:16px 0">
+        <li style="padding:12px 0;border-bottom:1px solid var(--border);font-size:0.975rem;color:var(--text-dim);line-height:1.65"><strong style="color:var(--text)">Google layer (Search Console):</strong> AI Overviews impressions, clicks, CTR, by page and query. This is now available directly in your existing Search Console account with the December 2026 update.</li>
+        <li style="padding:12px 0;font-size:0.975rem;color:var(--text-dim);line-height:1.65"><strong style="color:var(--text)">Cross-platform layer (Jeevan AI or similar):</strong> Brand mention rate, citation frequency, and sentiment consistency across ChatGPT, Gemini, Perplexity, and Google AI Mode, tracked through systematic test query runs. This requires a dedicated tool, as no single platform exposes this data natively.</li>
+      </ul>
+      <p>Used together, these two data sources give you a substantially more complete view of your AI search visibility than either one provides alone. The Search Console data tells you whether your pages are being cited by Google's AI and whether those citations are driving traffic. The cross-platform data tells you whether your brand is being recommended across the broader AI landscape.</p>
+      <p>For teams building their first AI visibility reporting process, the Search Console data is a good starting point because it requires no new tools and is built on data you already own. Add cross-platform tracking once you have established a baseline and understand which pages are your strongest AI citation candidates on Google.</p>
+      <p>For more context on the GEO measurement framework behind these recommendations, see our <a href="/generative-engine-optimization-guide.html" style="color:var(--accent);text-decoration:underline">Generative Engine Optimization Guide</a>. For a comparison of manual versus automated AI mention tracking, see our piece on <a href="/blog/automated-ai-mention-tracking-vs-manual-audits.html" style="color:var(--accent);text-decoration:underline">automated AI mention tracking vs. manual audits</a>.</p>
+    </div>
+
+    <div class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <p class="faq-q">Where do I find AI Overviews data in Google Search Console?</p>
+        <p class="faq-a">Go to Search Console, open the Performance report, and use the Search type dropdown to select AI Overviews. As of December 2026 this shows impressions, clicks, and CTR for queries where your page appeared as a source in an AI Overview. Note that there is typically a 28-day data lag for AI Overviews metrics.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Why is my AI Overviews CTR so low?</p>
+        <p class="faq-a">Low CTR on AI Overviews is common and expected. Users often get a satisfying answer directly in the AI Overview without needing to click through to the source. A low CTR alongside high impressions may actually indicate your content is being cited effectively since the answer it provides is complete. Focus instead on whether your click volume is growing over time, which suggests the model is increasingly trusting your content.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Does Google Search Console cover ChatGPT and Perplexity citations?</p>
+        <p class="faq-a">No. Google Search Console only tracks your pages' performance within Google Search, including AI Overviews and AI Mode on Google. Citations or mentions in ChatGPT, Perplexity, Gemini (direct), or other AI platforms require separate tracking. Tools like Jeevan AI measure your brand's citation performance across multiple AI platforms simultaneously.</p>
+      </div>
+    </div>
+
+    <div class="article-conclusion">
+      <p>The December 1 Search Console update gives content teams something they have needed since AI Overviews launched: a direct measurement of whether AI citations are generating traffic, not just impressions. That is a meaningful step forward for GEO measurement and justifies updating your reporting dashboards this week if you have not already.</p>
+      <p>The pattern most teams will find, high impressions and low CTR, is not a crisis. It reflects how AI search works: users often get what they need from the AI summary and do not need to visit the source. The strategic question is not how to maximize CTR from AI Overviews (which may never reach the levels seen in traditional organic search) but how to ensure your brand is being cited at all, cited accurately, and cited across all the AI platforms where your audience is asking questions.</p>
+      <p>That second question, the cross-platform picture, is what Search Console alone cannot answer.</p>
+    </div>
+  </main>
+
+  <aside class="article-sidebar">
+    <div class="sidebar-toc">
+      <h4>In This Article</h4>
+      <ul class="toc-list">
+        <li><a href="#what-changed">What Changed on December 1</a></li>
+        <li><a href="#three-metrics">The 3 Metrics That Matter</a></li>
+        <li><a href="#read-your-numbers">How to Read Your Numbers</a></li>
+        <li><a href="#low-ctr">When CTR Is Low Despite High Impressions</a></li>
+        <li><a href="#connect-geo">Connecting to Your Full GEO Score</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>Track AI citations beyond Google</h4>
+      <p>See how your brand appears across ChatGPT, Gemini, Perplexity, and Google AI Mode in one dashboard.</p>
+      <a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-outline-sm">Free AI Brand Scan &#8594;</a>
+    </div>
+  </aside>
+</div>
+
+<section class="related-section">
+  <div class="related-section__inner">
+    <h3>Related Articles</h3>
+    <div class="related-grid">
+      <a href="/blog/google-ai-mode-geo-citation-strategy.html" class="related-card">
+        <span class="post-tag">Google AI</span>
+        <h4>Google AI Mode GEO Citation Strategy</h4>
+        <p>How to increase citation frequency in Google AI Mode answers and what content types perform best.</p>
+        <span class="related-link">Read article &#8594;</span>
+      </a>
+      <a href="/blog/geo-audit-checklist-2026.html" class="related-card">
+        <span class="post-tag">GEO</span>
+        <h4>GEO Audit Checklist 2026</h4>
+        <p>A step-by-step checklist for auditing your brand's generative engine optimization across all major AI platforms.</p>
+        <span class="related-link">Read article &#8594;</span>
+      </a>
+      <a href="/blog/automated-ai-mention-tracking-vs-manual-audits.html" class="related-card">
+        <span class="post-tag">Measurement</span>
+        <h4>Automated AI Mention Tracking vs. Manual Audits</h4>
+        <p>When to use automated tracking tools and when manual query testing gives you better signal.</p>
+        <span class="related-link">Read article &#8594;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="cta-strip__inner">
+    <h2 class="cta-strip__title">Track Your AI Citations Across Every Platform</h2>
+    <p class="cta-strip__sub">Google Search Console covers Google AI. Jeevan AI covers everything else. Free scan, no credit card required.</p>
+    <a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-primary">Start Free Scan &#8594;</a>
+  </div>
+</section>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer__inner">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="/index.html" style="display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem"><img src="/logo.png" alt="Jeevan AI" style="width:32px;height:32px;border-radius:8px">Jeevan AI</a>
+        <p>AI visibility platform for brands that want to be recommended by ChatGPT, Gemini, Perplexity, and Google AI Mode.</p>
+      </div>
+      <div class="footer__col"><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="https://dashboard.jeevanai.co.in/auth/login">Free Scan</a></li></ul></div>
+      <div class="footer__col"><h5>Resources</h5><ul><li><a href="/blog-index.html">Blog</a></li><li><a href="/generative-engine-optimization-guide.html">GEO Guide</a></li><li><a href="/questions-people-ask-about-ai-search-visibility.html">FAQ</a></li></ul></div>
+      <div class="footer__col"><h5>Company</h5><ul><li><a href="/index.html#about">About</a></li><li><a href="mailto:jeevanaijobs@gmail.com">Contact</a></li><li><a href="https://www.reddit.com/r/jeevan_ai/" target="_blank" rel="noopener">Community</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>&#169; 2026 Jeevan AI. All rights reserved.</span><span>Built in India &#183; Trusted globally</span></div>
+  </div>
+</footer>
+<script src="/assets/modern.js" defer></script>
+</body>
+</html>
