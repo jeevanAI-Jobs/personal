@@ -7,60 +7,245 @@
 <meta name="description" content="How equity analysts and IR directors can benchmark a company's AI representation against its official peer group, covering entity consistency in filings, ESG data, and Wikidata.">
 <link rel="canonical" href="https://jeevanai.co.in/blog/institutional-ai-visibility-benchmarking-ir-analysts.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="/assets/modern.css">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Institutional AI Visibility Benchmarking for Public Companies and Regulated Firms",
+  "description":"How equity analysts and IR directors can benchmark a company's AI representation against its official peer group, covering entity consistency in filings, ESG data, and Wikidata.",
+  "url":"https://jeevanai.co.in/blog/institutional-ai-visibility-benchmarking-ir-analysts.html",
+  "datePublished":"2026-11-06",
+  "dateModified":"2026-11-06",
+  "author":{"@type":"Organization","name":"Jeevan AI","url":"https://jeevanai.co.in"},
+  "publisher":{"@type":"Organization","name":"Jeevan AI","url":"https://jeevanai.co.in"}
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this apply to private companies seeking institutional investment?","acceptedAnswer":{"@type":"Answer","text":"Yes. Crunchbase entries, Pitchbook profiles, press releases and trade publication coverage work the same way as filings. Inconsistency across them produces the same misattribution problems."}},{"@type":"Question","name":"How often do institutional investors use AI for company research?","acceptedAnswer":{"@type":"Answer","text":"Usage of tools like Perplexity for preliminary company research has grown among junior analysts. The risk is that an inaccurate AI representation shapes which questions they ask or which peer group they start with."}},{"@type":"Question","name":"Can we request corrections to how AI models describe our company?","acceptedAnswer":{"@type":"Answer","text":"Not directly. The practical approach is ensuring that authoritative sources the model uses accurately reflect your current position, through Wikidata, Organisation schema, and consistent filing language."}}]}</script>
+</head>
+<body>
+<nav class="nav">
+<div class="nav__inner">
+<a href="/" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" width="28" height="28">Jeevan AI</a>
+<div class="nav__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility Hub</a>
+<a href="/#features">Features</a>
+<a href="/#pricing">Pricing</a>
+</div>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Go to Dashboard</a>
+</div>
+</nav>
+<section class="hero">
+  <div class="hero__inner">
+    <div class="hero__tag">Enterprise</div>
+    <h1>Institutional AI Visibility Benchmarking for Public Companies and Regulated Firms</h1>
+    <p class="hero__sub">When an analyst opens Perplexity to research your company, what they read is shaped by signals most IR teams have never audited. Here is how to benchmark and fix it.</p>
+    <div class="hero__meta"><span>November 2026</span><span>8 min read</span></div>
+  </div>
+</section>
+<article class="prose">
+
+<p>When an equity analyst opens Perplexity to research a company before an earnings call, or when an institutional investor uses Claude to synthesize an ESG position across a peer group, the AI response they receive is shaped by signals that most corporate communications teams have never considered.</p>
+<p>This guide covers how public companies and regulated firms can benchmark their conversational AI presence against their official peer groups, and what structural gaps typically cause model misattribution in financial synthesis engines.</p>
+
+<h2>Why Institutional Buyers Use AI Differently Than Consumers</h2>
+<p>A consumer searching for a product recommendation wants a shortlist. An institutional researcher using AI wants a synthesized position: how does this company compare to its peers on a specific metric, what do analysts say, what do the filings disclose, and are there any contradictions between the company's stated position and what surfaces in third-party sources?</p>
+<p>This is a fundamentally different retrieval task. The AI model is not just deciding whether to mention your brand. It is constructing a comparative representation of your company within a defined peer group. How accurately that representation reflects your actual position depends on the quality and consistency of your entity signals across sources that institutional retrieval systems trust.</p>
+
+<h2>The Four Sources That Shape Institutional AI Representation</h2>
+<h3>1. Regulatory Filings and Financial Databases</h3>
+<p>Perplexity and Claude both have strong training data coverage of SEC filings, annual reports, and financial wire services. If your company description in a 10-K uses different language than your website, or if your peer group is defined differently across filings and investor presentations, the model will encounter conflicting entity signals.</p>
+<p>In testing, queries about companies with inconsistent self-categorisation in filings tend to produce hedged or inaccurate peer-group responses, with models defaulting to whichever categorisation appears most frequently across sources rather than the most recent or authoritative one.</p>
+
+<h3>2. Analyst Coverage and Research Notes</h3>
+<p>Companies with meaningful sell-side analyst coverage benefit from a secondary layer of authoritative entity grounding. Analyst notes that describe a company's peer group, competitive position, and financial metrics contribute to the entity graph that AI models use when constructing comparative responses.</p>
+<p>Smaller companies or those with limited analyst coverage may find that AI models rely more heavily on company-generated content, which can amplify any inconsistencies in self-description.</p>
+
+<h3>3. ESG and Sustainability Registries</h3>
+<p>Retrieval-augmented AI systems increasingly draw on ESG data sources when responding to queries about sustainability positioning, climate commitments, and governance structures. Companies whose ESG data appears only in PDF annual reports without structured web presence tend to be underrepresented in AI responses to ESG-specific queries.</p>
+<p>Structured ESG data on your investor relations page, consistent with TCFD or GRI framework language, contributes meaningfully to how AI models represent your sustainability position.</p>
+
+<h3>4. Wikidata and Structured Reference Sources</h3>
+<p>Institutional AI queries often cross-reference structured reference data to verify entity identity and peer-group membership. A company without a Wikidata entry, or with an outdated one that places it in a different industry classification than its current operations, may be excluded from peer-group responses entirely.</p>
+
+<h2>Benchmarking Your Position Against Your Peer Group</h2>
+<p>A practical institutional AI visibility benchmark involves running a structured set of comparative queries across ChatGPT, Perplexity, and Claude, using the same peer group definition your investor relations materials use. The key metrics to track:</p>
+<table class="data-table">
+<thead><tr><th>Metric</th><th>What it measures</th><th>Target</th></tr></thead>
+<tbody>
+<tr><td><strong>Peer-group inclusion rate</strong></td><td>Percentage of queries where you appear in the same response as your stated peers</td><td>Consistent with your market position</td></tr>
+<tr><td><strong>Representation accuracy</strong></td><td>Whether the description the model gives matches your current investor narrative</td><td>No material discrepancies</td></tr>
+<tr><td><strong>Sentiment parity</strong></td><td>Whether your sentiment profile is comparable to peers in the same responses</td><td>Neutral to positive, comparable to peers</td></tr>
+<tr><td><strong>ESG representation</strong></td><td>Accuracy of sustainability-related claims in model responses</td><td>Reflects disclosed positions</td></tr>
+<tr><td><strong>Financial metric accuracy</strong></td><td>Whether figures cited by the model are from current or outdated filings</td><td>Current fiscal year data</td></tr>
+</tbody>
+</table>
+
+<h2>Common Failure Patterns for Regulated Firms</h2>
+<ul>
+<li><strong>Stale category classification.</strong> A company that pivoted from one sector to another two years ago may still be classified in its original category in AI responses, because historical filings and older analyst notes outnumber newer ones in training data.</li>
+<li><strong>Peer-group drift.</strong> If your stated peer group changed after a strategic reorientation but your Wikidata entry and older investor presentations still reference the original peers, models may construct responses using the outdated group.</li>
+<li><strong>Disclosure inconsistency.</strong> When ESG commitments stated in a sustainability report conflict with language in annual filings, models may surface the conflict rather than the commitment, producing hedged or qualified responses.</li>
+<li><strong>Missing structured data.</strong> Financial services and healthcare firms often have strong regulatory presence but weak structured web data. Models may accurately describe your regulatory standing while mischaracterising your competitive position.</li>
+</ul>
+
+<div class="callout"><p>In testing, the platforms that handle institutional queries most reliably are those with consistent entity descriptions across investor filings, Wikidata, the company website Organisation schema, and at least two authoritative third-party sources using the same peer-group classification.</p></div>
+
+<h2>Remediation Steps for IR and Corporate Communications Teams</h2>
+<ul class="check-list">
+<li>Audit entity consistency: compare how your company is described in filings, on your website, in Wikidata, and in analyst coverage</li>
+<li>Update your Wikidata entry with current industry classification, peer group members (via the "competitor of" property), and financial registry links</li>
+<li>Add Organisation schema to your investor relations page with current SIC/NAICS codes and sameAs links to your regulatory filings profile</li>
+<li>Ensure ESG commitments use consistent, structured language across your sustainability report and your investor relations web pages</li>
+<li>Run the benchmark quarterly, using the same query set each time, to track whether your representation improves or degrades after model updates</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item"><div class="faq-q">Does this apply to private companies seeking institutional investment?</div><div class="faq-a">Yes. While private companies lack SEC filings, the same principles apply to Crunchbase entries, Pitchbook profiles, press releases, and trade publication coverage. Institutional investors using AI to research private companies rely heavily on these sources, and inconsistency across them produces the same misattribution problems as it does for public companies.</div></div>
+<div class="faq-item"><div class="faq-q">How often do institutional investors actually use AI for company research?</div><div class="faq-a">In testing and anecdotal reporting from IR professionals, usage of tools like Perplexity for preliminary company research has grown significantly among junior analysts and research associates. The risk is not that AI replaces the analyst, but that an inaccurate AI representation shapes the questions an analyst asks or the peer group they begin with.</div></div>
+<div class="faq-item"><div class="faq-q">Can we request corrections to how AI models describe our company?</div><div class="faq-a">Not directly. AI models update their representations through retraining and retrieval cycles, not through individual correction requests. The practical approach is to ensure that the authoritative sources the model uses to construct its responses accurately reflect your current position. That is what this guide addresses.</div></div>
+
+</article>
+<section class="cta-strip">
+  <h2>See How Your Brand Shows Up in AI Answers</h2>
+  <p>Run a free AI visibility scan across ChatGPT, Perplexity, Gemini and Google AI Overviews.</p>
+  <a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-primary">Check Your Brand Free</a>
+</section>
+<footer class="footer">
+<div class="footer__inner">
+<span class="footer__brand">&#169; 2026 Jeevan AI. All rights reserved.</span>
+<nav class="footer__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility</a>
+<a href="/#features">Features</a>
+<a href="https://dashboard.jeevanai.co.in/auth/login">Sign In</a>
+</nav>
+</div>
+</footer>
+</body></html<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,sans-serif;background:#0d1117!important;color:#f1f5f9!important;line-height:1.6}
-a{color:inherit;text-decoration:none}
-.nav{position:sticky;top:0;z-index:100;background:rgba(13,17,23,0.96)!important;backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.06);padding:14px 24px}
-.nav__inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:#f1f5f9!important}
-.nav__logo svg{width:28px;height:28px}
-.nav__links{display:flex;gap:4px}
-.nav__links a{padding:7px 14px;border-radius:8px;font-size:0.875rem;color:rgba(241,245,249,0.7)!important}
-.nav__links a:hover{color:#f1f5f9!important;background:rgba(255,255,255,0.07)}
-.nav__cta{padding:8px 18px;border-radius:8px;background:linear-gradient(135deg,#38bdf8,#818cf8);color:#0d1117!important;font-size:0.875rem;font-weight:700}
-.hero{background:linear-gradient(135deg,#0d1117 0%,#161b22 100%);padding:56px 24px 48px;border-bottom:1px solid rgba(255,255,255,0.06)}
-.hero__inner{max-width:760px;margin:0 auto}
-.hero__tag{display:inline-block;font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#38bdf8!important;background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.2);padding:4px 12px;border-radius:100px;margin-bottom:18px}
-.hero h1{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.8rem,3.8vw,2.6rem);color:#f1f5f9!important;line-height:1.18;margin-bottom:14px}
-.hero__sub{font-size:1.02rem;color:rgba(241,245,249,0.7)!important;line-height:1.65;margin-bottom:20px}
-.hero__meta{font-size:0.78rem;color:rgba(241,245,249,0.4)!important;display:flex;gap:14px;flex-wrap:wrap}
-.prose{max-width:760px;margin:0 auto!important;padding:44px 24px 80px}
-.prose h2{font-family:'DM Serif Display',Georgia,serif;font-size:1.5rem;color:#f1f5f9!important;margin:44px 0 14px;padding-bottom:9px;border-bottom:1px solid rgba(255,255,255,0.07)}
-.prose h3{font-size:1.02rem;font-weight:700;color:#e2e8f0!important;margin:28px 0 10px}
-.prose p{font-size:1rem;line-height:1.85;color:#94a3b8!important;margin-bottom:16px}
-.prose ul,.prose ol{padding-left:22px;margin-bottom:16px}
-.prose li{font-size:0.97rem;line-height:1.75;color:#94a3b8!important;margin-bottom:7px}
-.prose strong{color:#e2e8f0!important}
-.prose a{color:#38bdf8!important}
-.callout{background:rgba(56,189,248,0.06)!important;border:1px solid rgba(56,189,248,0.18);border-radius:10px;padding:16px 20px;margin:22px 0}
-.callout p{color:#93c5fd!important;margin:0;font-size:0.93rem}
-.warn-callout{background:rgba(251,191,36,0.06)!important;border:1px solid rgba(251,191,36,0.2);border-radius:10px;padding:16px 20px;margin:22px 0}
-.warn-callout p{color:#fde68a!important;margin:0;font-size:0.93rem}
-.data-table{width:100%;border-collapse:collapse;margin:22px 0;font-size:0.88rem}
-.data-table th{background:#161b22!important;color:#e2e8f0!important;padding:11px 14px;text-align:left;border-bottom:2px solid rgba(56,189,248,0.2);white-space:nowrap}
-.data-table td{padding:11px 14px;border-bottom:1px solid rgba(255,255,255,0.05);color:#94a3b8!important;vertical-align:top}
-.data-table tr:hover td{background:rgba(255,255,255,0.02)!important}
-.step-block{background:#161b22!important;border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:18px 20px;margin:12px 0}
-.step-block__num{font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#38bdf8!important;margin-bottom:6px}
-.step-block__title{font-size:1rem;font-weight:700;color:#f1f5f9!important;margin-bottom:6px}
-.step-block p{color:#94a3b8!important;font-size:0.9rem;margin:0}
-.check-list{list-style:none;padding:0}
-.check-list li{padding:10px 14px;border-left:3px solid #38bdf8;background:#161b22!important;border-radius:0 8px 8px 0;margin-bottom:8px;color:#94a3b8!important;font-size:0.93rem}
-.cta-strip{background:linear-gradient(135deg,rgba(56,189,248,0.07),rgba(129,140,248,0.07));border-top:1px solid rgba(255,255,255,0.06);padding:52px 24px;text-align:center}
-.cta-strip h2{font-family:'DM Serif Display',Georgia,serif;font-size:1.8rem;color:#f1f5f9!important;margin-bottom:12px}
-.cta-strip p{color:#94a3b8!important;margin-bottom:24px;max-width:440px;margin-left:auto;margin-right:auto;line-height:1.65}
-.btn-primary{display:inline-flex;padding:13px 26px;border-radius:8px;background:linear-gradient(135deg,#38bdf8,#818cf8);color:#0d1117!important;font-weight:700;font-size:0.95rem}
-.faq-item{border-bottom:1px solid rgba(255,255,255,0.07);padding:18px 0}
-.faq-q{font-weight:600;color:#f1f5f9!important;margin-bottom:8px;font-size:1rem}
-.faq-a{color:#94a3b8!important;line-height:1.75;font-size:0.95rem}
-footer{padding:28px 24px;border-top:1px solid rgba(255,255,255,0.06);text-align:center}
-footer p{font-size:0.82rem;color:#64748b!important}
-footer a{color:#64748b!important}
-@media(max-width:640px){.nav__links{display:none}}
-</style>
+:root{--bg:#ffffff;--bg-card:#ffffff;--bg-card-hover:#f9fafb;--border:#e5e7eb;--accent:#0f766e;--accent-dim:rgba(13,148,136,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--white:#ffffff;--radius:12px;--radius-sm:8px;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--font-mono:'JetBrains Mono',monospace;--max-w:1180px;--prose-w:720px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.nav__links{display:flex;align-items:center;gap:6px}
+.nav__links a{padding:7px 14px;border-radius:8px;font-size:0.875rem;color:var(--text-dim);transition:all 0.2s}
+.nav__links a:hover{color:var(--text);background:rgba(0,0,0,0.05)}
+.nav__links a.active{color:#0f766e}
+.nav__cta{padding:8px 18px;border-radius:8px;background:#0f766e;color:#fff;font-size:0.875rem;font-weight:600;transition:opacity 0.2s}
+.nav__cta:hover{opacity:0.88}
+.article-hero{background:linear-gradient(135deg,#042f2e 0%,#0f766e 55%,#14b8a6 100%);padding:64px 24px 72px}
+.article-hero__inner{max-width:var(--prose-w);margin:0 auto}
+.article-hero__breadcrumb{display:flex;align-items:center;gap:8px;font-size:0.8rem;margin-bottom:28px;color:#fff}
+.article-hero__breadcrumb a{color:#fff;opacity:0.8}.article-hero__breadcrumb a:hover{opacity:1}
+.article-hero__breadcrumb span{color:rgba(255,255,255,0.5)}
+.article-hero__meta{display:flex;align-items:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.article-hero__meta span{color:rgba(255,255,255,0.58)}
+.post-tag{padding:3px 10px;border-radius:100px;font-size:0.72rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;background:rgba(255,255,255,0.15);color:#fff}
+.article-hero__title{font-family:var(--font-serif);font-size:clamp(1.9rem,3.5vw,2.6rem);line-height:1.18;letter-spacing:-0.02em;color:#fff;margin-bottom:20px}
+.article-hero__subtitle{font-size:1.1rem;color:rgba(255,255,255,0.84);line-height:1.65;margin-bottom:0;max-width:620px}
+.article-wrap{max-width:var(--max-w);margin:0 auto;padding:64px 24px 96px;display:grid;grid-template-columns:var(--prose-w) 1fr;gap:64px;align-items:start}
+.article-prose{max-width:var(--prose-w)}
+.summary-block{background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:20px 24px;margin-bottom:40px}
+.summary-block p{font-size:0.95rem;color:var(--text-dim);line-height:1.65;margin:0}
+.article-intro p,.article-section p,.article-conclusion p{font-size:1.05rem;line-height:1.85;color:#374151;margin-bottom:1.3rem}
+.article-intro{margin-bottom:48px}
+.article-section{margin-bottom:48px}
+.article-section h2{font-family:var(--font-serif);font-size:1.5rem;line-height:1.25;color:#111827;margin-bottom:16px;margin-top:2.5rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb}
+.article-section h3{font-size:1.2rem;font-weight:600;color:#1f2937;margin:1.75rem 0 0.6rem}
+.article-section ul{margin:0 0 1.3rem 1.3rem;color:#374151;font-size:1.02rem;line-height:1.8}
+.article-section ul li{margin-bottom:6px}
+.article-section ul.bullets,.article-section ol.bullets{margin:0 0 1.3rem 1.3rem}
+.citation-ready{background:linear-gradient(135deg,rgba(99,102,241,0.07) 0%,rgba(99,102,241,0.02) 100%);border:1px solid rgba(99,102,241,0.2);border-radius:8px;padding:18px 22px;margin:20px 0}
+.citation-ready p{font-size:0.95rem;line-height:1.7;color:var(--text);margin:0}
+.insight-box{background:#f0fdfa;border:1px solid #99f6e4;border-left:3px solid #0f766e;border-radius:0 8px 8px 0;padding:18px 22px;margin:24px 0}
+.insight-box p{font-size:0.925rem;color:#134e4a;line-height:1.65;margin:0}
+.warn-box{background:#fef2f2;border:1px solid #fecaca;border-left:3px solid #ef4444;border-radius:0 8px 8px 0;padding:18px 22px;margin:24px 0}
+.warn-box p{font-size:0.925rem;color:#7f1d1d;line-height:1.65;margin:0}
+.data-table,.signal-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:0.875rem}
+.data-table th,.signal-table th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);background:#f0fdfa;color:#0f766e;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em}
+.data-table td,.signal-table td{padding:12px 14px;border-bottom:1px solid var(--border);color:var(--text-dim);vertical-align:top;line-height:1.55}
+.data-table tr:last-child td,.signal-table tr:last-child td{border-bottom:none}
+.data-table td:first-child,.signal-name{font-weight:600;color:var(--text)}
+.signal-score{font-family:var(--font-mono);font-size:0.8rem;color:var(--accent)}
+.step-list,.article-section ol{list-style:none;counter-reset:step-counter;padding:0;margin:20px 0}
+.step-list li,.article-section ol li{counter-increment:step-counter;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border);font-size:0.975rem;color:var(--text-dim);line-height:1.65}
+.step-list li:last-child,.article-section ol li:last-child{border-bottom:none}
+.step-list li::before,.article-section ol li::before{content:counter(step-counter);min-width:26px;height:26px;border-radius:50%;background:rgba(13,148,136,0.1);border:1px solid rgba(13,148,136,0.25);color:var(--accent);font-size:0.75rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.step-list li strong,.article-section ol li strong{color:var(--text)}
+.article-divider{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.example{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.93rem;color:#334155;line-height:1.7}
+.example strong{color:#0f172a}
+code{font-family:var(--font-mono);font-size:0.86em;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:4px;padding:1px 5px;color:#0f172a}
+p code,li code{overflow-wrap:anywhere;word-break:break-word}
+.content-link{color:#0f766e;text-decoration:underline;text-decoration-color:rgba(13,148,136,0.3);text-underline-offset:2px;transition:text-decoration-color 0.2s}
+.content-link:hover{text-decoration-color:#0f766e}
+.faq-section{margin-bottom:48px}
+.faq-section h2{font-family:var(--font-serif);font-size:1.4rem;color:#111827;margin-bottom:24px}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-size:0.975rem;font-weight:600;color:#111827;margin-bottom:10px;line-height:1.45}
+.faq-a{font-size:0.925rem;color:var(--text-dim);line-height:1.7;margin:0}
+.article-conclusion{margin-bottom:48px}
+.inline-cta{background:linear-gradient(135deg,rgba(13,148,136,0.07) 0%,rgba(13,148,136,0.03) 100%);border:1px solid rgba(13,148,136,0.22);border-radius:12px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:40px 0}
+.inline-cta__text p{font-size:0.875rem;color:var(--text-muted);margin-top:4px}
+.inline-cta__text strong{font-size:1rem;color:#111827}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;background:linear-gradient(135deg,#0f766e 0%,#0d9488 100%);color:#fff;font-size:0.875rem;font-weight:600;white-space:nowrap;transition:opacity 0.2s;box-shadow:0 2px 6px rgba(13,148,136,0.38)}
+.btn-primary:hover{opacity:0.93}
+.article-sidebar{position:sticky;top:88px}
+.sidebar-toc{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;margin-bottom:24px}
+.sidebar-toc h4{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:16px}
+.toc-list{list-style:none}
+.toc-list li{padding:4px 0}
+.toc-list a{font-size:0.82rem;color:var(--text-dim);transition:color 0.2s;line-height:1.4;display:block}
+.toc-list a:hover{color:#0f766e}
+.sidebar-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;text-align:center}
+.sidebar-card h4{font-size:0.95rem;font-weight:600;color:#111827;margin-bottom:8px;line-height:1.4}
+.sidebar-card p{font-size:0.8rem;color:var(--text-dim);margin-bottom:18px;line-height:1.55}
+.btn-outline-sm{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;border:1px solid var(--border);background:transparent;color:#0f766e;font-size:0.8rem;font-weight:500;transition:all 0.2s;cursor:pointer;width:100%;justify-content:center}
+.btn-outline-sm:hover{border-color:#0f766e;color:#0f766e}
+.related-section{border-top:1px solid var(--border);padding:64px 24px}
+.related-section__inner{max-width:var(--max-w);margin:0 auto}
+.related-section h3{font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:28px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.related-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color 0.2s,transform 0.2s}
+.related-card:hover{border-color:rgba(99,102,241,0.45);transform:translateY(-2px)}
+.related-card .post-tag{margin-bottom:12px;display:inline-block;background:rgba(13,148,136,0.1);color:#0f766e}
+.related-card h4{font-size:0.95rem;font-weight:600;color:#111827;line-height:1.4;margin-bottom:8px}
+.related-card p{font-size:0.82rem;color:var(--text-dim);line-height:1.55;margin-bottom:16px}
+.related-link{font-size:0.8rem;font-weight:600;color:#0f766e;display:flex;align-items:center;gap:6px;transition:gap 0.2s}
+.related-link:hover{gap:10px}
+.cta-strip{border-top:1px solid var(--border);background:linear-gradient(135deg,rgba(13,148,136,0.06) 0%,transparent 60%);padding:72px 24px}
+.cta-strip__inner{max-width:640px;margin:0 auto;text-align:center}
+.cta-strip__title{font-family:var(--font-serif);font-size:2rem;color:#111827;margin-bottom:12px}
+.cta-strip__sub{color:var(--text-dim);margin-bottom:32px;font-size:1rem}
+.footer{border-top:1px solid var(--border);padding:32px 24px}
+.footer__inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer__brand{font-size:0.875rem;color:var(--text-muted)}
+.footer__links{display:flex;gap:20px}
+.footer__links a{font-size:0.875rem;color:var(--text-muted);transition:color 0.2s}
+.footer__links a:hover{color:var(--text)}
+.article-prose,.article-wrap>*{min-width:0}
+@media(max-width:900px){.article-wrap{grid-template-columns:1fr;gap:48px}.article-sidebar{display:none}.related-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.nav__links{display:none}.related-grid{grid-template-columns:1fr}}
+</style>PE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Institutional AI Visibility Benchmarking for Public Companies and Regulated Firms</title>
+<meta name="description" content="How equity analysts and IR directors can benchmark a company's AI representation against its official peer group, covering entity consistency in filings, ESG data, and Wikidata.">
+<link rel="canonical" href="https://jeevanai.co.in/blog/institutional-ai-visibility-benchmarking-ir-analysts.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="stylesheet" href="/assets/modern.css">
+
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
