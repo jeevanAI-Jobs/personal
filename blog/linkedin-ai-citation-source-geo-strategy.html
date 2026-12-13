@@ -129,26 +129,28 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
 .footer__bottom span{font-size:0.8rem;color:var(--text-muted)}
 @media(max-width:1024px){.article-wrap{grid-template-columns:1fr;gap:48px}.article-sidebar{position:static}.related-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.nav__links{display:none}.related-grid{grid-template-columns:1fr}.footer__grid{grid-template-columns:1fr}.footer__bottom{flex-direction:column;gap:8px;text-align:center}.inline-cta{flex-direction:column}}
+
+.footer{border-top:1px solid var(--border);padding:32px 24px}
+.footer__inner{max-width:var(--max-w,1180px);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer__brand{font-size:0.875rem;color:var(--text-muted,#9ca3af)}
+.footer__links{display:flex;gap:20px}
+.footer__links a{font-size:0.875rem;color:var(--text-muted,#9ca3af);transition:color 0.2s}
+.footer__links a:hover{color:var(--text,#111827)}
 </style>
   <link rel="stylesheet" href="/assets/modern.css">
 </head>
 <body>
-<nav class="nav" role="navigation" aria-label="Main navigation">
-  <div class="nav__inner">
-    <a href="/index.html" class="nav__logo" aria-label="Jeevan AI home">
-      <img src="/logo.png" alt="Jeevan AI" style="width:36px;height:36px;border-radius:8px;object-fit:cover">
-      <span>Jeevan AI</span>
-    </a>
-    <div class="nav__links">
-      <a href="/index.html#how-it-works">How It Works</a>
-      <a href="/index.html#features">Features</a>
-      <a href="/index.html#pricing">Pricing</a>
-      <a href="/blog-index.html" class="active">Blog</a>
-      <a href="/index.html#about">About</a>
-      <a href="mailto:jeevanaijobs@gmail.com">Contact</a>
-    </div>
-    <a href="https://jeevanai.co.in" class="nav__cta">Get Early Access</a>
-  </div>
+<nav class="nav">
+<div class="nav__inner">
+<a href="/" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" width="28" height="28">Jeevan AI</a>
+<div class="nav__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility Hub</a>
+<a href="/#features">Features</a>
+<a href="/#pricing">Pricing</a>
+</div>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Go to Dashboard</a>
+</div>
 </nav>
 <header class="article-hero">
   <div class="article-hero__inner">
@@ -312,48 +314,16 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
     <a href="https://jeevanai.co.in" class="btn-primary">Get Early Access &#8594;</a>
   </div>
 </section>
-<footer class="footer" aria-label="Site footer">
-  <div class="footer__inner">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a href="/index.html" class="nav__logo" style="display:inline-flex">
-          <img src="/logo.png" alt="Jeevan AI" style="width:32px;height:32px;border-radius:8px;object-fit:cover">
-          <span style="font-weight:700;font-size:1rem;margin-left:8px">Jeevan AI</span>
-        </a>
-        <p>AI visibility and GEO monitoring for brands that need to appear in ChatGPT, Gemini, Perplexity, Grok, and every major AI search engine.</p>
-      </div>
-      <div class="footer__col">
-        <h5>Product</h5>
-        <ul>
-          <li><a href="/index.html#how-it-works">How It Works</a></li>
-          <li><a href="/index.html#features">Features</a></li>
-          <li><a href="/index.html#pricing">Pricing</a></li>
-          <li><a href="https://jeevanai.co.in">Get Early Access</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h5>Resources</h5>
-        <ul>
-          <li><a href="/blog-index.html">Blog</a></li>
-          <li><a href="/blog/what-is-geo.html">What Is GEO?</a></li>
-          <li><a href="/blog/aeo-vs-geo.html">AEO vs GEO</a></li>
-          <li><a href="/blog/ai-visibility-metrics-kpis.html">AI Visibility Metrics</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href="/index.html#about">About</a></li>
-          <li><a href="mailto:jeevanaijobs@gmail.com">Contact</a></li>
-          <li><a href="/investors/">Investors</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>&#169; 2026 Jeevan AI. All rights reserved.</span>
-      <span>Built for brands that want to be found by AI.</span>
-    </div>
-  </div>
+<footer class="footer">
+<div class="footer__inner">
+<span class="footer__brand">&#169; 2026 Jeevan AI. All rights reserved.</span>
+<nav class="footer__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility</a>
+<a href="/#features">Features</a>
+<a href="https://dashboard.jeevanai.co.in/auth/login">Sign In</a>
+</nav>
+</div>
 </footer>
 <script src="/assets/modern.js" defer></script>
 </body>
