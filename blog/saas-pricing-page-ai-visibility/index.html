@@ -154,24 +154,28 @@ p.faq-a{color:#374151;margin-bottom:0.8rem}
 .footer__col li a:hover{color:var(--text)}
 .footer__bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid var(--border)}
 .footer__bottom span{font-size:0.8rem;color:var(--muted)}
+
+.footer{border-top:1px solid var(--border);padding:32px 24px}
+.footer__inner{max-width:var(--max-w,1180px);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer__brand{font-size:0.875rem;color:var(--text-muted,#9ca3af)}
+.footer__links{display:flex;gap:20px}
+.footer__links a{font-size:0.875rem;color:var(--text-muted,#9ca3af);transition:color 0.2s}
+.footer__links a:hover{color:var(--text,#111827)}
 </style>
   <link rel="stylesheet" href="/assets/modern.css">
 </head>
 <body>
-<nav class="nav" role="navigation" aria-label="Main navigation">
-  <div class="nav__inner">
-    <a href="/index.html" class="nav__logo" aria-label="Jeevan AI home">
-      <img src="/logo.png" alt="Jeevan AI" style="width:36px;height:36px;border-radius:8px;object-fit:cover"><span>Jeevan AI</span>
-    </a>
-    <div class="nav__links">
-      <a href="/index.html#how-it-works">How It Works</a>
-      <a href="/index.html#features">Features</a>
-      <a href="/index.html#pricing">Pricing</a>
-      <a href="/blog-index.html">Blog</a>
-      <a href="/index.html#about">About</a>
-    </div>
-    <a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Sign In</a>
-  </div>
+<nav class="nav">
+<div class="nav__inner">
+<a href="/" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" width="28" height="28">Jeevan AI</a>
+<div class="nav__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility Hub</a>
+<a href="/#features">Features</a>
+<a href="/#pricing">Pricing</a>
+</div>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Go to Dashboard</a>
+</div>
 </nav>
 
 <section class="article-hero">
@@ -440,43 +444,15 @@ p.faq-a{color:#374151;margin-bottom:0.8rem}
 </section>
 
 <footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a href="/index.html" style="display:flex;align-items:center;gap:10px;font-weight:700;font-size:1rem">
-          <img src="/logo.png" alt="Jeevan AI" style="width:32px;height:32px;border-radius:8px">Jeevan AI
-        </a>
-        <p>AI visibility monitoring for B2B brands. See how AI recommends you, fix the gaps, and track the lift.</p>
-      </div>
-      <div class="footer__col">
-        <h5>Product</h5>
-        <ul>
-          <li><a href="/index.html#features">Features</a></li>
-          <li><a href="/index.html#pricing">Pricing</a></li>
-          <li><a href="https://dashboard.jeevanai.co.in/auth/login">Dashboard</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h5>Resources</h5>
-        <ul>
-          <li><a href="/blog-index.html">Blog</a></li>
-          <li><a href="/blog/geo-audit-checklist-2026/">GEO Checklist</a></li>
-          <li><a href="/blog/what-is-ai-share-of-voice/">AI Share of Voice</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href="/index.html#about">About</a></li>
-          <li><a href="mailto:hello@jeevanai.co.in">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>© 2026 Jeevan AI. All rights reserved.</span>
-      <span><a href="/privacy.html" style="color:var(--muted)">Privacy</a> · <a href="/terms.html" style="color:var(--muted)">Terms</a></span>
-    </div>
-  </div>
+<div class="footer__inner">
+<span class="footer__brand">&#169; 2026 Jeevan AI. All rights reserved.</span>
+<nav class="footer__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility</a>
+<a href="/#features">Features</a>
+<a href="https://dashboard.jeevanai.co.in/auth/login">Sign In</a>
+</nav>
+</div>
 </footer>
 <script src="/assets/modern.js" defer></script>
 </body>
