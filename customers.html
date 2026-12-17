@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Customers | Jeevan AI</title>
+<meta name="description" content="Businesses across manufacturing, finance, and content are using Jeevan AI to track and grow their visibility in AI search. See who trusts us.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--border:#e5e7eb;--accent:#0f766e;--accent-dim:rgba(13,148,136,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:1180px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.nav__links{display:flex;align-items:center;gap:6px}
+.nav__links a{padding:7px 14px;border-radius:8px;font-size:0.875rem;color:var(--text-dim);transition:all 0.2s}
+.nav__links a:hover{color:var(--text);background:rgba(0,0,0,0.05)}
+.nav__cta{padding:8px 18px;border-radius:8px;background:#0f766e;color:#fff;font-size:0.875rem;font-weight:600;transition:opacity 0.2s}
+.nav__cta:hover{opacity:0.88}
+
+/* HERO */
+.page-hero{background:linear-gradient(135deg,#042f2e 0%,#0f766e 55%,#14b8a6 100%);padding:72px 24px 80px;text-align:center}
+.page-hero__eyebrow{display:inline-block;padding:4px 14px;border-radius:100px;background:rgba(255,255,255,0.15);color:#fff;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:20px}
+.page-hero__title{font-family:var(--font-serif);font-size:clamp(2rem,4vw,3rem);color:#fff;margin-bottom:16px;letter-spacing:-0.02em;line-height:1.15}
+.page-hero__sub{font-size:1.1rem;color:rgba(255,255,255,0.82);max-width:560px;margin:0 auto;line-height:1.65}
+
+/* STATS STRIP */
+.stats-strip{background:#f9fafb;border-bottom:1px solid var(--border);padding:28px 24px}
+.stats-strip__inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:center;gap:64px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat__num{font-family:var(--font-serif);font-size:2rem;color:#0f766e;line-height:1}
+.stat__label{font-size:0.8rem;color:var(--text-muted);margin-top:4px;text-transform:uppercase;letter-spacing:0.06em}
+
+/* CUSTOMERS GRID */
+.customers-section{max-width:var(--max-w);margin:0 auto;padding:72px 24px 96px}
+.section-label{font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-bottom:48px;text-align:center}
+.customers-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.customer-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:0;transition:box-shadow 0.2s,border-color 0.2s;position:relative;overflow:hidden}
+.customer-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#0f766e,#14b8a6);opacity:0;transition:opacity 0.2s}
+.customer-card:hover{box-shadow:0 8px 32px rgba(0,0,0,0.08);border-color:rgba(13,148,136,0.3)}
+.customer-card:hover::before{opacity:1}
+.card-logo{height:52px;display:flex;align-items:center;margin-bottom:24px}
+.card-logo img{height:52px;width:auto;max-width:180px;object-fit:contain}
+.card-logo--text{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;color:#111827;line-height:1}
+.card-logo--text span{color:#0f766e}
+.card-industry{display:inline-block;padding:3px 10px;border-radius:100px;background:rgba(13,148,136,0.1);color:#0f766e;font-size:0.7rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:14px}
+.card-name{font-family:var(--font-serif);font-size:1.35rem;color:#111827;margin-bottom:10px;line-height:1.25}
+.card-desc{font-size:0.95rem;color:var(--text-dim);line-height:1.7;margin-bottom:20px;flex:1}
+.card-use{background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:14px 16px;margin-bottom:24px}
+.card-use p{font-size:0.85rem;color:#134e4a;line-height:1.6;margin:0}
+.card-use strong{color:#0f766e}
+.card-link{display:inline-flex;align-items:center;gap:8px;font-size:0.875rem;font-weight:600;color:#0f766e;transition:gap 0.2s}
+.card-link:hover{gap:12px}
+.card-link svg{width:14px;height:14px;flex-shrink:0}
+
+/* QUOTE SECTION */
+.quote-section{background:#f9fafb;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:64px 24px}
+.quote-section__inner{max-width:720px;margin:0 auto;text-align:center}
+.quote-section h2{font-family:var(--font-serif);font-size:1.75rem;color:#111827;margin-bottom:12px;line-height:1.3}
+.quote-section p{color:var(--text-dim);font-size:1rem;line-height:1.7;margin-bottom:28px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:8px;background:linear-gradient(135deg,#0f766e,#0d9488);color:#fff;font-size:0.925rem;font-weight:600;transition:opacity 0.2s;box-shadow:0 2px 8px rgba(13,148,136,0.35)}
+.btn-primary:hover{opacity:0.9}
+
+/* FOOTER */
+.footer{border-top:1px solid var(--border);padding:32px 24px}
+.footer__inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer__brand{font-size:0.875rem;color:var(--text-muted)}
+.footer__links{display:flex;gap:20px}
+.footer__links a{font-size:0.875rem;color:var(--text-muted);transition:color 0.2s}
+.footer__links a:hover{color:var(--text)}
+
+@media(max-width:900px){.customers-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.nav__links{display:none}.stats-strip__inner{gap:32px}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+<div class="nav__inner">
+<a href="/" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" width="28" height="28">Jeevan AI</a>
+<div class="nav__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility Hub</a>
+<a href="/#features">Features</a>
+<a href="/#pricing">Pricing</a>
+</div>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Go to Dashboard</a>
+</div>
+</nav>
+
+<section class="page-hero">
+<div class="page-hero__eyebrow">Our Customers</div>
+<h1 class="page-hero__title">Brands That Know AI Search<br>Is the Next Frontier</h1>
+<p class="page-hero__sub">From industrial manufacturing to professional services and content, these businesses use Jeevan AI to track and grow their presence in ChatGPT, Perplexity, and Google AI Overviews.</p>
+</section>
+
+<div class="stats-strip">
+<div class="stats-strip__inner">
+<div class="stat"><div class="stat__num">4+</div><div class="stat__label">Brands Tracked</div></div>
+<div class="stat"><div class="stat__num">3</div><div class="stat__label">Industries</div></div>
+<div class="stat"><div class="stat__num">100+</div><div class="stat__label">Queries Monitored</div></div>
+<div class="stat"><div class="stat__num">3</div><div class="stat__label">AI Platforms</div></div>
+</div>
+</div>
+
+<section class="customers-section">
+<p class="section-label">Who uses Jeevan AI</p>
+<div class="customers-grid">
+
+<!-- Periwal Polytech -->
+<div class="customer-card">
+<div class="card-logo">
+<img src="https://www.periwalpolytech.in/assets/images/logo-7.png" alt="Periwal Polytech" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<span class="card-logo--text" style="display:none">Periwal <span>Polytech</span></span>
+</div>
+<span class="card-industry">Industrial Manufacturing</span>
+<h2 class="card-name">Periwal Polytech</h2>
+<p class="card-desc">Periwal Polytech manufactures precision-engineered PVC compounds and PET sheets for cable, automotive, and medical applications. Based out of Bhiwadi and Gurugram, they supply custom-made formulations to industrial buyers across India.</p>
+<div class="card-use"><p><strong>How they use Jeevan AI:</strong> Tracks brand visibility in AI-assisted B2B searches so procurement teams find Periwal Polytech when researching PVC compound suppliers.</p></div>
+<a href="https://www.periwalpolytech.in" class="card-link" target="_blank" rel="noopener">
+Visit periwalpolytech.in
+<svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+</div>
+
+<!-- Periwal Polymers -->
+<div class="customer-card">
+<div class="card-logo">
+<img src="https://www.periwalpolymers.com/images/logo.png" alt="Periwal Polymers" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<span class="card-logo--text" style="display:none">Periwal <span>Polymers</span></span>
+</div>
+<span class="card-industry">Polymer Compounding</span>
+<h2 class="card-name">Periwal Polymers</h2>
+<p class="card-desc">Periwal Polymers engineers premium PVC and TPE compounds with three decades of manufacturing expertise. Their compounds power wire and cable insulation, footwear soles, and demanding industrial applications for clients across the country.</p>
+<div class="card-use"><p><strong>How they use Jeevan AI:</strong> Monitors whether AI assistants surface Periwal Polymers when buyers search for TPE compound manufacturers, cable-grade PVC, or compound certifications.</p></div>
+<a href="https://www.periwalpolymers.com" class="card-link" target="_blank" rel="noopener">
+Visit periwalpolymers.com
+<svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+</div>
+
+<!-- Clarigro -->
+<div class="customer-card">
+<div class="card-logo">
+<img src="https://www.clarigro.com/wp-content/themes/bookkeepers2024/assets/images/logo.png" alt="Clarigro" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<span class="card-logo--text" style="display:none">Clari<span>gro</span></span>
+</div>
+<span class="card-industry">Accounting and Tax</span>
+<h2 class="card-name">Clarigro</h2>
+<p class="card-desc">Clarigro delivers accounting, bookkeeping, payroll, virtual CFO, and tax services to growing businesses worldwide. Their model combines financial expertise with a streamlined digital experience for founders who want to focus on the business, not the books.</p>
+<div class="card-use"><p><strong>How they use Jeevan AI:</strong> Tracks how often ChatGPT and Perplexity recommend Clarigro when business owners ask for accounting firms, bookkeeping services, or virtual CFO options.</p></div>
+<a href="https://www.clarigro.com" class="card-link" target="_blank" rel="noopener">
+Visit clarigro.com
+<svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+</div>
+
+<!-- HomeService USA -->
+<div class="customer-card">
+<div class="card-logo">
+<div class="card-logo--text">Home<span>Service</span> USA</div>
+</div>
+<span class="card-industry">Home Services Content</span>
+<h2 class="card-name">HomeService USA</h2>
+<p class="card-desc">HomeService USA publishes honest, research-backed guides that help American homeowners navigate plumbing, HVAC, roofing, electrical, and other home repair decisions. No lead generation, no paid listings - just real cost data and straightforward advice.</p>
+<div class="card-use"><p><strong>How they use Jeevan AI:</strong> Measures how frequently AI assistants cite HomeService USA guides when users ask home repair questions, then uses those signals to prioritize new content.</p></div>
+<a href="https://homeservice-usa.com" class="card-link" target="_blank" rel="noopener">
+Visit homeservice-usa.com
+<svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+</div>
+
+</div>
+</section>
+
+<section class="quote-section">
+<div class="quote-section__inner">
+<h2>Your brand should show up when buyers ask AI</h2>
+<p>Jeevan AI tracks how ChatGPT, Perplexity, and Google AI answer questions in your category, and tells you exactly where you stand, what your competitors are doing, and what to fix first.</p>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-primary">Start Tracking Free</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer__inner">
+<span class="footer__brand">&#169; 2026 Jeevan AI. All rights reserved.</span>
+<nav class="footer__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility</a>
+<a href="/#features">Features</a>
+<a href="https://dashboard.jeevanai.co.in/auth/login">Sign In</a>
+</nav>
+</div>
+</footer>
+
+</body>
+</html>
