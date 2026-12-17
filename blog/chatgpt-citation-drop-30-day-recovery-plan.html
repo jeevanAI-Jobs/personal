@@ -141,6 +141,15 @@ p code,li code{overflow-wrap:anywhere;word-break:break-word}
 .article-prose,.article-wrap>*{min-width:0}
 @media(max-width:900px){.article-wrap{grid-template-columns:1fr;gap:48px}.article-sidebar{display:none}.related-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.nav__links{display:none}.related-grid{grid-template-columns:1fr}}
+
+/* Visual breadcrumb */
+.breadcrumb-nav{padding:0 24px;max-width:var(--max-w,860px);margin:0 auto 18px}
+.breadcrumb-nav ol{display:flex;align-items:center;gap:0;list-style:none;flex-wrap:wrap}
+.breadcrumb-nav li{display:flex;align-items:center;font-size:0.8rem}
+.breadcrumb-nav li+li::before{content:"›";margin:0 7px;color:rgba(255,255,255,0.45);font-size:1rem}
+.breadcrumb-nav a{color:rgba(255,255,255,0.7);text-decoration:none;transition:color 0.2s}
+.breadcrumb-nav a:hover{color:#fff}
+.breadcrumb-nav li:last-child span{color:rgba(255,255,255,0.95);font-weight:500}
 </style>
 <script type="application/ld+json">
 {
@@ -183,6 +192,14 @@ p code,li code{overflow-wrap:anywhere;word-break:break-word}
 </nav>
 
 <section class="article-hero">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog-index.html">Blog</a></li>
+        <li aria-current="page"><span>Your Brand Dropped Out of ChatGPT Answers: A 30-Day Citation Recovery Plan</span></li>
+      </ol>
+    </nav>
+    
   <div class="article-hero__inner">
     <nav class="article-hero__breadcrumb" aria-label="Breadcrumb">
       <a href="/index.html">Home</a>
