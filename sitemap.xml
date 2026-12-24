@@ -229,6 +229,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jeevanai.co.in/case-studies/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -2297,9 +2303,5 @@
     <lastmod>2025-10-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
