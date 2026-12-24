@@ -132,11 +132,10 @@ footer{border-top:1px solid var(--border);padding:24px 0;font-size:.82rem;color:
   <h1>AI visibility case studies</h1>
   <p class="lead">What buyers were told by AI assistants, what we looked at, and what the results suggest. Brands are not named, to protect commercial information.</p>
 
-  <div class="filters" role="group" aria-label="Filter case studies">
+  <div class="filters" role="group" aria-label="Filter by business type">
     <button type="button" data-f="all" aria-pressed="true">All (3)</button>
     <button type="button" data-f="B2B" aria-pressed="false">B2B (0)</button>
     <button type="button" data-f="D2C" aria-pressed="false">D2C (3)</button>
-    <button type="button" data-f="Fandom" aria-pressed="false">Fandom (0)</button>
   </div>
   <p class="empty" role="status" hidden>No case study in this group yet. New ones are being written.</p>
 
@@ -183,7 +182,7 @@ const buttons = document.querySelectorAll('.filters button');
 buttons.forEach(b => b.addEventListener('click', () => {
   let shown = 0;
   document.querySelectorAll('.case').forEach(c => {
-    c.hidden = b.dataset.f !== 'all' && !c.dataset.seg.split(' ').includes(b.dataset.f);
+    c.hidden = b.dataset.f !== 'all' && c.dataset.seg !== b.dataset.f;
     if (!c.hidden) shown++;
   });
   buttons.forEach(x => x.setAttribute('aria-pressed', x === b));
