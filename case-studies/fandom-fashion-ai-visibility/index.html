@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fandom Fashion AI Visibility Case Study | Jeevan AI</title>
+<meta name="description" content="A case study on AI visibility: why a fandom apparel brand&#x27;s other products were missing from AI answers, what did not work, what did and what changed.">
+<link rel="canonical" href="https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How a D2C fandom fashion brand got found for more than its fandom range">
+<meta property="og:description" content="A case study on AI visibility: why a fandom apparel brand&#x27;s other products were missing from AI answers, what did not work, what did and what changed.">
+<meta property="og:url" content="https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/">
+<meta property="og:image" content="https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/cover.jpg">
+<meta property="og:image:alt" content="A printed graphic T-shirt, a phone with an empty chat bubble, a plain T-shirt and a hoodie laid flat on a navy surface">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--surface:#161b22;--border:rgba(255,255,255,.09);--text:#f1f5f9;--body:#cbd5e1;--muted:#94a3b8;--primary:#38bdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--body);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+a{color:var(--primary);text-decoration:none}
+a:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding-inline:20px}
+.bar{border-bottom:1px solid var(--border)}
+.bar .wrap{max-width:880px;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap;padding-block:10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text)}
+.logo img{width:32px;height:32px;border-radius:8px}
+.bar nav{display:flex;gap:18px;font-size:.875rem;flex-wrap:wrap}
+.bar nav a,.crumbs a{color:var(--muted)}
+.bar nav a:hover,.bar nav [aria-current],.crumbs a:hover{color:var(--text)}
+.crumbs{font-size:.8rem;color:var(--muted);padding-top:24px}
+h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;color:var(--text);line-height:1.25}
+h1{font-size:clamp(1.9rem,4.5vw,2.6rem);margin:18px 0 12px}
+h2{font-size:1.5rem;margin:48px 0 14px}
+h3{font-size:1rem;color:var(--text);margin:18px 0 4px}
+p{margin-bottom:14px}
+.meta{font-size:.82rem;color:var(--muted)}
+.meta span{color:var(--primary);font-weight:600}
+.cover{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border);margin-top:22px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:26px 0}
+.fact{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px}
+.fact b{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:1.7rem;color:var(--primary);line-height:1.2;margin-bottom:6px}
+.fact small{font-size:.85rem;color:var(--muted);line-height:1.5;display:block}
+.short{border-left:3px solid var(--primary);padding-left:18px;color:var(--text)}
+ul.asks{list-style:none;display:grid;gap:8px;margin:8px 0}
+.asks li{background:var(--surface);border:1px solid var(--border);border-radius:14px 14px 14px 4px;padding:11px 16px;font-size:.93rem}
+ol.steps{list-style:none;counter-reset:s;margin-top:8px}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 46px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border:1px solid var(--primary);border-radius:50%;display:grid;place-items:center;font-size:.85rem;font-weight:700;color:var(--primary)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:15px;top:36px;bottom:6px;width:1px;background:var(--border)}
+.steps h3{margin:3px 0 4px}
+.steps p{margin:0;font-size:.95rem}
+.note{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px}
+.note h2{margin:0 0 8px;font-size:1.25rem}
+.note p{margin:0}
+figure{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin:18px 0}
+figcaption{font-size:.85rem;color:var(--muted);margin-bottom:14px}
+.row{margin-bottom:12px;font-size:.85rem}
+.row div{display:flex;justify-content:space-between;gap:12px;margin-bottom:5px}
+.row i{display:block;height:12px;border-radius:6px;background:var(--muted);width:12.5%}
+.row--main i{background:var(--primary);width:100%}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--text);font-weight:600}
+ul.plain{padding-left:18px}
+.cta{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;margin:48px 0}
+.cta h2{margin:0 0 8px}
+.cta div{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:8px;font-weight:600;font-size:.9rem;border:1px solid var(--border);color:var(--text)}
+.btn--main{background:var(--primary);border-color:var(--primary);color:var(--bg)}
+footer{border-top:1px solid var(--border);padding:24px 0;font-size:.82rem;color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How a D2C fandom fashion brand got found for more than its fandom range",
+  "description": "A case study on AI visibility: why a fandom apparel brand's other products were missing from AI answers, what did not work, what did and what changed.",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "mainEntityOfPage": "https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/",
+  "image": "https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Shiv"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Jeevan AI",
+    "url": "https://jeevanai.co.in",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jeevanai.co.in/logo.png"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a brand known for one category get recommended for another?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can. Here, the new category needed its own answers and its own outside mentions. Being known for fandom did not carry over on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do product pages alone help with AI search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this case they were not enough. With thousands of products, discovery happens around popular use cases, so optimising product pages one by one was unlikely to move much."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where should a brand start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With what buyers are already unsure about. Read your search queries and the places your audience talks before writing anything."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://jeevanai.co.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Case Studies",
+      "item": "https://jeevanai.co.in/case-studies/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How a D2C fandom fashion brand got found for more than its fandom range",
+      "item": "https://jeevanai.co.in/case-studies/fandom-fashion-ai-visibility/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a href="/" class="logo"><img src="/logo.png" alt="">Jeevan AI</a>
+    <nav aria-label="Main">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/blog-index.html">Blog</a>
+      <a href="/customers.html">Customers</a>
+      <a href="/case-studies/" aria-current="page">Case Studies</a>
+      <a href="https://dashboard.jeevanai.co.in/auth/login">Free Scan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/case-studies/">Case Studies</a> &rsaquo; <span aria-current="page">Fandom fashion</span></nav>
+  <article>
+  <h1>How a D2C fandom fashion brand got found for more than its fandom range</h1>
+  <p class="meta"><span>D2C / Fandom fashion</span> &middot; By Shiv &middot; <time datetime="2026-12-24">24 December 2026</time></p>
+
+  <img class="cover" src="cover.jpg" width="1600" height="900" alt="A printed graphic T-shirt, a phone with an empty chat bubble, a plain T-shirt and a hoodie laid flat on a navy surface">
+
+  <div class="facts">
+    <div class="fact"><b>About 8x</b><small>total revenue from unpaid ChatGPT visits, compared with ad visits</small></div>
+    <div class="fact"><b>Three months</b><small>over which AI assistant visitors reached non-fandom pages</small></div>
+    <div class="fact"><b>Beyond fandom</b><small>impressions on blogs in AI Overviews grew as well</small></div>
+  </div>
+
+  <p class="short">The brand was already well known for fandom apparel, and AI assistants picked up those products. Its non-fandom range did not get the same attention. Buyers wanted to know whether these clothes were any good for everyday wear, and the brand's own site did not answer that. We built the answers, got others to talk about the range and linked it all back to the product pages.</p>
+
+  <h2>Why did the brand come to us?</h2>
+  <p>Fandom was its home ground. Reddit had clear discussions among its audience, and most of its good backlinks came from fandom sites.</p>
+  <p>The website told a slightly different story. People came for both fandom and non-fandom clothes. AI visibility did not follow: LLMs were showing the fandom products far more than the rest. The brand wanted the rest to be seen as well.</p>
+
+  <h2>What did we find before doing anything?</h2>
+  <p>We read what people were saying about the brand on Reddit, and we went through the branded and non-branded queries in Search Console.</p>
+  <p>The demand was there. So was the doubt. Are these as good as normal everyday clothes? Can I wear them daily? How is the quality?</p>
+  <p>The bigger surprise was on the brand's own site. It had product pages and no educational content at all. So when an AI assistant had to describe the brand, it built the story from other people's pages, even when the question named the brand.</p>
+
+  <h2>What do buyers ask?</h2>
+  <p>These are the kinds of questions shoppers in India post on Reddit about this category, rewritten in plain words.</p>
+  <ul class="asks">
+    <li>Where can I get good quality fandom T-shirts that are not too expensive?</li>
+    <li>Which Indian brand makes basic tees that survive regular washing?</li>
+    <li>What fabric works best in Indian summers, pure cotton or a blend?</li>
+    <li>What should I look for in an oversized T-shirt for daily use?</li>
+  </ul>
+
+  <h2>Who was being recommended instead?</h2>
+  <p>When we scanned category questions for non-fandom clothing across AI platforms, some of the brand's fandom competitors were showing up there.</p>
+  <p>We checked where their links came from using SEO tools. Their backlink work was strong, and they had a few category-level blogs in place.</p>
+
+  <aside class="note">
+    <h2>What did not work</h2>
+    <p>We first tried on-page optimisation of product pages. We soon understood that for a brand with thousands of products, discovery mostly happens around popular use cases. Polishing product pages was not going to help much.</p>
+  </aside>
+
+  <h2>What did we change?</h2>
+  <ol class="steps">
+    <li><h3>A home for honest answers</h3><p>We set up a subdomain for educational content. It answers the questions we had seen buyers asking, and nothing else. We treated this as long-term work.</p></li>
+    <li><h3>Paid editorial placements</h3><p>We paid for pieces on niche apparel publications and some on national media. A few were about the brand and a few about the category.</p></li>
+    <li><h3>Blogs connected to products</h3><p>We wrote researched, use-case led blogs aimed at the follow-up searches an AI assistant runs behind one question. Each linked to relevant product pages, so the context passed through.</p></li>
+    <li><h3>Guest posts, starting close to home</h3><p>We looked first inside the brand&#x27;s own affiliate network. Those sites already served the niche and already had a working relationship with the brand.</p></li>
+  </ol>
+
+  <h2>What changed?</h2>
+  <figure>
+    <figcaption>Total revenue by source of visit, shown relative to each other</figcaption>
+    <div class="row"><div><span>Ad visits</span><span>Baseline</span></div><i aria-hidden="true"></i></div>
+    <div class="row row--main"><div><span>Unpaid ChatGPT visits</span><span>About 8x</span></div><i aria-hidden="true"></i></div>
+  </figure>
+  <div class="scroll">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Before</th><th scope="col">After about three months</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Visitors from AI assistants</th><td>Mostly fandom pages</td><td>Non-fandom pages too</td></tr>
+      <tr><th scope="row">Buyer questions on the brand's site</th><td>Product pages only</td><td>Answered in educational content and blogs</td></tr>
+      <tr><th scope="row">Blog impressions in AI Overviews</th><td>Lower</td><td>Growing</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>What this does not show</h2>
+  <ul class="plain">
+    <li>Several things changed together, so we cannot say how much each one contributed.</li>
+    <li>AI answers vary between runs, platforms and places.</li>
+    <li>This brand already had demand and a known name. A new brand may move more slowly.</li>
+  </ul>
+
+  <h2>Questions people ask</h2>
+  <h3>Can a brand known for one category get recommended for another?</h3>
+  <p>It can. Here, the new category needed its own answers and its own outside mentions. Being known for fandom did not carry over on its own.</p>
+  <h3>Do product pages alone help with AI search?</h3>
+  <p>In this case they were not enough. With thousands of products, discovery happens around popular use cases, so optimising product pages one by one was unlikely to move much.</p>
+  <h3>Where should a brand start?</h3>
+  <p>With what buyers are already unsure about. Read your search queries and the places your audience talks before writing anything.</p>
+  </article>
+
+  <section class="cta">
+    <h2>How does your brand show up?</h2>
+    <p>Run a free scan, or talk it through with us for 30 minutes at no cost.</p>
+    <div>
+      <a class="btn btn--main" href="https://dashboard.jeevanai.co.in/auth/login">Check your AI visibility</a>
+      <a class="btn" href="https://calendly.com/saransh-tryjeevanai/30min">Book a free call</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 <a href="/">Jeevan AI</a> &middot; <a href="/privacy/">Privacy</a></div></footer>
+</body>
+</html>
