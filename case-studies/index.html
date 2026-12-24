@@ -31,7 +31,13 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radiu
 h1,.cta h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.2}
 h1{font-size:clamp(1.9rem,4vw,2.5rem);margin:20px 0 10px}
 .lead{color:var(--muted);max-width:60ch}
-.list{list-style:none;margin:32px 0;border-top:1px solid var(--border)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.filters button{font:600 .85rem Inter,system-ui,sans-serif;color:var(--muted);background:transparent;border:1px solid var(--border);border-radius:100px;padding:7px 16px;cursor:pointer;transition:border-color .15s ease-out,color .15s ease-out}
+.filters button[aria-pressed=true]{color:var(--bg);background:var(--primary);border-color:var(--primary)}
+.filters button:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.empty{color:var(--muted);margin-top:24px}
+[hidden]{display:none!important}
+.list{list-style:none;margin:16px 0 32px;border-top:1px solid var(--border)}
 .case{padding:24px 0;border-bottom:1px solid var(--border)}
 .case__tags{font-size:.75rem;color:var(--primary);font-weight:600}
 .case__tags span{color:var(--muted);margin:0 4px}
@@ -124,21 +130,28 @@ footer{border-top:1px solid var(--border);padding:24px 0;font-size:.82rem;color:
 <main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <span aria-current="page">Case Studies</span></nav>
   <h1>AI visibility case studies</h1>
-  <p class="lead">What buyers were told by AI assistants, what we looked at, and what the results suggest. Some brands are anonymised to protect commercial information.</p>
+  <p class="lead">What buyers were told by AI assistants, what we looked at, and what the results suggest. Brands are not named, to protect commercial information.</p>
+
+  <div class="filters" role="group" aria-label="Filter by business type">
+    <button type="button" data-f="all" aria-pressed="true">All (3)</button>
+    <button type="button" data-f="B2B" aria-pressed="false">B2B (0)</button>
+    <button type="button" data-f="D2C" aria-pressed="false">D2C (3)</button>
+  </div>
+  <p class="empty" role="status" hidden>No case study in this group yet. New ones are being written.</p>
 
   <ul class="list">
-    <li class="case">
+    <li class="case" data-seg="D2C">
       <p class="case__tags">Skincare <span>/</span> D2C</p>
       <h2><a href="/case-studies/d2c-skincare-entity-clarity/">How a mass-market skincare brand improved AI citation rates after fixing entity clarity</a></h2>
       <p>A widely distributed brand resolved conflicting product descriptions across retailer pages. In tested queries, entity consolidation appeared to be the main driver.</p>
     </li>
-    <li class="case">
+    <li class="case" data-seg="D2C">
       <p class="case__tags">Hair care <span>/</span> D2C</p>
       <h2><a href="/case-studies/hair-loss-brand-seo-vs-ai-gap/">A hair loss brand with strong SEO but weak AI presence: what the gap revealed</a></h2>
       <p>The brand ranked well in organic search but tested below median on AI visibility. The gap traced to thin clinical evidence and little third-party corroboration.</p>
     </li>
-    <li class="case">
-      <p class="case__tags">Skincare <span>/</span> Premium</p>
+    <li class="case" data-seg="D2C">
+      <p class="case__tags">Skincare <span>/</span> D2C</p>
       <h2><a href="/case-studies/ingredient-brand-ai-visibility/">How a minimalist ingredient brand achieved high AI visibility with minimal content</a></h2>
       <p>A brand with a small content footprint tested in the top quartile. Ingredient detail and product schema may have mattered more than volume.</p>
     </li>
@@ -164,5 +177,17 @@ footer{border-top:1px solid var(--border);padding:24px 0;font-size:.82rem;color:
 </main>
 
 <footer><div class="wrap">&copy; 2026 <a href="/">Jeevan AI</a> &middot; <a href="/privacy/">Privacy</a></div></footer>
+<script>
+const buttons = document.querySelectorAll('.filters button');
+buttons.forEach(b => b.addEventListener('click', () => {
+  let shown = 0;
+  document.querySelectorAll('.case').forEach(c => {
+    c.hidden = b.dataset.f !== 'all' && c.dataset.seg !== b.dataset.f;
+    if (!c.hidden) shown++;
+  });
+  buttons.forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelector('.empty').hidden = shown > 0;
+}));
+</script>
 </body>
 </html>
