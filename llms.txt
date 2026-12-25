@@ -1,12 +1,12 @@
 # Jeevan AI
 
-> Jeevan AI scans your brand across ChatGPT, Gemini, Perplexity, and Claude, depending on your plan. The free plan covers 8 buyer questions on ChatGPT and Gemini. It scores you on the 5 buying factors AI uses to decide who to recommend, then gives you a 4-week content plan to fix the gaps.
+> Jeevan AI scans your brand across ChatGPT, Gemini, Perplexity, Claude, and Google AI Mode. The free plan covers 8 buyer questions. It scores you on the 5 buying factors AI uses to decide who to recommend, then gives you a 4-week content plan to fix the gaps.
 
 Jeevan AI is a Generative Engine Optimization (GEO) platform built for B2B SaaS brands, D2C companies, agencies, and local businesses that want to appear when AI engines answer buying questions in their category. The platform monitors AI visibility across 5 major AI engines, identifies why competitors are being recommended instead, and provides structured content plans to fix brand positioning in AI training data and retrieval systems.
 
 ## Core Product
 
-- [AI Visibility Platform](https://jeevanai.co.in/): Monitor brand visibility across ChatGPT, Gemini, Perplexity, and Claude, depending on plan
+- [AI Visibility Platform](https://jeevanai.co.in/): Monitor brand visibility across ChatGPT, Gemini, Perplexity, Claude, Google AI Mode
 - [Features](https://jeevanai.co.in/features): Full feature breakdown including Reddit Intelligence, multi-LLM monitoring, content planning
 - [Pricing](https://jeevanai.co.in/pricing): Plans for startups, growth teams, and agencies
 - [Free AI Visibility Checker](https://jeevanai.co.in/tools/ai-visibility-checker): Free self-check kit of prompts to run in ChatGPT, Gemini, Perplexity, and Claude
