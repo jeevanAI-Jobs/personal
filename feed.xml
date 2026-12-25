@@ -9,7 +9,7 @@
     <description>Actionable strategies to get your brand cited in ChatGPT, Perplexity, Gemini, and Google AI Mode.</description>
     <language>en-us</language>
     <atom:link href="https://jeevanai.co.in/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 16:31:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:35:26 GMT</lastBuildDate>
     <image>
       <url>https://jeevanai.co.in/logo.png</url>
       <title>Jeevan AI Blog — AI Visibility &amp; GEO Strategies</title>
@@ -6743,7 +6743,7 @@
       <h2>How Does Jeevan AI Handle Ecommerce AI Visibility?</h2>
       <p>Jeevan AI was built from the start to serve both B2B and ecommerce visibility needs, which means the platform architecture accounts for the multi-platform, multi-SKU, review-driven complexity of ecommerce AI citation tracking.</p>
       <div class="citation-ready">
-        <p>The platform runs a five-platform scan across ChatGPT, Perplexity (including Shopper queries), Google AI Mode, Amazon Rufus (via query simulation against your product category), and Gemini. For ecommerce brands, the query set is built around product-level buyer queries in your category: comparison queries ("best X vs Y for Z use case"), gift-finder queries ("best X under $N"), attribute-specific queries ("X with the longest battery life"), and availability-context queries ("best X available on Amazon"). The output is a per-product, per-platform citation score that shows which SKUs are visible, which are invisible, and what the competitive positioning looks like for each product in each platform's responses.</p>
+        <p>Jeevan AI scans up to four platforms: ChatGPT, Gemini, Perplexity, and Claude, depending on your plan. It does not scan Amazon Rufus or Google AI Mode, so check those by hand. For ecommerce brands, the tracked questions can be built around product-level buyer queries in your category: comparison queries ("best X vs Y for Z use case"), gift-finder queries ("best X under $N"), attribute-specific queries ("X with the longest battery life"), and availability-context queries ("best X available on Amazon"). The output shows, for each question and platform, whether your brand appears and which competitors are named instead.</p>
       </div>
       <p>Review site integration monitors the review ecosystems that AI platforms cite for ecommerce product queries: Amazon reviews, Best Buy customer ratings, Trustpilot, Wirecutter editorial citations, and Reddit product community discussions. For each monitored product, the platform shows which review sources are contributing to AI citations and which review gaps are suppressing citation rates in specific platforms.</p>
       <p>The content plan output translates citation gap analysis into specific actions: which product attributes are missing from listing copy that cited competitors include, which query patterns your products are not appearing for and why, and which review platforms represent the highest-leverage targets for review generation effort. For ecommerce teams that need to brief copywriters, catalog managers, and review ops teams, the output format is designed to be directly actionable rather than dashboards that require interpretation before they produce work orders.</p>
@@ -6786,7 +6786,7 @@
       </div>
       <div class="faq-item">
         <p class="faq-q">Can AI visibility tools actually track what Amazon Rufus says about specific products?</p>
-        <p class="faq-a">Some can, with limitations. Amazon Rufus does not have a public API, so tracking tools access Rufus responses through query simulation rather than direct data access. The most capable tools submit structured product queries to Rufus and capture response text to identify brand and product mentions, sentiment, and competitive positioning. Coverage quality varies significantly between tools. Jeevan AI's ecommerce scan includes Rufus query simulation for product-level citation tracking across your top product categories, giving you a clear view of how Rufus positions your products relative to competitors when shoppers ask comparison and recommendation questions inside Amazon.</p>
+        <p class="faq-a">Some can, with limitations. Amazon Rufus does not have a public API, so tracking tools access Rufus responses through query simulation rather than direct data access. The most capable tools submit structured product queries to Rufus and capture response text to identify brand and product mentions, sentiment, and competitive positioning. Coverage quality varies significantly between tools. Jeevan AI does not track Rufus. Its scans cover ChatGPT, Gemini, Perplexity, and Claude, depending on your plan, so check Rufus answers by hand inside the Amazon app.</p>
       </div>
     </section>
 
