@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B2B Payments AI Visibility Case Study | Jeevan AI</title>
+<meta name="description" content="A B2B AI visibility case study: competitors were recommended more often for similar products. What we found, what we changed and what the analytics showed.">
+<link rel="canonical" href="https://jeevanai.co.in/case-studies/b2b-payments-ai-visibility/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How a B2B payments company became easier for AI assistants to recommend">
+<meta property="og:description" content="A B2B AI visibility case study: competitors were recommended more often for similar products. What we found, what we changed and what the analytics showed.">
+<meta property="og:url" content="https://jeevanai.co.in/case-studies/b2b-payments-ai-visibility/">
+<meta property="og:image" content="https://jeevanai.co.in/case-studies/b2b-payments-ai-visibility/ai-visits.png">
+<meta property="og:image:alt" content="Analytics line chart of daily website visits from AI assistants between March and December, rising steadily in the second half of the year; values hidden">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--surface:#161b22;--border:rgba(255,255,255,.09);--text:#f1f5f9;--body:#cbd5e1;--muted:#94a3b8;--primary:#38bdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--body);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+a{color:var(--primary);text-decoration:none}
+a:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding-inline:20px}
+.bar{border-bottom:1px solid var(--border)}
+.bar .wrap{max-width:880px;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap;padding-block:10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text)}
+.logo img{width:32px;height:32px;border-radius:8px}
+.bar nav{display:flex;gap:18px;font-size:.875rem;flex-wrap:wrap}
+.bar nav a,.crumbs a{color:var(--muted)}
+.bar nav a:hover,.bar nav [aria-current],.crumbs a:hover{color:var(--text)}
+.crumbs{font-size:.8rem;color:var(--muted);padding-top:24px}
+h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;color:var(--text);line-height:1.25}
+h1{font-size:clamp(1.9rem,4.5vw,2.6rem);margin:18px 0 12px}
+h2{font-size:1.5rem;margin:48px 0 14px}
+h3{font-size:1rem;color:var(--text);margin:18px 0 4px}
+p{margin-bottom:14px}
+.meta{font-size:.82rem;color:var(--muted)}
+.meta span{color:var(--primary);font-weight:600}
+.cover{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border);margin-top:22px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:26px 0}
+.fact{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px}
+.fact b{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:1.7rem;color:var(--primary);line-height:1.2;margin-bottom:6px}
+.fact small{font-size:.85rem;color:var(--muted);line-height:1.5;display:block}
+.short{border-left:3px solid var(--primary);padding-left:18px;color:var(--text)}
+ul.asks{list-style:none;display:grid;gap:8px;margin:8px 0}
+.asks li{background:var(--surface);border:1px solid var(--border);border-radius:14px 14px 14px 4px;padding:11px 16px;font-size:.93rem}
+ol.steps{list-style:none;counter-reset:s;margin-top:8px}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 46px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border:1px solid var(--primary);border-radius:50%;display:grid;place-items:center;font-size:.85rem;font-weight:700;color:var(--primary)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:15px;top:36px;bottom:6px;width:1px;background:var(--border)}
+.steps h3{margin:3px 0 4px}
+.steps p{margin:0;font-size:.95rem}
+.note{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px}
+.note h2{margin:0 0 8px;font-size:1.25rem}
+.note p{margin:0}
+figure{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin:18px 0}
+figcaption{font-size:.85rem;color:var(--muted);margin-bottom:14px}
+.row{margin-bottom:12px;font-size:.85rem}
+.row div{display:flex;justify-content:space-between;gap:12px;margin-bottom:5px}
+.row i{display:block;height:12px;border-radius:6px;background:var(--muted);width:12.5%}
+.row--main i{background:var(--primary);width:100%}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--text);font-weight:600}
+ul.plain{padding-left:18px}
+.cta{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;margin:48px 0}
+.cta h2{margin:0 0 8px}
+.cta div{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:8px;font-weight:600;font-size:.9rem;border:1px solid var(--border);color:var(--text)}
+.btn--main{background:var(--primary);border-color:var(--primary);color:var(--bg)}
+footer{border-top:1px solid var(--border);padding:24px 0;font-size:.82rem;color:var(--muted)}
+.shot{width:100%;height:auto;display:block;border-radius:8px}
+figure figcaption{margin:12px 0 0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How a B2B payments company became easier for AI assistants to recommend",
+  "description": "A B2B AI visibility case study: competitors were recommended more often for similar products. What we found, what we changed and what the analytics showed.",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "mainEntityOfPage": "https://jeevanai.co.in/case-studies/b2b-payments-ai-visibility/",
+  "image": "https://jeevanai.co.in/case-studies/b2b-payments-ai-visibility/ai-visits.png",
+  "author": {
+    "@type": "Person",
+    "name": "Shiv"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Jeevan AI",
+    "url": "https://jeevanai.co.in",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jeevanai.co.in/logo.png"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why would an AI assistant recommend a competitor with a similar product?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this case the difference did not seem to be the product. Competitors had clearer answers to category questions, more consistent information on other sites and more public discussion around real use cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does text hidden in JavaScript or logos matter for AI search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can. Some crawlers may not run scripts or read words inside images, so we put the same facts in plain text, alt text and structured data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can a company tell whether AI visibility is spreading?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One useful check is how many different pages receive visits from AI assistants. Visits bunched on a few pages suggest the site is being cited for only a few questions."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://jeevanai.co.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Case Studies",
+      "item": "https://jeevanai.co.in/case-studies/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How a B2B payments company became easier for AI assistants to recommend",
+      "item": "https://jeevanai.co.in/case-studies/b2b-payments-ai-visibility/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a href="/" class="logo"><img src="/logo.png" alt="">Jeevan AI</a>
+    <nav aria-label="Main">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/blog-index.html">Blog</a>
+      <a href="/customers.html">Customers</a>
+      <a href="/case-studies/" aria-current="page">Case Studies</a>
+      <a href="https://dashboard.jeevanai.co.in/auth/login">Free Scan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/case-studies/">Case Studies</a> &rsaquo; <span aria-current="page">B2B payments</span></nav>
+  <article>
+  <h1>How a B2B payments company became easier for AI assistants to recommend</h1>
+  <p class="meta"><span>B2B / Payments</span> &middot; By Shiv &middot; <time datetime="2026-12-26">26 December 2026</time></p>
+
+  <div class="facts">
+    <div class="fact"><b>Several times over</b><small>growth in daily website visits from AI assistants, March to December 2026</small></div>
+    <div class="fact"><b>Faster than search</b><small>growth of impressions in Google's AI features, latest three months against the three before</small></div>
+    <div class="fact"><b>Every new article</b><small>we tracked picked up impressions, including in Google's AI features</small></div>
+  </div>
+
+  <p class="short">A B2B payments company had products and features much like its competitors, yet competitors were far more visible in AI answers, and visits recommended by AI were slipping. The gap turned out to be in what AI assistants could read and find, on the company's site and elsewhere.</p>
+
+  <figure>
+    <img class="shot" src="ai-visits.png" width="729" height="459" alt="Analytics line chart of daily website visits from AI assistants between March and December, rising steadily in the second half of the year; values hidden">
+    <figcaption>Daily visits from AI assistants, with the numbers left out. Read the total line: the change of colour around mid-year is how analytics began labelling these visits, not new traffic.</figcaption>
+  </figure>
+
+  <h2>What was the problem?</h2>
+  <p>Put the products side by side and there was little to separate them. Ask an AI assistant, though, and competitors came up far more often. The company was also seeing fewer visitors arrive from AI recommendations.</p>
+
+  <h2>What do buyers ask?</h2>
+  <p>These are the kinds of questions businesses in India post on Reddit about payments, rewritten in plain words.</p>
+  <ul class="asks">
+    <li>Which payment gateway suits an early-stage startup in India?</li>
+    <li>Which gateway works well for B2B payments and large invoices?</li>
+    <li>Which one should a SaaS company with customers abroad choose?</li>
+    <li>My settlements are on hold. What documents will the gateway ask for?</li>
+  </ul>
+
+  <h2>What did we find?</h2>
+  <ol class="steps">
+    <li><h3>A learning hub we did not have</h3><p>One competitor had built a separate learning hub that answered category-level questions, and it was being cited for them.</p></li>
+    <li><h3>Presence on other people&#x27;s sites</h3><p>Competitors had a good number of resources on third-party educational sites in the niche, and the information there was consistent.</p></li>
+    <li><h3>Conversations built around use cases</h3><p>Our social listening showed whole Reddit threads discussing competitors through specific use cases. That likely made them look like the practical choice to an AI assistant.</p></li>
+  </ol>
+
+  <h2>What did we change?</h2>
+  <ol class="steps">
+    <li><h3>Made key pages readable</h3><p>Some information lived only inside JavaScript or in logos. We added it as text, alt text and JSON-LD so that crawlers could read it.</p></li>
+    <li><h3>Picked use cases to own</h3><p>Social listening showed which use cases people were discussing and where competitors had no content. We chose by the company&#x27;s priorities and built that story on its own site and on third-party sites.</p></li>
+    <li><h3>Reshaped press releases</h3><p>The company already issued press releases. We changed their structure so that they carried clear, useful facts an AI system could pick up.</p></li>
+    <li><h3>Added editorial pieces</h3><p>We added a few editorial posts so that the company was also being talked about outside its own announcements.</p></li>
+    <li><h3>Watched new articles separately</h3><p>We tracked newly published articles on their own in Search Console: long-tail impressions, appearances in AI Overviews and which story carried buying intent.</p></li>
+    <li><h3>Watched the spread of landing pages</h3><p>We checked whether AI visitors were bunched on a dozen or so pages or spread across many. A wider spread suggests assistants are citing the site for more specific questions.</p></li>
+  </ol>
+
+  <h2>What changed?</h2>
+  <p>Visits from AI assistants grew through the second half of the year. In Search Console, the newly published articles began collecting impressions for long, specific searches and appeared inside Google's AI features.</p>
+  <h3>Long-tail searches where the new articles showed up</h3>
+  <p>These are unbranded queries from Search Console, shown as they were typed. None of them names the company.</p>
+  <ul class="asks">
+    <li>how can indian startups accept recurring international payments?</li>
+    <li>can indian startups accept usd payments?</li>
+    <li>how do marketplaces manage seller payouts in india?</li>
+    <li>how can an indian saas company collect subscription payments from global customers?</li>
+    <li>how do indian d2c brands accept payments from customers abroad?</li>
+    <li>where can i find affordable real-time gstin validation for high-volume invoice processing?</li>
+    <li>payment gateways in india preferred by export-led saas and service businesses</li>
+    <li>bulk gstin verification online</li>
+  </ul>
+  <p>Across the whole website, impressions in Google's AI features also grew faster than impressions in regular web search.</p>
+  <figure>
+    <img class="shot" src="search-vs-ai.png" width="1600" height="820" loading="lazy" alt="Bar chart comparing website impressions in the latest three months with the three months before: both grew, and Google&#x27;s AI features grew faster than regular web search">
+    <figcaption>Search Console, whole website. This includes pages that were not part of this work.</figcaption>
+  </figure>
+
+  <h2>What this does not show</h2>
+  <ul class="plain">
+    <li>Several things changed together, so we cannot say how much each one contributed.</li>
+    <li>Site-wide growth includes pages we did not write or change.</li>
+    <li>AI answers vary between runs, platforms and places.</li>
+    <li>This was an established company. A new one may move more slowly.</li>
+  </ul>
+
+  <h2>Questions people ask</h2>
+  <h3>Why would an AI assistant recommend a competitor with a similar product?</h3>
+  <p>In this case the difference did not seem to be the product. Competitors had clearer answers to category questions, more consistent information on other sites and more public discussion around real use cases.</p>
+  <h3>Does text hidden in JavaScript or logos matter for AI search?</h3>
+  <p>It can. Some crawlers may not run scripts or read words inside images, so we put the same facts in plain text, alt text and structured data.</p>
+  <h3>How can a company tell whether AI visibility is spreading?</h3>
+  <p>One useful check is how many different pages receive visits from AI assistants. Visits bunched on a few pages suggest the site is being cited for only a few questions.</p>
+  </article>
+
+  <section class="cta">
+    <h2>How does your brand show up?</h2>
+    <p>Run a free scan, or talk it through with us for 30 minutes at no cost.</p>
+    <div>
+      <a class="btn btn--main" href="https://dashboard.jeevanai.co.in/auth/login">Check your AI visibility</a>
+      <a class="btn" href="https://calendly.com/saransh-tryjeevanai/30min">Book a free call</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 <a href="/">Jeevan AI</a> &middot; <a href="/privacy/">Privacy</a></div></footer>
+</body>
+</html>
