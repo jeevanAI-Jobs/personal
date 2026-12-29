@@ -175,6 +175,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://jeevanai.co.in/blog/ai-visibility-score-change-or-noise</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jeevanai.co.in/questions-people-ask-about-ai-search-visibility</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2319,12 +2325,6 @@
   <url>
     <loc>https://jeevanai.co.in/case-studies/ingredient-brand-ai-visibility/</loc>
     <lastmod>2025-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jeevanai.co.in/blog/ai-visibility-score-change-or-noise</loc>
-    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
