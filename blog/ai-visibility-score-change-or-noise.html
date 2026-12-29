@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Visibility Score: Real Change or Noise? | Jeevan AI</title>
+<meta name="description" content="AI answers change between runs. Learn how many runs you need, what margin to expect, and how to report a month on month change in AI brand visibility honestly.">
+<link rel="canonical" href="https://jeevanai.co.in/blog/ai-visibility-score-change-or-noise">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Did Your AI Visibility Really Change, or Is It Noise?">
+<meta property="og:description" content="AI answers change between runs. Learn how many runs you need, what margin to expect, and how to report a month on month change in AI brand visibility honestly.">
+<meta property="og:url" content="https://jeevanai.co.in/blog/ai-visibility-score-change-or-noise">
+<meta name="author" content="Shiv">
+<link rel="icon" type="image/png" href="/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/theme.css">
+<style>
+:root{--bg:#161b22;--bg-card:#161b22;--bg-card-hover:#161b22;--border:#e5e7eb;--accent:#0f766e;--accent-dim:rgba(13,148,136,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--white:#ffffff;--radius:12px;--radius-sm:8px;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--font-mono:'JetBrains Mono',monospace;--max-w:1180px;--prose-w:720px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.nav{position:sticky;top:0;z-index:100;background:#161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.nav__links{display:flex;align-items:center;gap:6px}
+.nav__links a{padding:7px 14px;border-radius:8px;font-size:0.875rem;color:var(--text-dim);transition:all 0.2s}
+.nav__links a:hover{color:var(--text);background:rgba(0,0,0,0.05)}
+.nav__links a.active{color:#92f1e9}
+.nav__cta{padding:8px 18px;border-radius:8px;background:#0f766e;color:#fff;font-size:0.875rem;font-weight:600;transition:opacity 0.2s}
+.nav__cta:hover{opacity:0.88}
+.article-hero{background:linear-gradient(135deg,#042f2e 0%,#0f766e 55%,#14b8a6 100%);padding:64px 24px 72px}
+.article-hero__inner{max-width:var(--prose-w);margin:0 auto}
+.article-hero__breadcrumb{display:flex;align-items:center;gap:8px;font-size:0.8rem;margin-bottom:28px;color:#fff}
+.article-hero__breadcrumb a{color:#fff;opacity:0.8}.article-hero__breadcrumb a:hover{opacity:1}
+.article-hero__breadcrumb span{color:rgba(255,255,255,0.5)}
+.article-hero__meta{display:flex;align-items:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.article-hero__meta span{color:rgba(255,255,255,0.58)}
+.post-tag{padding:3px 10px;border-radius:100px;font-size:0.72rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;background:rgba(255,255,255,0.15);color:#fff}
+.article-hero__title{font-family:var(--font-serif);font-size:clamp(1.9rem,3.5vw,2.6rem);line-height:1.18;letter-spacing:-0.02em;color:#fff;margin-bottom:20px}
+.article-hero__subtitle{font-size:1.1rem;color:rgba(255,255,255,0.84);line-height:1.65;margin-bottom:0;max-width:620px}
+.article-wrap{max-width:var(--max-w);margin:0 auto;padding:64px 24px 96px;display:grid;grid-template-columns:var(--prose-w) 1fr;gap:64px;align-items:start}
+.article-prose{max-width:var(--prose-w)}
+.summary-block{background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:20px 24px;margin-bottom:40px}
+.summary-block p{font-size:0.95rem;color:var(--text-dim);line-height:1.65;margin:0}
+.article-intro p,.article-section p,.article-conclusion p{font-size:1.05rem;line-height:1.85;color:#c3ccd8;margin-bottom:1.3rem}
+.article-intro{margin-bottom:48px}
+.article-section{margin-bottom:48px}
+.article-section h2{font-family:var(--font-serif);font-size:1.5rem;line-height:1.25;color:#e6edf5;margin-bottom:16px;margin-top:2.5rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb}
+.article-section h3{font-size:1.2rem;font-weight:600;color:#e6edf5;margin:1.75rem 0 0.6rem}
+.article-section ul.bullets,.article-section ol.bullets{margin:0 0 1.3rem 1.3rem;color:#c3ccd8;font-size:1.02rem;line-height:1.8}
+.article-section ul.bullets li,.article-section ol.bullets li{margin-bottom:6px}
+.citation-ready{background:linear-gradient(135deg,rgba(99,102,241,0.07) 0%,rgba(99,102,241,0.02) 100%);border:1px solid rgba(99,102,241,0.2);border-radius:8px;padding:18px 22px;margin-bottom:20px}
+.citation-ready p{font-size:0.95rem;line-height:1.7;color:var(--text);margin:0}
+.insight-box{background:rgba(38,216,175,0.12);border:1px solid #99f6e4;border-left:3px solid #0f766e;border-radius:0 8px 8px 0;padding:18px 22px;margin:24px 0}
+.insight-box p{font-size:0.925rem;color:#e6edf5;line-height:1.65;margin:0}
+.warn-box{background:rgba(216,38,38,0.12);border:1px solid #fecaca;border-left:3px solid #ef4444;border-radius:0 8px 8px 0;padding:18px 22px;margin:24px 0}
+.warn-box p{font-size:0.925rem;color:#e89b9b;line-height:1.65;margin:0}
+.data-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:0.875rem}
+.data-table th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);background:rgba(38,216,175,0.12);color:#92f1e9;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em}
+.data-table td{padding:11px 14px;border-bottom:1px solid var(--border);color:var(--text-dim);vertical-align:top;line-height:1.5}
+.data-table tr:last-child td{border-bottom:none}
+.data-table td:first-child{font-weight:600;color:var(--text)}
+.signal-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:0.875rem}
+.signal-table th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);background:rgba(38,216,175,0.12);color:#92f1e9;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em}
+.signal-table td{padding:12px 14px;border-bottom:1px solid var(--border);color:var(--text-dim);vertical-align:top;line-height:1.55}
+.signal-table tr:last-child td{border-bottom:none}
+.signal-name{font-weight:600;color:var(--text)}
+.signal-score{font-family:var(--font-mono);font-size:0.8rem;color:var(--accent)}
+.step-list{list-style:none;counter-reset:step-counter;padding:0;margin:20px 0}
+.step-list li{counter-increment:step-counter;display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--border);font-size:0.975rem;color:var(--text-dim);line-height:1.65}
+.step-list li:last-child{border-bottom:none}
+.step-list li::before{content:counter(step-counter);min-width:28px;height:28px;border-radius:50%;background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.3);color:var(--accent);font-size:0.75rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.step-list li strong{color:var(--text)}
+.article-section ol{list-style:none;counter-reset:step-counter;padding:0;margin:20px 0}
+.article-section ol li{counter-increment:step-counter;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border);font-size:0.975rem;color:var(--text-dim);line-height:1.65}
+.article-section ol li:last-child{border-bottom:none}
+.article-section ol li::before{content:counter(step-counter);min-width:26px;height:26px;border-radius:50%;background:rgba(13,148,136,0.1);border:1px solid rgba(13,148,136,0.25);color:var(--accent);font-size:0.75rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.article-section ol li strong{color:var(--text)}
+.article-divider{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.example{background:#161b22;border:1px dashed #cbd5e1;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.93rem;color:#c3ccd8;line-height:1.7}
+.example strong{color:#e6edf5}
+code{font-family:var(--font-mono);font-size:0.86em;background:#161b22;border:1px solid #e2e8f0;border-radius:4px;padding:1px 5px;color:#e6edf5}
+p code,li code{overflow-wrap:anywhere;word-break:break-word}
+.content-link{color:#92f1e9;text-decoration:underline;text-decoration-color:rgba(13,148,136,0.3);text-underline-offset:2px;transition:text-decoration-color 0.2s}
+.content-link:hover{text-decoration-color:#0f766e}
+.faq-section{margin-bottom:48px}
+.faq-section h2{font-family:var(--font-serif);font-size:1.4rem;color:#e6edf5;margin-bottom:24px}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-size:0.975rem;font-weight:600;color:#e6edf5;margin-bottom:10px;line-height:1.45}
+.faq-a{font-size:0.925rem;color:var(--text-dim);line-height:1.7;margin:0}
+.article-conclusion{margin-bottom:48px}
+.inline-cta{background:linear-gradient(135deg,rgba(13,148,136,0.07) 0%,rgba(13,148,136,0.03) 100%);border:1px solid rgba(13,148,136,0.22);border-radius:12px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.inline-cta__text p{font-size:0.875rem;color:var(--text-muted);margin-top:4px}
+.inline-cta__text strong{font-size:1rem;color:#e6edf5}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;background:linear-gradient(135deg,#0f766e 0%,#0d9488 100%);color:#fff;font-size:0.875rem;font-weight:600;white-space:nowrap;transition:opacity 0.2s;box-shadow:0 2px 6px rgba(13,148,136,0.38)}
+.btn-primary:hover{opacity:0.93}
+.article-sidebar{position:sticky;top:88px}
+.sidebar-toc{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;margin-bottom:24px}
+.sidebar-toc h4{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:16px}
+.toc-list{list-style:none}
+.toc-list li{padding:4px 0}
+.toc-list a{font-size:0.82rem;color:var(--text-dim);transition:color 0.2s;line-height:1.4;display:block}
+.toc-list a:hover{color:#92f1e9}
+.sidebar-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:24px;text-align:center}
+.sidebar-card h4{font-size:0.95rem;font-weight:600;color:#e6edf5;margin-bottom:8px;line-height:1.4}
+.sidebar-card p{font-size:0.8rem;color:var(--text-dim);margin-bottom:18px;line-height:1.55}
+.btn-outline-sm{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;border:1px solid var(--border);background:transparent;color:#92f1e9;font-size:0.8rem;font-weight:500;transition:all 0.2s;cursor:pointer;width:100%;justify-content:center}
+.btn-outline-sm:hover{border-color:#0f766e;color:#92f1e9}
+.related-section{border-top:1px solid var(--border);padding:64px 24px}
+.related-section__inner{max-width:var(--max-w);margin:0 auto}
+.related-section h3{font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:28px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.related-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color 0.2s,transform 0.2s}
+.related-card:hover{border-color:rgba(99,102,241,0.45);transform:translateY(-2px)}
+.related-card .post-tag{margin-bottom:12px;display:inline-block;background:rgba(13,148,136,0.1);color:#92f1e9}
+.related-card h4{font-size:0.95rem;font-weight:600;color:#e6edf5;line-height:1.4;margin-bottom:8px}
+.related-card p{font-size:0.82rem;color:var(--text-dim);line-height:1.55;margin-bottom:16px}
+.related-link{font-size:0.8rem;font-weight:600;color:#92f1e9;display:flex;align-items:center;gap:6px;transition:gap 0.2s}
+.related-link:hover{gap:10px}
+.cta-strip{border-top:1px solid var(--border);background:linear-gradient(135deg,rgba(13,148,136,0.06) 0%,transparent 60%);padding:72px 24px}
+.cta-strip__inner{max-width:640px;margin:0 auto;text-align:center}
+.cta-strip__title{font-family:var(--font-serif);font-size:2rem;color:#e6edf5;margin-bottom:12px}
+.cta-strip__sub{color:var(--text-dim);margin-bottom:32px;font-size:1rem}
+.footer{border-top:1px solid var(--border);padding:32px 24px}
+.footer__inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer__brand{font-size:0.875rem;color:var(--text-muted)}
+.footer__links{display:flex;gap:20px}
+.footer__links a{font-size:0.875rem;color:var(--text-muted);transition:color 0.2s}
+.footer__links a:hover{color:var(--text)}
+.article-prose,.article-wrap>*{min-width:0}
+@media(max-width:900px){.article-wrap{grid-template-columns:1fr;gap:48px}.article-sidebar{display:none}.related-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.nav__links{display:none}.related-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Did Your AI Visibility Really Change, or Is It Noise?", "description": "AI answers change between runs. Learn how many runs you need, what margin to expect, and how to report a month on month change in AI brand visibility honestly.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://jeevanai.co.in/blog/ai-visibility-score-change-or-noise", "author": {"@type": "Person", "name": "Shiv"}, "publisher": {"@type": "Organization", "name": "Jeevan AI", "url": "https://jeevanai.co.in"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeevanai.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jeevanai.co.in/blog-index.html"}, {"@type": "ListItem", "position": 3, "name": "Did Your AI Visibility Really Change, or Is It Noise?", "item": "https://jeevanai.co.in/blog/ai-visibility-score-change-or-noise"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many runs do I need to measure AI visibility?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how small a change you want to see. As a rough guide, 30 runs can carry a margin of about 18 points, 100 runs about 10 points and 300 runs about 6 points, when your appearance rate is near 50 percent."}}, {"@type": "Question", "name": "Should I track my rank in ChatGPT answers?", "acceptedAnswer": {"@type": "Answer", "text": "It is usually better to track how often your brand appears. The order of names in AI answers tends to move a lot from one run to the next."}}, {"@type": "Question", "name": "Can I compare this month with last month?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the questions, the platform, the chat settings and the number of runs stay the same. If any of them changed, treat the new number as a fresh baseline."}}]}</script>
+</head>
+<body>
+<nav class="nav">
+<div class="nav__inner">
+<a href="/" class="nav__logo"><img src="/logo.png" alt="Jeevan AI" width="28" height="28">Jeevan AI</a>
+<div class="nav__links">
+<a href="/blog-index.html" class="active">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility Hub</a>
+<a href="/#features">Features</a>
+<a href="/#pricing">Pricing</a>
+</div>
+<a href="https://dashboard.jeevanai.co.in/auth/login" class="nav__cta">Go to Dashboard</a>
+</div>
+</nav>
+<div class="article-hero"><div class="article-hero__inner">
+<div class="article-hero__breadcrumb"><a href="/">Home</a> <span>&rsaquo;</span> <a href="/blog-index.html">Blog</a> <span>&rsaquo;</span> <span>Measurement</span></div>
+<div class="article-hero__meta"><span class="post-tag">Measurement</span> <span>Dec 30, 2026</span> <span>&middot; 5 min read</span> <span>&middot; By Shiv</span></div>
+<h1 class="article-hero__title">Did Your AI Visibility Really Change, or Is It Noise?</h1>
+<p class="article-hero__subtitle">A score that moves is not the same as a brand that moved. Here is how to tell the two apart.</p>
+</div></div>
+<div class="article-wrap"><main class="article-prose">
+<div class="summary-block"><p><strong>Key takeaway:</strong> AI answers vary from run to run, so a small rise or fall in your visibility score may mean nothing. Keep the test identical, count how often your brand appears, and report the number with its margin.</p></div>
+<div class="article-section">
+<p>Last month your brand appeared in 40 percent of answers. This month it is 50 percent. Someone is about to call it a win. Before they do, ask one thing: how much would that number have moved if you had done nothing at all?</p>
+<h2 id="why">Why the same question gives different answers</h2>
+<p>Two things are at work. One is chance: ask again and the list of brands may change. The other is context: <a href="https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization">OpenAI's help page on ChatGPT search</a> says your location and, when enabled, preferences from Memory may influence the searches ChatGPT runs for you.</p>
+<p><a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/">SparkToro's January 2026 research</a> had 600 volunteers run 12 prompts a combined 2,961 times. For ChatGPT and Google's AI, the chance of seeing the same list of brands in two responses was under 1 in 100. The study was not peer reviewed and one researcher works at an AI tracking company, so read it as a strong signal rather than a settled law.</p>
+<h2 id="margin">How big is the noise?</h2>
+<p>Treat each run like one response in a small survey. If your brand appears about half the time, the usual 95 percent margin looks like this:</p>
+<table><thead><tr><th>Total runs</th><th>Margin on your appearance rate</th><th>Change worth a closer look between two months</th></tr></thead>
+<tbody><tr><td>30</td><td>about plus or minus 18 points</td><td>about 25 points or more</td></tr>
+<tr><td>100</td><td>about plus or minus 10 points</td><td>about 14 points or more</td></tr>
+<tr><td>300</td><td>about plus or minus 6 points</td><td>about 8 points or more</td></tr></tbody></table>
+<p>This is simple sampling arithmetic, not a property of any AI platform. It assumes runs are independent. Repeats of the same few questions are not fully independent, so the true margin may be wider. Read the table as the best case.</p>
+<p>Go back to the opening example. A move from 40 to 50 percent on 30 runs is well inside the noise. The same move on 300 runs deserves attention.</p>
+<h2 id="same">Keep the test identical</h2>
+<ul>
+<li><strong>Same questions.</strong> Write them the way a buyer would ask, without your brand name. Changing the wording starts a new baseline.</li>
+<li><strong>Same settings.</strong> Use a fresh, unpersonalized chat for every run, and name the buyer's country in the question.</li>
+<li><strong>Same count.</strong> Three runs one month and ten the next are not a like for like comparison.</li>
+<li><strong>Same platform, reported separately.</strong> A blended score can hide a fall on one platform behind a rise on another.</li>
+<li><strong>Same window.</strong> Spread the runs over a few days, so one unusual day does not decide the month.</li>
+</ul>
+<p>If you have not built the question set yet, start with our <a href="/blog/how-to-audit-ai-search-visibility">step by step AI search audit</a>.</p>
+<h2 id="report">What to put in the monthly report</h2>
+<p>One honest line per platform is enough:</p>
+<p class="citation-ready">ChatGPT: named in 47 of 100 runs (last month 41 of 100). Same questions and settings. The change is inside the expected margin.</p>
+<p>Then add what a single number cannot show: which questions you never appear in, which sources are listed, and whether anything said about your product is wrong. A missing question or a wrong fact is often more useful than a two point rise. You can act on it this week.</p>
+<h2 id="real">When a change is more likely to be real</h2>
+<ul>
+<li>It is larger than the margin for your number of runs.</li>
+<li>It holds for two or three months in a row.</li>
+<li>It shows up in questions connected to work you actually did.</li>
+<li>Your own pages or new third party pages start appearing among the listed sources.</li>
+</ul>
+<p>Even then, say "may have helped" unless you can rule out other causes, such as a model update or a competitor's change. Running <a href="/blog/automated-vs-manual-ai-visibility-tracking">tracking by hand or with a tool</a> is your choice. The rules above apply to both.</p>
+</div>
+<div class="faq-section"><h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item"><p class="faq-q">How many runs do I need to measure AI visibility?</p><p class="faq-a">It depends on how small a change you want to see. As a rough guide, 30 runs can carry a margin of about 18 points, 100 runs about 10 points and 300 runs about 6 points, when your appearance rate is near 50 percent.</p></div><div class="faq-item"><p class="faq-q">Should I track my rank in ChatGPT answers?</p><p class="faq-a">It is usually better to track how often your brand appears. The order of names in AI answers tends to move a lot from one run to the next.</p></div><div class="faq-item"><p class="faq-q">Can I compare this month with last month?</p><p class="faq-a">Yes, if the questions, the platform, the chat settings and the number of runs stay the same. If any of them changed, treat the new number as a fresh baseline.</p></div></div>
+<div class="inline-cta"><p class="inline-cta__text"><strong>Want a baseline for your brand?</strong> Run a free scan, or talk it through with us.</p>
+<p><a class="btn-primary" href="https://dashboard.jeevanai.co.in/auth/login">Check your AI visibility</a> <a class="btn-outline-sm" href="https://calendly.com/saransh-tryjeevanai/30min">Book a free 30 minute call</a></p></div>
+</main></div>
+<footer class="footer">
+<div class="footer__inner">
+<span class="footer__brand">&#169; 2026 Jeevan AI. All rights reserved.</span>
+<nav class="footer__links">
+<a href="/blog-index.html">Blog</a>
+<a href="/chatgpt-visibility">ChatGPT Visibility</a>
+<a href="/#features">Features</a>
+<a href="https://dashboard.jeevanai.co.in/auth/login">Sign In</a>
+</nav>
+</div>
+</footer>
+</body>
+</html>

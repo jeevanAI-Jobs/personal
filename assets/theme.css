@@ -92,3 +92,14 @@ span.count{color:#08131c!important}
 /* header grows to hold the second menu row on small screens */
 @media (max-width:760px){.nav,header.bar,.nav__inner{height:auto!important;max-height:none!important}.nav{background:#0d1117!important}}
 .stat__num{background:none!important;-webkit-text-fill-color:var(--accent)!important;color:var(--accent)!important}
+
+/* articles without a sidebar: one centred column, heading and text on the same left edge */
+body:not(:has(.article-wrap aside,.article-sidebar)) .article-wrap{display:block!important;max-width:792px!important;margin-inline:auto!important;padding-inline:16px!important}
+body:not(:has(.article-wrap aside,.article-sidebar)) .article-hero{padding-inline:16px!important}
+body:not(:has(.article-wrap aside,.article-sidebar)):has(.article-wrap) .article-hero__inner{max-width:760px!important;margin-inline:auto!important;padding-inline:0!important}
+body:not(:has(.article-wrap aside,.article-sidebar)) .article-prose{max-width:none!important;margin:0!important;padding-inline:0!important}
+.article-prose table{width:100%;border-collapse:collapse}.article-prose th,.article-prose td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--border)}
+/* articles with a sidebar: heading starts on the same left edge as the text */
+body:has(.article-wrap aside,.article-sidebar) .article-hero__inner{max-width:1148px!important;margin-inline:auto!important;padding-inline:0!important}
+body:has(.article-wrap aside,.article-sidebar) .article-hero__inner>*{max-width:720px}
+@media (max-width:1200px){body:has(.article-wrap aside,.article-sidebar) .article-hero{padding-inline:16px!important}}
