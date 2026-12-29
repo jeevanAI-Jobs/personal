@@ -90,7 +90,7 @@
 
 <style>
   :root {
-    --bg: #ffffff;--bg-card: #ffffff;--border: #e5e7eb;--border-hover: rgba(99,102,241,0.45);
+    --bg: #161b22;--bg-card: #161b22;--border: #e5e7eb;--border-hover: rgba(99,102,241,0.45);
     --accent: #6366f1;--accent-dim: rgba(99,102,241,0.1);
     --text: #111827;--text-dim: #4b5563;--text-muted: #9ca3af;
     --tag-bg: rgba(99,102,241,0.1);--tag-text: #4f46e5;
@@ -106,7 +106,7 @@
   a{color:inherit;text-decoration:none}
   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap');
 
-  .nav{position:sticky;top:0;z-index:100;background: rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+  .nav{position:sticky;top:0;z-index:100;background: #161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
   .nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
   .nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
   .nav__logo-mark{width:32px;height:32px;border-radius:8px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.9rem}
@@ -158,7 +158,7 @@
   .trust-col{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px}
   .trust-col__label{font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:10px}
   .trust-col--india .trust-col__label{color:rgba(79,247,158,0.8)}
-  .trust-col--west .trust-col__label{color:rgba(99,102,241,0.7)}
+  .trust-col--west .trust-col__label{color:#8e90f4}
   .trust-signal{font-size:0.83rem;color:var(--text-dim);padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.04);line-height:1.45;display:flex;align-items:center;gap:6px}
   .trust-signal:last-child{border-bottom:none}
   .trust-signal::before{content:'›';color:var(--text-muted);font-size:0.7rem}
@@ -272,12 +272,12 @@
 }
 /* Hero primary CTA: white button on gradient */
 .hero .btn-primary {
-  background: #ffffff !important;
-  color: #4338ca !important;
+  background: #161b22 !important;
+  color: #a39ee5 !important;
   box-shadow: 0 4px 16px rgba(0,0,0,0.22) !important;
 }
 .hero .btn-primary:hover {
-  background: #eef2ff !important;
+  background: rgba(38,80,216,0.12) !important;
   box-shadow: 0 6px 22px rgba(0,0,0,0.28) !important;
 }
 /* Hero outline CTA */
@@ -294,7 +294,7 @@
 /* ── SECTION BACKGROUNDS (visual rhythm) ── */
 /* Stats bar: soft indigo wash */
 .stats {
-  background: linear-gradient(135deg, #eff6ff 0%, #eef2ff 100%) !important;
+  background: linear-gradient(135deg, rgba(38,116,216,0.12) 0%, rgba(38,80,216,0.12) 100%) !important;
   border-top: 1px solid #e0e7ff;
   border-bottom: 1px solid #e0e7ff;
 }
@@ -302,7 +302,7 @@
 
 /* Testimonial: soft purple wash */
 .testimonial-strip {
-  background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%) !important;
+  background: linear-gradient(135deg, rgba(68,38,216,0.12) 0%, rgba(38,116,216,0.12) 100%) !important;
   border-top: 1px solid #e0e7ff !important;
   border-bottom: 1px solid #e0e7ff !important;
 }
@@ -313,11 +313,11 @@
 }
 .cta-final * { color: #ffffff !important; }
 .cta-final .btn-primary {
-  background: #ffffff !important;
-  color: #4338ca !important;
+  background: #161b22 !important;
+  color: #a39ee5 !important;
   box-shadow: 0 4px 14px rgba(0,0,0,0.2) !important;
 }
-.cta-final .btn-primary:hover { background: #eef2ff !important; }
+.cta-final .btn-primary:hover { background: rgba(38,80,216,0.12) !important; }
 .cta-final .btn-outline {
   border-color: rgba(255,255,255,0.38) !important;
   color: #ffffff !important;
@@ -339,63 +339,63 @@
 
 /* Section headings on white background */
 .section-title,
-.section-label { color: #111827; }
+.section-label { color: #e6edf5; }
 
 /* How-it-works cards */
-.step h3 { color: #111827; }
-.step p   { color: #374151; }
+.step h3 { color: #e6edf5; }
+.step p   { color: #c3ccd8; }
 
 /* Factors list */
-.factor-item__name { color: #111827; }
+.factor-item__name { color: #e6edf5; }
 
 /* Scan demo card */
-.scan-card__title { color: #111827; }
+.scan-card__title { color: #e6edf5; }
 
 /* Pricing */
-.plan__price  { color: #111827; }
-.plan__name   { color: #6b7280; }
+.plan__price  { color: #e6edf5; }
+.plan__name   { color: #c3ccd8; }
 
 /* Blog preview cards on homepage */
-.preview-card h3 { color: #111827; }
-.preview-card p  { color: #374151; }
+.preview-card h3 { color: #e6edf5; }
+.preview-card p  { color: #c3ccd8; }
 
 /* Testimonial (now on light purple wash — dark text is correct) */
-.testimonial-strip__quote  { color: #111827; }
-.testimonial-strip__author { color: #6b7280; }
+.testimonial-strip__quote  { color: #e6edf5; }
+.testimonial-strip__author { color: #c3ccd8; }
 
 /* Stats */
 .stat__num   { color: var(--accent); }   /* accent stays, fine on tinted bg */
-.stat__label { color: #4b5563; }
+.stat__label { color: #c3ccd8; }
 
 /* Inline CTA blocks (mid-article, white bg) */
 .inline-cta__text,
-.inline-cta__text strong { color: #111827; }
+.inline-cta__text strong { color: #e6edf5; }
 
 /* Related posts section */
-.related-posts__title { color: #111827; }
+.related-posts__title { color: #e6edf5; }
 
 /* ── Market page headings and FAQ on white background ── */
-.mkt-section h2 { color: #111827 !important; }
-.faq-section h2 { color: #111827 !important; }
-.faq-q { color: #111827 !important; }
+.mkt-section h2 { color: #e6edf5 !important; }
+.faq-section h2 { color: #e6edf5 !important; }
+.faq-q { color: #e6edf5 !important; }
 
 /* ── Blog-specific ── */
 /* Article prose body */
 .article-prose,
 .article-section,
-.article-intro     { color: #374151; }
+.article-intro     { color: #c3ccd8; }
 
-.article-section h2 { color: #111827; }
-.article-section h3 { color: #1f2937; }
+.article-section h2 { color: #e6edf5; }
+.article-section h3 { color: #e6edf5; }
 .article-section p,
-.article-intro p    { color: #374151; }
+.article-intro p    { color: #c3ccd8; }
 
 /* Sidebar / meta text */
 .article-sidebar *,
-.article-meta *     { color: #6b7280; }
+.article-meta *     { color: #c3ccd8; }
 /* Sidebar CTA buttons must stay readable, not dimmed by .article-sidebar * */
 .article-sidebar .btn-primary { color: #ffffff !important; }
-.article-sidebar .btn-outline-sm { color: #4f46e5 !important; }
+.article-sidebar .btn-outline-sm { color: #9893ef !important; }
 
 /* ── Gradient sections: force text white ── */
 /* These were failing because --white resolved to #111827.
@@ -454,7 +454,7 @@
     <p class="mkt-hero__sub">India is ChatGPT's second-largest market globally. Gemini already leads ChatGPT in India's chatbot share. Perplexity usage grew 640% after Airtel's free Pro deal. AI search traffic from India and Southeast Asia is growing at 190–210% year-over-year. And almost no GEO content exists for this market.</p>
     <div class="platform-visual" role="img" aria-label="AI platform adoption in India — market share and growth">
       <div class="p-bar">
-        <div class="p-bar__fill" style="height:90px;background:linear-gradient(to top,rgba(79,247,158,0.8),rgba(79,247,158,0.4))">52%</div>
+        <div class="p-bar__fill" style="height:90px;background:linear-gradient(to top,rgba(38,216,122,0.12),rgba(79,247,158,0.4))">52%</div>
         <div class="p-bar__label">Gemini<br>download share</div>
       </div>
       <div class="p-bar">

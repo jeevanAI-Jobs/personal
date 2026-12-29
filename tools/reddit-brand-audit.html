@@ -26,12 +26,12 @@
 </script>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#fff;--border:#e5e7eb;--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:1180px;--prose-w:820px}
+  :root{--bg:#161b22;--border:#e5e7eb;--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:1180px;--prose-w:820px}
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
-  .nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+  .nav{position:sticky;top:0;z-index:100;background:#161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
   .nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
   .nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
   .nav__links{display:flex;align-items:center;gap:6px}
@@ -44,16 +44,16 @@
   .hero h1{font-family:var(--font-serif);font-size:clamp(1.9rem,3.6vw,2.7rem);color:#fff;line-height:1.15;margin-bottom:16px}
   .hero p{font-size:1.07rem;color:rgba(255,255,255,0.82);line-height:1.65;max-width:540px;margin:0 auto}
   .app{max-width:580px;margin:-32px auto 0;padding:0 24px;position:relative;z-index:5}
-  .card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:32px;box-shadow:0 12px 40px rgba(0,0,0,0.1)}
+  .card{background:#161b22;border:1px solid var(--border);border-radius:18px;padding:32px;box-shadow:0 12px 40px rgba(0,0,0,0.1)}
   .field{margin-bottom:18px}
   .field label{display:block;font-size:0.85rem;font-weight:600;color:var(--text-dim);margin-bottom:7px;letter-spacing:0.01em}
-  .field input{width:100%;padding:13px 15px;border:1px solid var(--border);border-radius:9px;font-size:0.97rem;font-family:var(--font-sans);color:var(--text);background:#fff;transition:border-color 0.15s,box-shadow 0.15s}
+  .field input{width:100%;padding:13px 15px;border:1px solid var(--border);border-radius:9px;font-size:0.97rem;font-family:var(--font-sans);color:var(--text);background:#161b22;transition:border-color 0.15s,box-shadow 0.15s}
   .field input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-dim)}
   .field input::placeholder{color:var(--text-muted)}
   .btn-submit{width:100%;padding:15px;border:none;border-radius:10px;background:linear-gradient(135deg,#6366f1,#7c3aed);color:#fff;font-size:1rem;font-weight:700;cursor:pointer;font-family:var(--font-sans);letter-spacing:0.01em;transition:opacity 0.15s}
   .btn-submit:disabled{opacity:0.55;cursor:default}
   .hint{font-size:0.82rem;color:var(--text-muted);margin-top:12px;text-align:center;line-height:1.5}
-  .err{margin-top:14px;background:rgba(220,38,38,0.06);border:1px solid rgba(220,38,38,0.25);color:#7f1d1d;border-radius:10px;padding:12px 14px;font-size:0.92rem;display:none}
+  .err{margin-top:14px;background:rgba(220,38,38,0.06);border:1px solid rgba(220,38,38,0.25);color:#e89b9b;border-radius:10px;padding:12px 14px;font-size:0.92rem;display:none}
   .err.show{display:block}
   .success{display:none;text-align:center;padding:8px 0 4px}
   .success.show{display:block}
@@ -64,7 +64,7 @@
   .what{max-width:var(--prose-w);margin:56px auto 0;padding:0 24px 56px}
   .what h2{font-family:var(--font-serif);font-size:1.6rem;margin-bottom:28px;text-align:center}
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-  .icard{background:#f9fafb;border:1px solid var(--border);border-radius:14px;padding:22px 20px}
+  .icard{background:#161b22;border:1px solid var(--border);border-radius:14px;padding:22px 20px}
   .icard__icon{font-size:1.5rem;margin-bottom:10px}
   .icard h3{font-size:0.97rem;font-weight:700;margin-bottom:6px;color:var(--text)}
   .icard p{font-size:0.88rem;color:var(--text-dim);line-height:1.6}

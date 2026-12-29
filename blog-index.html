@@ -68,7 +68,7 @@
 
 <style>
 
-:root{--bg: #ffffff;--bg-card: #ffffff;--bg-card-hover: #f9fafb;--border: #e5e7eb;--border-hover: rgba(99,102,241,0.45);--accent: #6366f1;--accent-dim: rgba(99,102,241,0.1);--text: #111827;--text-dim: #4b5563;--text-muted: #9ca3af;--tag-bg: rgba(99,102,241,0.1);--tag-text: #4f46e5;--white: #ffffff;--radius:12px;--radius-sm:8px;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-mono:'JetBrains Mono',monospace;--max-w:1180px}
+:root{--bg: #161b22;--bg-card: #161b22;--bg-card-hover: #161b22;--border: #e5e7eb;--border-hover: rgba(99,102,241,0.45);--accent: #6366f1;--accent-dim: rgba(99,102,241,0.1);--text: #111827;--text-dim: #4b5563;--text-muted: #9ca3af;--tag-bg: rgba(99,102,241,0.1);--tag-text: #4f46e5;--white: #ffffff;--radius:12px;--radius-sm:8px;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-mono:'JetBrains Mono',monospace;--max-w:1180px}
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
@@ -80,7 +80,7 @@ a{color:inherit;text-decoration:none}
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap');
 
-.nav{position:sticky;top:0;z-index:100;background: rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav{position:sticky;top:0;z-index:100;background: #161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
 
 .nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
 
@@ -340,9 +340,9 @@ a{color:inherit;text-decoration:none}
 
 .hero .btn-primary {
 
-  background: #ffffff !important;
+  background: #161b22 !important;
 
-  color: #4338ca !important;
+  color: #a39ee5 !important;
 
   box-shadow: 0 4px 16px rgba(0,0,0,0.22) !important;
 
@@ -350,7 +350,7 @@ a{color:inherit;text-decoration:none}
 
 .hero .btn-primary:hover {
 
-  background: #eef2ff !important;
+  background: rgba(38,80,216,0.12) !important;
 
   box-shadow: 0 6px 22px rgba(0,0,0,0.28) !important;
 
@@ -384,7 +384,7 @@ a{color:inherit;text-decoration:none}
 
 .stats {
 
-  background: linear-gradient(135deg, #eff6ff 0%, #eef2ff 100%) !important;
+  background: linear-gradient(135deg, rgba(38,116,216,0.12) 0%, rgba(38,80,216,0.12) 100%) !important;
 
   border-top: 1px solid #e0e7ff;
 
@@ -400,7 +400,7 @@ a{color:inherit;text-decoration:none}
 
 .testimonial-strip {
 
-  background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%) !important;
+  background: linear-gradient(135deg, rgba(68,38,216,0.12) 0%, rgba(38,116,216,0.12) 100%) !important;
 
   border-top: 1px solid #e0e7ff !important;
 
@@ -422,15 +422,15 @@ a{color:inherit;text-decoration:none}
 
 .cta-final .btn-primary {
 
-  background: #ffffff !important;
+  background: #161b22 !important;
 
-  color: #4338ca !important;
+  color: #a39ee5 !important;
 
   box-shadow: 0 4px 14px rgba(0,0,0,0.2) !important;
 
 }
 
-.cta-final .btn-primary:hover { background: #eef2ff !important; }
+.cta-final .btn-primary:hover { background: rgba(38,80,216,0.12) !important; }
 
 .cta-final .btn-outline {
 
@@ -474,51 +474,51 @@ a{color:inherit;text-decoration:none}
 
 .section-title,
 
-.section-label { color: #111827; }
+.section-label { color: #e6edf5; }
 
 
 
 /* How-it-works cards */
 
-.step h3 { color: #111827; }
+.step h3 { color: #e6edf5; }
 
-.step p   { color: #374151; }
+.step p   { color: #c3ccd8; }
 
 
 
 /* Factors list */
 
-.factor-item__name { color: #111827; }
+.factor-item__name { color: #e6edf5; }
 
 
 
 /* Scan demo card */
 
-.scan-card__title { color: #111827; }
+.scan-card__title { color: #e6edf5; }
 
 
 
 /* Pricing */
 
-.plan__price  { color: #111827; }
+.plan__price  { color: #e6edf5; }
 
-.plan__name   { color: #6b7280; }
+.plan__name   { color: #c3ccd8; }
 
 
 
 /* Blog preview cards on homepage */
 
-.preview-card h3 { color: #111827; }
+.preview-card h3 { color: #e6edf5; }
 
-.preview-card p  { color: #374151; }
+.preview-card p  { color: #c3ccd8; }
 
 
 
 /* Testimonial (now on light purple wash, dark text is correct) */
 
-.testimonial-strip__quote  { color: #111827; }
+.testimonial-strip__quote  { color: #e6edf5; }
 
-.testimonial-strip__author { color: #6b7280; }
+.testimonial-strip__author { color: #c3ccd8; }
 
 
 
@@ -526,7 +526,7 @@ a{color:inherit;text-decoration:none}
 
 .stat__num   { color: var(--accent); }   /* accent stays, fine on tinted bg */
 
-.stat__label { color: #4b5563; }
+.stat__label { color: #c3ccd8; }
 
 
 
@@ -534,13 +534,13 @@ a{color:inherit;text-decoration:none}
 
 .inline-cta__text,
 
-.inline-cta__text strong { color: #111827; }
+.inline-cta__text strong { color: #e6edf5; }
 
 
 
 /* Related posts section */
 
-.related-posts__title { color: #111827; }
+.related-posts__title { color: #e6edf5; }
 
 
 
@@ -552,17 +552,17 @@ a{color:inherit;text-decoration:none}
 
 .article-section,
 
-.article-intro     { color: #374151; }
+.article-intro     { color: #c3ccd8; }
 
 
 
-.article-section h2 { color: #111827; }
+.article-section h2 { color: #e6edf5; }
 
-.article-section h3 { color: #1f2937; }
+.article-section h3 { color: #e6edf5; }
 
 .article-section p,
 
-.article-intro p    { color: #374151; }
+.article-intro p    { color: #c3ccd8; }
 
 
 
@@ -570,13 +570,13 @@ a{color:inherit;text-decoration:none}
 
 .article-sidebar *,
 
-.article-meta *     { color: #6b7280; }
+.article-meta *     { color: #c3ccd8; }
 
 /* Sidebar CTA buttons must stay readable, not dimmed by .article-sidebar * */
 
 .article-sidebar .btn-primary { color: #ffffff !important; }
 
-.article-sidebar .btn-outline-sm { color: #4f46e5 !important; }
+.article-sidebar .btn-outline-sm { color: #9893ef !important; }
 
 
 
@@ -763,7 +763,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#042f2e,#0f766e,#14b8a6)">&#127970;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 18 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 18 Nov</span></div>
         <h3 class="post-card__title">ChatGPT Business Hub: The Complete Guide to Businesses in ChatGPT</h3>
         <p class="post-card__excerpt">Who can claim, every verification step, Persona, profile fields, the product feed spec, Business Agents, sponsored agents and what it means for Indian brands.</p>
         <div class="post-card__footer"><a href="blog/chatgpt-business-hub-guide/" class="post-read">Read more &#8594;</a><span class="read-time">24 min</span></div>
@@ -772,7 +772,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#134e4a,#0d9488,#2dd4bf)">&#128200;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 18 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 18 Nov</span></div>
         <h3 class="post-card__title">Business Hub Insights Explained: Mentions, Clicks and Discovery Topics</h3>
         <p class="post-card__excerpt">What each Insights number counts, what it leaves out, why a blank is not a zero, and how to turn discovery topics into a content plan.</p>
         <div class="post-card__footer"><a href="blog/chatgpt-business-hub-insights/" class="post-read">Read more &#8594;</a><span class="read-time">17 min</span></div>
@@ -781,7 +781,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo why-ai">
       <div class="post-card__img" style="background:linear-gradient(135deg,#1e3a8a,#4338ca,#0d9488)">&#129517;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 18 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 18 Nov</span></div>
         <h3 class="post-card__title">ChatGPT Visibility Hub: Every Guide in One Place</h3>
         <p class="post-card__excerpt">How ChatGPT decides, Businesses in ChatGPT, diagnosis, measurement, ecommerce, B2B and ads: 50 guides organized by the stage you are at.</p>
         <div class="post-card__footer"><a href="chatgpt-visibility/" class="post-read">Open the hub &#8594;</a><span class="read-time">Hub</span></div>
@@ -794,7 +794,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Nov</span></div>
 
         <h3 class="post-card__title">The Management Report: Making AI Visibility Data Something Leadership Actually Uses</h3>
 
@@ -812,7 +812,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Nov</span></div>
 
         <h3 class="post-card__title">Why a Single AI Visibility Scan Tells You Almost Nothing</h3>
 
@@ -830,7 +830,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Nov</span></div>
 
         <h3 class="post-card__title">Watching Competitors' Own Ads Instead of Guessing at Their Strategy</h3>
 
@@ -848,7 +848,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Nov</span></div>
 
         <h3 class="post-card__title">Knowing Which Citations Actually Matter: Inside AI Source Tracking</h3>
 
@@ -866,7 +866,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Nov</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Nov</span></div>
 
         <h3 class="post-card__title">From AI Visibility Gap to Published Fix: Inside the Content Pipeline</h3>
 
@@ -884,7 +884,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 16 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 16 Oct</span></div>
 
         <h3 class="post-card__title">AI Visibility Audit for Indian Brands: How to Read the Sources List</h3>
 
@@ -902,7 +902,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 26 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 26 Aug</span></div>
 
         <h3 class="post-card__title">Best AI SEO Tools in 2026: What They Actually Track</h3>
 
@@ -920,7 +920,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 26 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 26 Aug</span></div>
 
         <h3 class="post-card__title">What Is an AI SEO Agency and Do You Actually Need One?</h3>
 
@@ -938,7 +938,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 26 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 26 Aug</span></div>
 
         <h3 class="post-card__title">Generative AI SEO: What It Is, Why It Differs From Regular SEO, and How to Start</h3>
 
@@ -956,7 +956,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 26 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 26 Aug</span></div>
 
         <h3 class="post-card__title">AI SEO Software vs. Agency: Which Does Your Team Actually Need?</h3>
 
@@ -974,7 +974,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">How B2B Buyers Use AI Search to Research Vendors in 2026</h3>
 
@@ -992,7 +992,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility Strategy for CMOs: The 2026 Playbook</h3>
 
@@ -1010,7 +1010,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">AI Search Pipeline Attribution: How to Connect GEO to Revenue</h3>
 
@@ -1028,7 +1028,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">LinkedIn Content Strategy for AI Citations</h3>
 
@@ -1046,7 +1046,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility for Product Managers: How AI Search Changes Product Positioning</h3>
 
@@ -1064,7 +1064,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">Analyst Relations and AI Visibility: How Gartner and Forrester Affect Your AI Citations</h3>
 
@@ -1082,7 +1082,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">Podcast AI Citations Strategy: How Audio Content Builds AI Visibility</h3>
 
@@ -1100,7 +1100,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility for Enterprise SaaS: Why the Strategy Is Different</h3>
 
@@ -1118,7 +1118,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">PR and Earned Media for AI Citations: How Press Coverage Builds AI Visibility</h3>
 
@@ -1136,7 +1136,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">Wikipedia and AI Visibility: What B2B Brands Need to Know</h3>
 
@@ -1154,7 +1154,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility for Sales Teams: How Reps Can Use AI Search Data</h3>
 
@@ -1172,7 +1172,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">How to Structure Customer Case Studies for AI Citations</h3>
 
@@ -1190,7 +1190,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 4 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 4 Sep</span></div>
 
         <h3 class="post-card__title">Maintaining AI Visibility During a Rebrand or Pivot</h3>
 
@@ -1208,7 +1208,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 16 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 16 Aug</span></div>
 
         <h3 class="post-card__title">ChatGPT Keeps Recommending My Competitor. Here Is How to Fix It.</h3>
 
@@ -1226,7 +1226,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 16 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 16 Aug</span></div>
 
         <h3 class="post-card__title">Why Indian SaaS Brands Get 40% Less AI Visibility Than US Competitors</h3>
 
@@ -1244,7 +1244,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 16 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 16 Aug</span></div>
 
         <h3 class="post-card__title">What CMOs Need to Know About AI Search in 2026</h3>
 
@@ -1262,7 +1262,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 16 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 16 Aug</span></div>
 
         <h3 class="post-card__title">AI Is Describing My Product Wrong. Here Is How to Correct It.</h3>
 
@@ -1280,7 +1280,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 16 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 16 Aug</span></div>
 
         <h3 class="post-card__title">GEO for Fintech Brands: Why AI Recommends Your Competitor</h3>
 
@@ -1298,7 +1298,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 12 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 12 Aug</span></div>
 
         <h3 class="post-card__title">Your Startup Just Raised a Round. Here Is the First GEO Move to Make.</h3>
 
@@ -1316,7 +1316,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 12 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 12 Aug</span></div>
 
         <h3 class="post-card__title">Why Your Product Page Gets Zero AI Citations (And How to Rewrite It)</h3>
 
@@ -1334,7 +1334,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 12 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 12 Aug</span></div>
 
         <h3 class="post-card__title">5 Query Types B2B Buyers Ask AI Before Shortlisting Vendors</h3>
 
@@ -1352,7 +1352,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 12 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 12 Aug</span></div>
 
         <h3 class="post-card__title">Entity Authority: The Hidden Factor That Determines If AI Recommends Your Brand</h3>
 
@@ -1370,7 +1370,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 12 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 12 Aug</span></div>
 
         <h3 class="post-card__title">The GEO Content Brief: How to Brief Writers for AI Citation, Not Just SEO</h3>
 
@@ -1388,7 +1388,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fef3c7;color:#92400e;border:none">11 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,181,38,0.12);color:#f4b58f;border:none">11 Aug</span></div>
 
         <h3 class="post-card__title">How to Get Your Brand Cited in Google AI Overviews</h3>
 
@@ -1406,7 +1406,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 11 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 11 Aug</span></div>
 
         <h3 class="post-card__title">AI Search Market Share 2026: Where B2B Buyers Are Actually Researching</h3>
 
@@ -1424,7 +1424,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 11 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 11 Aug</span></div>
 
         <h3 class="post-card__title">ChatGPT Ads vs Organic AI Citations: The B2B Decision Framework</h3>
 
@@ -1442,7 +1442,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 11 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 11 Aug</span></div>
 
         <h3 class="post-card__title">GEO Audit Checklist 2026: 20 Questions to Diagnose Your AI Visibility</h3>
 
@@ -1460,7 +1460,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 11 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 11 Aug</span></div>
 
         <h3 class="post-card__title">What Is AI Share of Voice? Definition, Benchmarks, and How to Track It</h3>
 
@@ -1478,7 +1478,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fef3c7;color:#92400e;border:none">6 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,181,38,0.12);color:#f4b58f;border:none">6 Aug</span></div>
 
         <h3 class="post-card__title">AI Visibility Is Not an SEO Problem. It Is a Public Information Problem.</h3>
 
@@ -1496,7 +1496,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 6 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 6 Aug</span></div>
 
         <h3 class="post-card__title">Your Funnel Looks Healthy. Your Organic Traffic Is Almost Zero. Here Is Why.</h3>
 
@@ -1514,7 +1514,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 6 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 6 Aug</span></div>
 
         <h3 class="post-card__title">Ranking Position 15 With 10,000 Impressions: Why You Get Zero Clicks</h3>
 
@@ -1532,7 +1532,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 6 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 6 Aug</span></div>
 
         <h3 class="post-card__title">From 50k to 85k: The India B2B Marketing Career Ladder in 2026</h3>
 
@@ -1550,7 +1550,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fef3c7;color:#92400e;border:none">5 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,181,38,0.12);color:#f4b58f;border:none">5 Aug</span></div>
 
         <h3 class="post-card__title">India AI Search Market 2026: GEO Opportunity Report</h3>
 
@@ -1568,7 +1568,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fef3c7;color:#92400e;border:none">5 Aug</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,181,38,0.12);color:#f4b58f;border:none">5 Aug</span></div>
 
         <h3 class="post-card__title">India B2B AI Visibility Benchmarks 2026</h3>
 
@@ -1586,7 +1586,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility for Developer Tools SaaS: Why Technical Products Underperform in AI Search</h3>
 
@@ -1604,7 +1604,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">Microsoft Copilot Brand Visibility Playbook: The Enterprise AI Channel Most B2B Brands Are Missing</h3>
 
@@ -1622,7 +1622,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">How RAG Affects Your Brand's Visibility in AI Search</h3>
 
@@ -1640,7 +1640,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">90-Day GEO Roadmap: From Zero AI Visibility to Measurable Citations</h3>
 
@@ -1658,7 +1658,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">Automated AI Visibility Tracking vs Manual Audits: When Each Approach Makes Sense</h3>
 
@@ -1676,7 +1676,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">AI Brand Recommendation Analysis: Why AI Picks Certain Brands and How to Decode the Signals</h3>
 
@@ -1694,7 +1694,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility for InsurTech SaaS: Why Insurance Brands Are Invisible in AI Search</h3>
 
@@ -1712,7 +1712,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">SaaS Pricing Page AI Visibility: Why AI Cannot Cite Your Pricing and How to Fix It</h3>
 
@@ -1730,7 +1730,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">ChatGPT Enterprise Brand Visibility: Why the Consumer and Enterprise Versions See Your Brand Differently</h3>
 
@@ -1748,7 +1748,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">AI Visibility for Course Creators and Online Education Platforms</h3>
 
@@ -1766,7 +1766,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 7 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 7 Sep</span></div>
 
         <h3 class="post-card__title">GEO for B2B Events and Conference Marketing: The AI Visibility Playbook</h3>
 
@@ -1784,7 +1784,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fee2e2;color:#991b1b;border:none">Breaking · 10 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,38,38,0.12);color:#ec9696;border:none">Breaking · 10 Sep</span></div>
 
         <h3 class="post-card__title">Google's S-CTS Is Eliminating AI Content at Scale: What Survives and Why</h3>
 
@@ -1802,7 +1802,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fee2e2;color:#991b1b;border:none">New · 12 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,38,38,0.12);color:#ec9696;border:none">New · 12 Sep</span></div>
 
         <h3 class="post-card__title">Why Your Brand Disappeared from ChatGPT Recommendations: The 5-Cause Diagnostic and 72-Hour Recovery</h3>
 
@@ -1820,7 +1820,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New · 12 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New · 12 Sep</span></div>
 
         <h3 class="post-card__title">Automated AI Search Mention Tracking vs. Manual Audits: Cost, Precision, and Scaling Frameworks</h3>
 
@@ -1838,7 +1838,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New · 12 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New · 12 Sep</span></div>
 
         <h3 class="post-card__title">GEO Content Briefs: Which Tools Give You Citation-Ready Briefs, Not Just Scores</h3>
 
@@ -4625,7 +4625,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fef3c7;color:#92400e;border:none">New &middot; 20 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,181,38,0.12);color:#f4b58f;border:none">New &middot; 20 Sep</span></div>
 
         <h3 class="post-card__title">The B2B Guide to ChatGPT CPC Ads: Smart Traffic or Budget Drain?</h3>
 
@@ -4643,7 +4643,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="post-card__body">
 
-        <div class="post-card__meta"><span class="post-tag" style="background:#fef3c7;color:#92400e;border:none">New &middot; 20 Sep</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(216,181,38,0.12);color:#f4b58f;border:none">New &middot; 20 Sep</span></div>
 
         <h3 class="post-card__title">ChatGPT CPC Ads for D2C Brands: Are AI Shopping Carousels Worth It?</h3>
 
@@ -4676,7 +4676,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#0f172a,#1e3a8a,#064e3b)">&#129302;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">AI Agents Are Browsing for Your Buyers. Is Your Brand Ready?</h3>
         <p class="post-card__excerpt">Autonomous AI tools can now research products and compare options on behalf of buyers. Here is what brands need to do to be discoverable.</p>
         <div class="post-card__footer"><a href="blog/ai-agents-brand-visibility.html" class="post-read">Read more &#8594;</a><span class="read-time">7 min</span></div>
@@ -4686,7 +4686,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#1e1b4b,#4338ca,#7c3aed)">&#128200;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">How to Use AI Citations as Social Proof in Your Marketing</h3>
         <p class="post-card__excerpt">When ChatGPT or Perplexity names your brand, that is a trust signal. Here is how to capture it and deploy it where it converts.</p>
         <div class="post-card__footer"><a href="blog/ai-recommended-as-trust-signal.html" class="post-read">Read more &#8594;</a><span class="read-time">6 min</span></div>
@@ -4696,7 +4696,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#0f172a,#1e3a8a,#312e81)">&#128202;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">The CMO&#8217;s Guide to AI Visibility: Budget, KPIs, and Board Reporting</h3>
         <p class="post-card__excerpt">A boardroom-level guide to AI visibility: how it affects CAC, how to allocate budget, and how to report it to the board.</p>
         <div class="post-card__footer"><a href="blog/cmo-guide-ai-visibility-2026.html" class="post-read">Read more &#8594;</a><span class="read-time">8 min</span></div>
@@ -4706,7 +4706,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#111827,#1e3a8a,#374151)">&#128203;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">AI Search Dark Traffic: How to Measure What GA4 Is Missing</h3>
         <p class="post-card__excerpt">Buyers who discover you via AI often navigate directly to your site, leaving no attribution signal. Here is how to identify and measure it.</p>
         <div class="post-card__footer"><a href="blog/ai-search-dark-traffic-attribution.html" class="post-read">Read more &#8594;</a><span class="read-time">7 min</span></div>
@@ -4716,7 +4716,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#064e3b,#065f46,#1e3a8a)">&#11088;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">First-Party Reviews and AI Citations: The D2C Playbook</h3>
         <p class="post-card__excerpt">For D2C brands, review presence on Trustpilot, Google Reviews, and own product pages may directly influence AI citation rate.</p>
         <div class="post-card__footer"><a href="blog/first-party-reviews-d2c-ai-citations.html" class="post-read">Read more &#8594;</a><span class="read-time">7 min</span></div>
@@ -4726,7 +4726,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#0f766e,#0e7490,#1e3a8a)">&#128269;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">Perplexity Spaces and Brand Visibility: What Marketers Need to Know</h3>
         <p class="post-card__excerpt">Enterprise buyers use Perplexity Spaces for multi-session purchase research. Here is how brands can improve their presence in these research workflows.</p>
         <div class="post-card__footer"><a href="blog/perplexity-spaces-brand-visibility.html" class="post-read">Read more &#8594;</a><span class="read-time">7 min</span></div>
@@ -4736,7 +4736,7 @@ a{color:inherit;text-decoration:none}
     <article class="post-card" data-category="geo">
       <div class="post-card__img" style="background:linear-gradient(135deg,#431407,#7c2d12,#1e3a8a)">&#128218;</div>
       <div class="post-card__body">
-        <div class="post-card__meta"><span class="post-tag" style="background:#dcfce7;color:#166534;border:none">New &middot; 10 Oct</span></div>
+        <div class="post-card__meta"><span class="post-tag" style="background:rgba(38,216,99,0.12);color:#9ae9b8;border:none">New &middot; 10 Oct</span></div>
         <h3 class="post-card__title">NotebookLM and Brand Authority: How to Get Into the Research Stack</h3>
         <p class="post-card__excerpt">Buyers use Google NotebookLM to interrogate vendor documents before decisions. Here is what content earns a place in the research notebook.</p>
         <div class="post-card__footer"><a href="blog/notebooklm-brand-authority.html" class="post-read">Read more &#8594;</a><span class="read-time">7 min</span></div>
@@ -4797,15 +4797,15 @@ a{color:inherit;text-decoration:none}
 
 
 
-<section class="newsletter" aria-labelledby="newsletter-heading" style="border-top:1px solid var(--border);background:linear-gradient(135deg,#f5f3ff 0%,#eff6ff 100%);padding:64px 24px">
+<section class="newsletter" aria-labelledby="newsletter-heading" style="border-top:1px solid var(--border);background:linear-gradient(135deg,rgba(68,38,216,0.12) 0%,rgba(38,116,216,0.12) 100%);padding:64px 24px">
 
   <div style="max-width:640px;margin:0 auto;text-align:center">
 
-    <h2 id="newsletter-heading" style="font-family:'DM Serif Display',Georgia,serif;font-size:1.9rem;color:#111827;margin-bottom:10px;letter-spacing:-0.01em">AI visibility insights, straight to your inbox</h2>
+    <h2 id="newsletter-heading" style="font-family:'DM Serif Display',Georgia,serif;font-size:1.9rem;color:#e6edf5;margin-bottom:10px;letter-spacing:-0.01em">AI visibility insights, straight to your inbox</h2>
 
-    <p style="color:#4b5563;font-size:1rem;margin-bottom:28px">New playbooks on why AI recommends your competitor and how to fix it. No spam, unsubscribe anytime.</p>
+    <p style="color:#c3ccd8;font-size:1rem;margin-bottom:28px">New playbooks on why AI recommends your competitor and how to fix it. No spam, unsubscribe anytime.</p>
 
-    <iframe src="https://jeevanaifounder.substack.com/embed" width="480" height="320" style="border:1px solid #EEE;background:white;max-width:100%;border-radius:var(--radius-sm)" frameborder="0" scrolling="no" title="Subscribe to the Jeevan AI newsletter on Substack" loading="lazy"></iframe>
+    <iframe src="https://jeevanaifounder.substack.com/embed" width="480" height="320" style="border:1px solid #EEE;background:#161b22;max-width:100%;border-radius:var(--radius-sm)" frameborder="0" scrolling="no" title="Subscribe to the Jeevan AI newsletter on Substack" loading="lazy"></iframe>
 
   </div>
 

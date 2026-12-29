@@ -22,13 +22,13 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is llms.txt?","acceptedAnswer":{"@type":"Answer","text":"llms.txt is a plain-text file placed at the root of your website (e.g. yoursite.com/llms.txt) that tells large language models what your site is about, which pages are most important, and how to describe your brand. It follows a simple markdown format with a title, description, and categorized links to key pages. Think of it as robots.txt but written for AI models instead of search engine crawlers."}},{"@type":"Question","name":"Does llms.txt actually help AI visibility?","acceptedAnswer":{"@type":"Answer","text":"llms.txt helps AI models that actively crawl live websites, such as Perplexity and certain Bing-based AI features, to understand your site structure and prioritize the most important pages. It does not directly influence large pre-trained models like ChatGPT whose knowledge comes from a fixed training dataset. However, it is a low-effort, no-downside addition that supports real-time AI search systems and signals to any AI crawler that you are actively managing your AI visibility."}},{"@type":"Question","name":"Where do I put my llms.txt file?","acceptedAnswer":{"@type":"Answer","text":"Place your llms.txt file at the root of your domain so it is accessible at https://yourdomain.com/llms.txt. For most websites, this means uploading the file to your root public directory alongside your robots.txt and sitemap.xml files. No special server configuration is required."}}]}
 </script>
 <style>
-:root{--bg:#fff;--border:#e5e7eb;--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--font-mono:'JetBrains Mono',ui-monospace,monospace;--max-w:1180px}
+:root{--bg:#161b22;--border:#e5e7eb;--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--text-dim:#4b5563;--text-muted:#9ca3af;--font-sans:'DM Sans','Inter',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--font-mono:'JetBrains Mono',ui-monospace,monospace;--max-w:1180px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap');
-.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav{position:sticky;top:0;z-index:100;background:#161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
 .nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
 .nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
 .nav__links{display:flex;align-items:center;gap:6px}
@@ -41,11 +41,11 @@ a{color:inherit;text-decoration:none}
 .tool-hero h1{font-family:var(--font-serif);font-size:clamp(1.8rem,3.5vw,2.6rem);color:#fff;margin-bottom:14px;line-height:1.2}
 .tool-hero p{color:rgba(255,255,255,0.82);font-size:1.05rem;line-height:1.65;max-width:560px;margin:0 auto}
 .tool-wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.form-panel{background:#fff;border:1px solid var(--border);border-radius:16px;padding:32px}
+.form-panel{background:#161b22;border:1px solid var(--border);border-radius:16px;padding:32px}
 .form-panel h2{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:24px;display:flex;align-items:center;gap:8px}
 .form-group{margin-bottom:18px}
 .form-group label{display:block;font-size:0.82rem;font-weight:600;color:var(--text);margin-bottom:6px}
-.form-group input,.form-group textarea,.form-group select{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:0.9rem;font-family:var(--font-sans);color:var(--text);background:#fff;transition:border-color 0.2s;resize:vertical}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:0.9rem;font-family:var(--font-sans);color:var(--text);background:#161b22;transition:border-color 0.2s;resize:vertical}
 .form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--accent)}
 .form-group textarea{min-height:80px}
 .form-group .hint{font-size:0.75rem;color:var(--text-muted);margin-top:4px}
@@ -54,17 +54,17 @@ a{color:inherit;text-decoration:none}
 .page-row{display:flex;gap:8px;margin-bottom:8px;align-items:flex-start}
 .page-row input{flex:1;padding:8px 10px;border:1px solid var(--border);border-radius:6px;font-size:0.82rem;font-family:var(--font-sans)}
 .page-row input:focus{outline:none;border-color:var(--accent)}
-.btn-remove{padding:8px 10px;border:1px solid #fecaca;border-radius:6px;background:#fff;color:#ef4444;font-size:0.8rem;cursor:pointer;white-space:nowrap;transition:all 0.2s}
-.btn-remove:hover{background:#fef2f2}
-.btn-add-row{padding:6px 12px;border:1px solid var(--border);border-radius:6px;background:#f9fafb;color:var(--text-dim);font-size:0.8rem;cursor:pointer;transition:all 0.2s}
+.btn-remove{padding:8px 10px;border:1px solid #fecaca;border-radius:6px;background:#161b22;color:#ef4444;font-size:0.8rem;cursor:pointer;white-space:nowrap;transition:all 0.2s}
+.btn-remove:hover{background:rgba(216,38,38,0.12)}
+.btn-add-row{padding:6px 12px;border:1px solid var(--border);border-radius:6px;background:#161b22;color:var(--text-dim);font-size:0.8rem;cursor:pointer;transition:all 0.2s}
 .btn-add-row:hover{border-color:var(--accent);color:var(--accent)}
 .btn-generate{width:100%;padding:14px;border:none;border-radius:10px;background:linear-gradient(135deg,#6366f1,#7c3aed);color:#fff;font-size:0.975rem;font-weight:600;cursor:pointer;transition:opacity 0.2s;box-shadow:0 2px 8px rgba(99,102,241,0.4);margin-top:8px}
 .btn-generate:hover{opacity:0.88}
-.output-panel{background:#fff;border:1px solid var(--border);border-radius:16px;padding:32px;position:sticky;top:88px}
+.output-panel{background:#161b22;border:1px solid var(--border);border-radius:16px;padding:32px;position:sticky;top:88px}
 .output-panel h2{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:16px;display:flex;align-items:center;gap:8px}
 .output-box{background:#0f172a;border-radius:10px;padding:20px;min-height:300px;position:relative}
 .output-box pre{font-family:var(--font-mono);font-size:0.8rem;color:#e2e8f0;white-space:pre-wrap;word-break:break-word;line-height:1.7}
-.output-placeholder{color:#475569;font-size:0.85rem;font-family:var(--font-mono);line-height:1.8}
+.output-placeholder{color:#c3ccd8;font-size:0.85rem;font-family:var(--font-mono);line-height:1.8}
 .output-actions{display:flex;gap:10px;margin-top:16px}
 .btn-copy,.btn-download{flex:1;padding:10px;border-radius:8px;font-size:0.875rem;font-weight:600;cursor:pointer;transition:all 0.2s;display:flex;align-items:center;justify-content:center;gap:6px}
 .btn-copy{background:var(--accent-dim);border:1px solid rgba(99,102,241,0.25);color:var(--accent)}
@@ -73,8 +73,8 @@ a{color:inherit;text-decoration:none}
 .btn-download:hover{opacity:0.88}
 .output-meta{font-size:0.75rem;color:var(--text-muted);margin-top:12px;display:flex;align-items:center;gap:6px}
 .score-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:100px;font-size:0.72rem;font-weight:600}
-.score-good{background:#dcfce7;color:#16a34a}
-.score-warn{background:#fef9c3;color:#ca8a04}
+.score-good{background:rgba(38,216,99,0.12);color:#16a34a}
+.score-warn{background:rgba(216,201,38,0.12);color:#ca8a04}
 .faq-section{max-width:860px;margin:0 auto;padding:0 24px 80px}
 .faq-section h2{font-family:var(--font-serif);font-size:1.4rem;color:var(--text);margin-bottom:24px;padding-bottom:12px;border-bottom:2px solid #e5e7eb}
 .faq-item{border-bottom:1px solid #f3f4f6;padding:18px 0}
@@ -82,11 +82,11 @@ a{color:inherit;text-decoration:none}
 .faq-q{font-size:0.975rem;font-weight:600;color:var(--text);margin-bottom:8px}
 .faq-a{font-size:0.9rem;color:var(--text-dim);line-height:1.75}
 .faq-a a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
-.related-tools{background:#f8fafc;border-top:1px solid var(--border);padding:48px 24px}
+.related-tools{background:#161b22;border-top:1px solid var(--border);padding:48px 24px}
 .related-tools__inner{max-width:860px;margin:0 auto}
 .related-tools h3{font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:20px}
 .tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tool-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;transition:border-color 0.2s,transform 0.2s}
+.tool-card{background:#161b22;border:1px solid var(--border);border-radius:12px;padding:18px;transition:border-color 0.2s,transform 0.2s}
 .tool-card:hover{border-color:rgba(99,102,241,0.4);transform:translateY(-2px)}
 .tool-card__icon{font-size:1.4rem;margin-bottom:8px}
 .tool-card h4{font-size:0.875rem;font-weight:600;color:var(--text);margin-bottom:4px}

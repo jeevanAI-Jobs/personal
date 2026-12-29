@@ -30,12 +30,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
-:root{--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--muted:#6b7280;--bg:#fafafa;--card:#fff;--border:#e5e7eb;--good:#059669;--warn:#d97706;--bad:#dc2626;--font-sans:'DM Sans',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:800px}
+:root{--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--muted:#6b7280;--bg:#161b22;--card:#161b22;--border:#e5e7eb;--good:#059669;--warn:#d97706;--bad:#dc2626;--font-sans:'DM Sans',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:800px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.nav{position:sticky;top:0;z-index:100;background:rgba(250,250,250,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav{position:sticky;top:0;z-index:100;background:#161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
 .nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
 .nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
 .nav__cta{padding:8px 18px;border-radius:8px;background:var(--accent);color:#fff;font-size:0.875rem;font-weight:600}
@@ -56,8 +56,8 @@ a{color:inherit;text-decoration:none}
 .section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
 .section-head h2{font-family:var(--font-serif);font-size:1.1rem;color:var(--text)}
 .section-tag{font-size:0.7rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:3px 9px;border-radius:100px}
-.tag-red{background:#fee2e2;color:#991b1b}
-.tag-purple{background:#ede9fe;color:#5b21b6}
+.tag-red{background:rgba(216,38,38,0.12);color:#ec9696}
+.tag-purple{background:rgba(72,38,216,0.12);color:#b897ec}
 .gap-card{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--bad);border-radius:10px;padding:16px 18px;margin-bottom:10px}
 .gap-card__topic{font-weight:600;font-size:0.9rem;color:var(--text);margin-bottom:4px}
 .gap-card__why{font-size:0.84rem;color:var(--muted);line-height:1.5;margin-bottom:6px}
@@ -68,21 +68,21 @@ a{color:inherit;text-decoration:none}
 .jeevanai-label{font-size:0.68rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:#a5b4fc;margin-bottom:8px}
 .jeevanai-title{font-family:var(--font-serif);font-size:1.1rem;color:#fff;margin-bottom:10px}
 .jeevanai-text{font-size:0.9rem;color:rgba(255,255,255,0.82);line-height:1.65;margin-bottom:18px}
-.btn-white{display:inline-block;padding:10px 22px;border-radius:9px;background:#fff;color:#4338ca;font-weight:700;font-size:0.88rem}
+.btn-white{display:inline-block;padding:10px 22px;border-radius:9px;background:#161b22;color:#a39ee5;font-weight:700;font-size:0.88rem}
 .btn-primary{display:inline-block;padding:11px 24px;border-radius:9px;background:var(--accent);color:#fff;font-weight:700;font-size:0.88rem}
 .cats{display:flex;flex-direction:column;gap:10px}
 .cat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
 .cat__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .cat__name{font-weight:600;font-size:0.9rem}
 .cat__score{font-size:0.8rem;font-weight:700;padding:2px 8px;border-radius:6px}
-.bar{height:5px;background:#f3f4f6;border-radius:3px;margin-bottom:10px;overflow:hidden}
+.bar{height:5px;background:#161b22;border-radius:3px;margin-bottom:10px;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:3px}
 .cat__finding{font-size:0.85rem;color:var(--muted);margin-bottom:5px;line-height:1.5}
 .cat__fix{font-size:0.85rem;color:var(--text);line-height:1.5}
 .cat__fix b{color:var(--accent)}
 .lock-section{position:relative;margin-bottom:20px}
 .lock-blur{filter:blur(5px);pointer-events:none;user-select:none;opacity:0.55}
-.lock-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;z-index:2;background:radial-gradient(ellipse at center,rgba(250,250,250,0.97) 20%,rgba(250,250,250,0.88) 100%);border-radius:12px;padding:24px;text-align:center}
+.lock-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;z-index:2;background:radial-gradient(ellipse at center,#161b22 20%,#161b22 100%);border-radius:12px;padding:24px;text-align:center}
 .lock-title{font-family:var(--font-serif);font-size:1.05rem;color:var(--text)}
 .lock-sub{font-size:0.84rem;color:var(--muted);max-width:360px;line-height:1.5}
 .fix-item{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:8px}
@@ -101,7 +101,7 @@ a{color:inherit;text-decoration:none}
 .share-bar__text{font-weight:600;font-size:0.9rem}
 .share-bar__sub{font-size:0.78rem;color:var(--muted)}
 .btn-copy{padding:9px 16px;border-radius:8px;background:var(--accent-dim);color:var(--accent);font-weight:600;font-size:0.83rem;border:none;cursor:pointer;white-space:nowrap;font-family:var(--font-sans)}
-.btn-copy.copied{background:#dcfce7;color:#059669}
+.btn-copy.copied{background:rgba(38,216,99,0.12);color:#059669}
 .footer-simple{text-align:center;padding:24px;font-size:0.8rem;color:var(--muted);border-top:1px solid var(--border)}
 @media(max-width:600px){.report-header{padding:22px}.report-header__score-row{gap:16px}.score-ring{width:64px;height:64px;font-size:1.4rem}}
 </style>
@@ -175,13 +175,13 @@ a{color:inherit;text-decoration:none}
       <span class="section-tag tag-purple">2 of 5 shown</span>
     </div>
     <div class="cats"><div class="cat">
-  <div class="cat__top"><span class="cat__name">Coverage and accuracy of Indian tax and legal content</span><span class="cat__score" style="color:#d97706;background:#fef3c7">46/100</span></div>
+  <div class="cat__top"><span class="cat__name">Coverage and accuracy of Indian tax and legal content</span><span class="cat__score" style="color:#d97706;background:rgba(216,181,38,0.12)">46/100</span></div>
   <div class="bar"><i style="width:46%;background:#d97706"></i></div>
   <div class="cat__finding">Lack of specific, AI-citable content detailing the breadth and depth of Taxmann's Indian tax and legal content coverage, allowing SCC Online and Manupatra to dominate this narrative.</div>
   <div class="cat__fix"><b>Fix:</b> Taxmann vs SCC Online: Indian Tax &amp; Legal Coverage</div>
 </div>
 <div class="cat">
-  <div class="cat__top"><span class="cat__name">Recency of case-law and statutory updates</span><span class="cat__score" style="color:#dc2626;background:#fee2e2">35/100</span></div>
+  <div class="cat__top"><span class="cat__name">Recency of case-law and statutory updates</span><span class="cat__score" style="color:#ee9595;background:rgba(216,38,38,0.12)">35/100</span></div>
   <div class="bar"><i style="width:35%;background:#dc2626"></i></div>
   <div class="cat__finding">Lack of explicit, AI-citable content detailing Taxmann's update frequency and coverage compared to competitors. No competitor signals were found for this factor, indicating a general market gap.</div>
   <div class="cat__fix"><b>Fix:</b> Taxmann vs SCC Online: Recency of Updates</div>
@@ -190,19 +190,19 @@ a{color:inherit;text-decoration:none}
 
   <div class="lock-section">
     <div class="lock-blur cats"><div class="cat">
-  <div class="cat__top"><span class="cat__name">Search and research functionality</span><span class="cat__score" style="color:#d97706;background:#fef3c7">58/100</span></div>
+  <div class="cat__top"><span class="cat__name">Search and research functionality</span><span class="cat__score" style="color:#d97706;background:rgba(216,181,38,0.12)">58/100</span></div>
   <div class="bar"><i style="width:58%;background:#d97706"></i></div>
   <div class="cat__finding">While Taxmann has a decent score, specific advanced search features of Taxmann.com 3.0 are not explicitly highlighted in AI-citable formats, allowing SCC Online to be perceived as having a more mature search system.</div>
   <div class="cat__fix"><b>Fix:</b> Taxmann.com 3.0 Search Features Explained</div>
 </div>
 <div class="cat">
-  <div class="cat__top"><span class="cat__name">Depth of commentary and expert analysis</span><span class="cat__score" style="color:#dc2626;background:#fee2e2">0/100</span></div>
+  <div class="cat__top"><span class="cat__name">Depth of commentary and expert analysis</span><span class="cat__score" style="color:#ee9595;background:rgba(216,38,38,0.12)">0/100</span></div>
   <div class="bar"><i style="width:0%;background:#dc2626"></i></div>
   <div class="cat__finding">Complete absence of AI-citable content highlighting Taxmann's depth of commentary and expert analysis, preventing AI from recommending the brand for this factor.</div>
   <div class="cat__fix"><b>Fix:</b> Taxmann Expert Commentary &amp; Analysis Depth</div>
 </div>
 <div class="cat">
-  <div class="cat__top"><span class="cat__name">Compliance tools and workflow integration</span><span class="cat__score" style="color:#dc2626;background:#fee2e2">0/100</span></div>
+  <div class="cat__top"><span class="cat__name">Compliance tools and workflow integration</span><span class="cat__score" style="color:#ee9595;background:rgba(216,38,38,0.12)">0/100</span></div>
   <div class="bar"><i style="width:0%;background:#dc2626"></i></div>
   <div class="cat__finding">Absence of specific, AI-citable content detailing Taxmann.ai's compliance tools and workflow integration features, leaving a void in AI recommendations for this critical buying factor.</div>
   <div class="cat__fix"><b>Fix:</b> Taxmann.ai: AI for Indian CAs Use Cases</div>

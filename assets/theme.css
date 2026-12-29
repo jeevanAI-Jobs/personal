@@ -6,7 +6,7 @@
   --accent:#38bdf8!important;--accent-2:#7dd3fc!important;--accent-dim:rgba(56,189,248,.14)!important;
   --tag-bg:rgba(56,189,248,.14)!important;--tag-text:#7dd3fc!important;
   --text:#f1f5f9!important;--text-dim:rgba(241,245,249,.80)!important;--text-muted:rgba(241,245,249,.58)!important;
-  --font-sans:'Inter','Inter var',system-ui,sans-serif!important;--font-serif:'Inter','Inter var',system-ui,sans-serif!important;
+  --font-sans:'Inter','Inter var',system-ui,sans-serif!important;--font-serif:'Inter','Inter var',system-ui,sans-serif!important;--white:#ffffff!important;
   --radius:12px!important;--radius-sm:8px!important;
 }
 body{background:var(--bg)!important;color:var(--text)!important;font-family:var(--font-sans)!important;line-height:1.7}
@@ -38,7 +38,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .stat__label,.card-industry{color:var(--text-muted)!important}
 .card-logo,.card-logo--text{background:#fff;border-radius:8px;padding:8px 10px;width:max-content;max-width:100%}
 .card-name,.post-card__title,.post-card__title a,.signal-name{color:var(--text)!important}
-.article-prose a,.article-section a{color:var(--accent)!important}
+.article-prose a:not([class*=btn]):not([class*=cta]),.article-section a:not([class*=btn]):not([class*=cta]){color:var(--accent)!important}
 .article-prose strong,.article-section strong,.summary-block strong,.article-intro strong{color:var(--text)!important}
 
 /* tables */
@@ -81,3 +81,14 @@ nav.breadcrumb,.breadcrumb{background:transparent!important;border:0!important;b
 .article-prose h3{margin:1.8em 0 .5em;font-size:1.2rem}
 .article-prose p,.article-prose ul,.article-prose ol{margin-bottom:1.15em}
 .article-wrap{padding-block:40px;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+
+/* contrast fixes */
+.btn:not(.btn-outline):not(.btn-ghost),.cta-strip a[class*=btn],.cta-strip>a,.cta-strip__inner>a:not([class*=outline]),a.btn-primary{background:var(--accent)!important;color:#08131c!important}
+.card-logo--text,.card-logo--text *{color:#111827!important}
+.nav__inner>a.nav__cta,.nav .nav__cta{color:#08131c!important}
+span.count{color:#08131c!important}
+.stat{background:var(--bg-card)!important;border-color:var(--border)!important}
+
+/* header grows to hold the second menu row on small screens */
+@media (max-width:760px){.nav,header.bar,.nav__inner{height:auto!important;max-height:none!important}.nav{background:#0d1117!important}}
+.stat__num{background:none!important;-webkit-text-fill-color:var(--accent)!important;color:var(--accent)!important}

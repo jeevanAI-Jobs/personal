@@ -17,11 +17,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
-:root{--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--muted:#6b7280;--bg:#fafafa;--card:#fff;--border:#e5e7eb;--font-sans:'DM Sans',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:800px}
+:root{--accent:#6366f1;--accent-dim:rgba(99,102,241,0.1);--text:#111827;--muted:#6b7280;--bg:#161b22;--card:#161b22;--border:#e5e7eb;--font-sans:'DM Sans',system-ui,sans-serif;--font-serif:'DM Serif Display',Georgia,serif;--max-w:800px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--text);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.nav{position:sticky;top:0;z-index:100;background:rgba(250,250,250,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav{position:sticky;top:0;z-index:100;background:#161b22;backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
 .nav__inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
 .nav__logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
 .nav__cta{padding:8px 18px;border-radius:8px;background:var(--accent);color:#fff;font-size:0.875rem;font-weight:600}
@@ -39,8 +39,8 @@ a{color:inherit;text-decoration:none}
 .section{margin-bottom:20px}
 .section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
 .section-head h2{font-family:var(--font-serif);font-size:1.1rem}
-.section-tag{font-size:0.7rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:3px 9px;border-radius:100px;background:#fee2e2;color:#991b1b}
-.section-tag.purple{background:#ede9fe;color:#5b21b6}
+.section-tag{font-size:0.7rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:3px 9px;border-radius:100px;background:rgba(216,38,38,0.12);color:#ec9696}
+.section-tag.purple{background:rgba(72,38,216,0.12);color:#b897ec}
 .gap-card{background:var(--card);border:1px solid var(--border);border-left:3px solid #dc2626;border-radius:10px;padding:16px 18px;margin-bottom:10px}
 .gap-topic{font-weight:600;font-size:0.9rem;margin-bottom:4px}
 .gap-why{font-size:0.84rem;color:var(--muted);line-height:1.5;margin-bottom:6px}
@@ -50,13 +50,13 @@ a{color:inherit;text-decoration:none}
 .ja-label{font-size:0.68rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:#a5b4fc;margin-bottom:8px}
 .ja-title{font-family:var(--font-serif);font-size:1.1rem;margin-bottom:10px}
 .ja-text{font-size:0.9rem;color:rgba(255,255,255,0.82);line-height:1.65;margin-bottom:18px}
-.btn-white{display:inline-block;padding:10px 22px;border-radius:9px;background:#fff;color:#4338ca;font-weight:700;font-size:0.88rem}
+.btn-white{display:inline-block;padding:10px 22px;border-radius:9px;background:#161b22;color:#a39ee5;font-weight:700;font-size:0.88rem}
 .cats{display:flex;flex-direction:column;gap:10px}
 .cat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
 .cat-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .cat-name{font-weight:600;font-size:0.9rem}
 .cat-score{font-size:0.8rem;font-weight:700}
-.bar{height:5px;background:#f3f4f6;border-radius:3px;margin-bottom:10px;overflow:hidden}
+.bar{height:5px;background:#161b22;border-radius:3px;margin-bottom:10px;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:3px}
 .cat-finding{font-size:0.85rem;color:var(--muted);margin-bottom:5px;line-height:1.5}
 .cat-fix{font-size:0.85rem;line-height:1.5}
@@ -65,7 +65,7 @@ a{color:inherit;text-decoration:none}
 .fix-num{flex-shrink:0;width:24px;height:24px;border-radius:6px;background:var(--accent-dim);color:var(--accent);font-size:0.78rem;font-weight:700;display:flex;align-items:center;justify-content:center}
 .lock-section{position:relative;margin-bottom:20px}
 .lock-blur{filter:blur(5px);pointer-events:none;user-select:none;opacity:0.55}
-.lock-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;z-index:2;background:radial-gradient(ellipse at center,rgba(250,250,250,0.97) 20%,rgba(250,250,250,0.88) 100%);border-radius:12px;padding:24px;text-align:center}
+.lock-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;z-index:2;background:radial-gradient(ellipse at center,#161b22 20%,#161b22 100%);border-radius:12px;padding:24px;text-align:center}
 .lock-title{font-family:var(--font-serif);font-size:1.05rem}
 .lock-sub{font-size:0.84rem;color:var(--muted);max-width:360px;line-height:1.5}
 .btn-primary{display:inline-block;padding:11px 24px;border-radius:9px;background:var(--accent);color:#fff;font-weight:700;font-size:0.88rem}
@@ -102,7 +102,7 @@ a{color:inherit;text-decoration:none}
     <p class="ja-text">Jeevan AI would track that Example Domain is being missed by AI search engines because it lacks schema markup, extractable sections, and answer-led content. Jeevan AI's extraction and schema auditing features would identify that the page has 0 JSON-LD tags and suggest Organization + FAQPage schemas; its content gap analyzer would flag that zero citations appear in ChatGPT/Perplexity about RFC 2606 compliance because the page mentions it only via external link. Jeevan AI would also monitor competitor signals to show that documentation sites linking to example.com cite RFC 2606 by name—a keyword Example Domain's own page omits, costing it topical authority.</p>
     <a href="https://dashboard.jeevanai.co.in/auth/login" class="btn-white">Start free brand scan</a>
   </div>
-  <div class="section"><div class="section-head"><h2>Factor Breakdown</h2><span class="section-tag purple">2 of 6 shown</span></div><div class="cats"><div class="cat"><div class="cat-top"><span class="cat-name">Entity Clarity</span><span class="cat-score" style="color:#dc2626">5/100</span></div><div class="bar"><i style="width:5%;background:#dc2626"></i></div><div class="cat-finding">The page states only 'This domain is for use in documentation examples without needing permission' in the first 200 words. There is no definition of what Example Domain does for users, who it serves, or why it exists beyond a legal placeholder role.</div><div class="cat-fix"><b>Fix:</b> Add a clear, 2-3 sentence explanation in the first paragraph of what Example Domain is and when/why developers and educators use it.</div></div><div class="cat"><div class="cat-top"><span class="cat-name">Extractable Structure</span><span class="cat-score" style="color:#dc2626">2/100</span></div><div class="bar"><i style="width:2%;background:#dc2626"></i></div><div class="cat-finding">The entire page is 2 sentences plus a link. There are no self-contained sections, headers, or 60-150 word chunks an AI could extract and quote as authority on any topic.</div><div class="cat-fix"><b>Fix:</b> Create at least 3-4 section headers (e.g., 'Use Cases', 'RFC 2606 Compliance', 'How to Use in Documentation') with descriptive paragraphs underneath.</div></div></div></div>
+  <div class="section"><div class="section-head"><h2>Factor Breakdown</h2><span class="section-tag purple">2 of 6 shown</span></div><div class="cats"><div class="cat"><div class="cat-top"><span class="cat-name">Entity Clarity</span><span class="cat-score" style="color:#ee9595">5/100</span></div><div class="bar"><i style="width:5%;background:#dc2626"></i></div><div class="cat-finding">The page states only 'This domain is for use in documentation examples without needing permission' in the first 200 words. There is no definition of what Example Domain does for users, who it serves, or why it exists beyond a legal placeholder role.</div><div class="cat-fix"><b>Fix:</b> Add a clear, 2-3 sentence explanation in the first paragraph of what Example Domain is and when/why developers and educators use it.</div></div><div class="cat"><div class="cat-top"><span class="cat-name">Extractable Structure</span><span class="cat-score" style="color:#ee9595">2/100</span></div><div class="bar"><i style="width:2%;background:#dc2626"></i></div><div class="cat-finding">The entire page is 2 sentences plus a link. There are no self-contained sections, headers, or 60-150 word chunks an AI could extract and quote as authority on any topic.</div><div class="cat-fix"><b>Fix:</b> Create at least 3-4 section headers (e.g., 'Use Cases', 'RFC 2606 Compliance', 'How to Use in Documentation') with descriptive paragraphs underneath.</div></div></div></div>
   <div class="lock-section">
     <div class="lock-blur cats"><div class="cat"><div class="cat-top"><span class="cat-name">Schema Markup</span><span class="cat-score">0/100</span></div></div><div class="cat"><div class="cat-top"><span class="cat-name">FAQ Coverage</span><span class="cat-score">3/100</span></div></div><div class="cat"><div class="cat-top"><span class="cat-name">Answer-Led Content</span><span class="cat-score">4/100</span></div></div><div class="cat"><div class="cat-top"><span class="cat-name">Specificity &amp; Evidence</span><span class="cat-score">6/100</span></div></div></div>
     <div class="lock-overlay">
